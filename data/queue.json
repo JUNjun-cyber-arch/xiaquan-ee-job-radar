@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "dailyTargetCount": 2,
   "items": [
     {
@@ -208,8 +208,8 @@
       "city": "泉州",
       "track": "流程工业与能源央国企",
       "priority": "B",
-      "status": "pending",
-      "researchedAt": null,
+      "status": "done",
+      "researchedAt": "2026-11-29",
       "focusHint": "泉州惠安大型流程工业，扒电气运行维护/继电保护与仪表自动化（区分正式用工与基地）"
     },
     {
@@ -219,8 +219,8 @@
       "city": "厦门",
       "track": "电力电子/储能与配电",
       "priority": "B",
-      "status": "pending",
-      "researchedAt": null,
+      "status": "done",
+      "researchedAt": "2026-11-29",
       "focusHint": "厦门新能源电池正极材料龙头，扒工厂设备电气与自动化控制岗（区分不同实体基地）"
     }
   ],
