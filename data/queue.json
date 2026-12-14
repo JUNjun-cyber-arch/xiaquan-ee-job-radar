@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-14",
   "dailyTargetCount": 2,
   "items": [
     {
@@ -222,62 +222,73 @@
       "status": "done",
       "researchedAt": "2026-11-29",
       "focusHint": "厦门新能源电池正极材料龙头，扒工厂设备电气与自动化控制岗（区分不同实体基地）"
-    }
-  ],
-  "phase2Candidates": [
+    },
     {
+      "order": 21,
       "id": "quangong-qz",
       "name": "福建泉工股份",
       "city": "泉州",
       "track": "高端装备与智能制造",
-      "roles": ["equip-elec", "plc-debug", "tech-support"],
-      "reason": "泉州本土成套智能装备制造企业，可有效补充泉州基地电气设计、PLC 厂内联调与现场服务样本。",
-      "clueUrl": "https://www.qzmachine.com/about.html"
+      "priority": "A",
+      "status": "done",
+      "researchedAt": "2026-12-14",
+      "focusHint": "二期启动：泉州台商区成套智能装备单项冠军，重点扒 EPLAN/西门子博途电气设计、PLC 厂内联调与售后技术支持"
     },
     {
+      "order": 22,
       "id": "haiwell-xm",
       "name": "厦门海为科技（Haiwell）",
       "city": "厦门",
       "track": "高端装备与智能制造",
-      "roles": ["plc-debug", "tech-support"],
-      "reason": "本地工控 PLC/HMI/SCADA 研发制造厂商（集美总部/翔安制造），对口工控应用与技术支持。",
-      "clueUrl": "https://haiwell.com/about/"
+      "priority": "A",
+      "status": "done",
+      "researchedAt": "2026-12-14",
+      "focusHint": "二期启动：集美软件园三期/翔安火炬国产 PLC/HMI/SCADA 专精特新小巨人，重点扒工控调试、技术支持与产品测试"
     },
     {
+      "order": 23,
       "id": "hengan-qz",
       "name": "恒安集团（晋江/泉州基地）",
       "city": "泉州",
       "track": "高端装备与智能制造",
-      "roles": ["fab-equip", "plc-debug"],
-      "reason": "连续高速自动化产线规模大，已披露与泉州高校开展实习实训合作，适合查设备维护与产线电气。",
-      "clueUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0325/2025032500170_c.pdf"
+      "priority": "A",
+      "status": "pending",
+      "researchedAt": null,
+      "focusHint": "二期储备：晋江/泉州连续高速自动化产线规模大，重点查产线设备维护与 PLC 电气控制及高校实训合作"
     },
     {
+      "order": 24,
       "id": "huadian-xm",
       "name": "厦门华电开关",
       "city": "厦门",
       "track": "电力电子/储能与配电",
-      "roles": ["ee-test", "tech-support", "equip-elec"],
-      "reason": "本地中高压配电设备核心企业，官网校招含技术储备/质量测试/服务支持，适合与 ABB/施耐德横向对比。",
-      "clueUrl": "https://www.huadianswg.com/cn/news/923.html"
+      "priority": "A",
+      "status": "pending",
+      "researchedAt": null,
+      "focusHint": "二期储备：厦门本地中高压配电开关柜核心企业，横向对比 ABB/施耐德看电气设计、质量测试与技术支持"
     },
     {
+      "order": 25,
       "id": "hprt-xm",
       "name": "厦门汉印实业",
       "city": "厦门",
       "track": "高端装备与智能制造",
-      "roles": ["ee-test", "tech-support"],
-      "reason": "在厦门理工电气与智能制造专场出现过的硬件/电子制造企业，具备实习及维修测试岗位接触入口。",
-      "clueUrl": "https://job.xmut.edu.cn/info/1008/11997.htm"
+      "priority": "B",
+      "status": "pending",
+      "researchedAt": null,
+      "focusHint": "二期储备：厦门理工电气与智能制造专场合作硬件企业，重点查电气测试与技术支持实习入口"
     },
     {
+      "order": 26,
       "id": "dejishen-xm",
       "name": "德基申（厦门）电气",
       "city": "厦门",
       "track": "电力电子/储能与配电",
-      "roles": ["equip-elec", "ee-test"],
-      "reason": "在厦门理工电气专场招募面向电气本科生的配网技术储干，涉及图纸与样品测试，适合作为中小型配电对比样本。",
-      "clueUrl": "https://job.xmut.edu.cn/info/1008/11475.htm"
+      "priority": "B",
+      "status": "pending",
+      "researchedAt": null,
+      "focusHint": "二期储备：厦门理工电气专场配网技术储干企业，重点查配电图纸设计与样品测试对比样本"
     }
-  ]
+  ],
+  "phase2Candidates": []
 }
