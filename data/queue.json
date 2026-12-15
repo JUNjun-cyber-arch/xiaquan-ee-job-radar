@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "dailyTargetCount": 2,
   "items": [
     {
@@ -252,8 +252,8 @@
       "city": "泉州",
       "track": "高端装备与智能制造",
       "priority": "A",
-      "status": "pending",
-      "researchedAt": null,
+      "status": "done",
+      "researchedAt": "2026-12-15",
       "focusHint": "二期储备：晋江/泉州连续高速自动化产线规模大，重点查产线设备维护与 PLC 电气控制及高校实训合作"
     },
     {
@@ -263,8 +263,8 @@
       "city": "厦门",
       "track": "电力电子/储能与配电",
       "priority": "A",
-      "status": "pending",
-      "researchedAt": null,
+      "status": "done",
+      "researchedAt": "2026-12-15",
       "focusHint": "二期储备：厦门本地中高压配电开关柜核心企业，横向对比 ABB/施耐德看电气设计、质量测试与技术支持"
     },
     {
