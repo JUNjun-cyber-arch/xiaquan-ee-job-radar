@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "dailyTargetCount": 2,
   "items": [
     {
@@ -274,8 +274,8 @@
       "city": "厦门",
       "track": "高端装备与智能制造",
       "priority": "B",
-      "status": "pending",
-      "researchedAt": null,
+      "status": "done",
+      "researchedAt": "2026-12-16",
       "focusHint": "二期储备：厦门理工电气与智能制造专场合作硬件企业，重点查电气测试与技术支持实习入口"
     },
     {
@@ -285,8 +285,8 @@
       "city": "厦门",
       "track": "电力电子/储能与配电",
       "priority": "B",
-      "status": "pending",
-      "researchedAt": null,
+      "status": "done",
+      "researchedAt": "2026-12-16",
       "focusHint": "二期储备：厦门理工电气专场配网技术储干企业，重点查配电图纸设计与样品测试对比样本"
     }
   ],
