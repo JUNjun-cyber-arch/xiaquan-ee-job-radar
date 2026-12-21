@@ -14,6 +14,16 @@
     "液冷储能集装箱系统（BMS/PCS/EMS）"
   ],
   "researchedAt": "2026-11-22",
+  "lastTrackedAt": "2026-12-21",
+  "recruitStatus2027": "open-campus",
+  "trackingNote": "2026-12-21 巡检：2027 届“未来星”校招自 10 月启动后推进收尾/补录，Moka 官方门户可达；面向 2028 届的 2027 暑期实习尚未启动（预计 2027 年 3–5 月开放）。",
+  "trackingLogs": [
+    {
+      "date": "2026-12-21",
+      "status": "open-campus",
+      "summary": "核验海辰储能官方 Moka 校招门户（app.mokahr.com/campus-recruitment/hithium/70080）HTTP 200 正常。2027 届校招主招同安总部研发/工艺/设备/质量岗位（含半年首次晋升通道）；未见 2028 届 2027 暑期实习专项开放，后续关注春招同步实习补录。"
+    }
+  ],
   "internshipProfile": {
     "internType": "专项暑期实习 + 长期转正实习（“未来星”提前蓄水池）",
     "summer2MonthOk": "支持暑期 2～3 个月（7–8 月）；日常实习偏好 3 个月以上",
@@ -297,6 +307,13 @@
       "date": "2026-11-22",
       "sourceKind": "official-portal",
       "url": "https://cn.hithium.com/about/careers.html",
+      "lead": null
+    },
+    {
+      "label": "海辰储能官方 Moka 校招网申门户（2026-12-21 实测 HTTP 200）",
+      "date": "2026-12-21",
+      "sourceKind": "official-portal",
+      "url": "https://app.mokahr.com/campus-recruitment/hithium/70080",
       "lead": null
     },
     {

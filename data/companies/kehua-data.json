@@ -17,6 +17,16 @@
     "充电桩"
   ],
   "researchedAt": "2026-11-22",
+  "lastTrackedAt": "2026-12-21",
+  "recruitStatus2027": "open-campus",
+  "trackingNote": "2026-12-21 巡检：2027 届校招秋招进入尾声/补录期，Moka 官方校招门户可达；面向 2028 届的 2027 暑期实习尚未启动（预计 2027 年 3–5 月开放）。",
+  "trackingLogs": [
+    {
+      "date": "2026-12-21",
+      "status": "open-campus",
+      "summary": "核验官方 Moka 校招入口（app.mokahr.com/campus_apply/kehua/92510）HTTP 200 正常。当前主招 2027 届校招（电气/硬件/测试/技术支持/供应链补录与科班计划），未见 2028 届 2027 暑期实习专项放岗；建议 2027 年 3 月起每周复查。"
+    }
+  ],
   "internshipProfile": {
     "internType": "专项暑期实习 + 日常实习",
     "summer2MonthOk": "支持暑假 2～3 个月",
@@ -267,6 +277,13 @@
       "date": "2026-11-22",
       "sourceKind": "official-portal",
       "url": "https://www.kehua.com.cn/join",
+      "lead": null
+    },
+    {
+      "label": "科华数据官方 Moka 校招网申门户（2026-12-21 实测 HTTP 200）",
+      "date": "2026-12-21",
+      "sourceKind": "official-portal",
+      "url": "https://app.mokahr.com/campus_apply/kehua/92510",
       "lead": null
     },
     {

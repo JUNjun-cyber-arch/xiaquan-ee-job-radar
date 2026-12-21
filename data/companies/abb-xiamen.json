@@ -15,6 +15,16 @@
     "数字化智慧配电解决方案"
   ],
   "researchedAt": "2026-11-22",
+  "lastTrackedAt": "2026-12-21",
+  "recruitStatus2027": "open-daily",
+  "trackingNote": "2026-12-21 巡检：官方申请指南可达；厦门基地全年滚动招日常 Intern（多要求 3 月+/每周 3–4 天），2027 暑期专项尚未启动（往年 4–6 月集中开放）。",
+  "trackingLogs": [
+    {
+      "date": "2026-12-21",
+      "status": "open-daily",
+      "summary": "核验 ABB 中国官方申请入口（careers.abb/china/zh/how-to-apply）HTTP 200 正常。2027 届秋招主窗口已收尾，春招通常 2–4 月补录；未见 2027 暑期实习专项简章上线，日常 Intern 维持按业务单元滚动释放，建议重点盯防“ABB中国招聘”与 51job/猎聘厦门列表。"
+    }
+  ],
   "internshipProfile": {
     "internType": "专项暑期实习 + 常年滚动日常 Intern（外企成熟实习通道）",
     "summer2MonthOk": "支持暑期 2 个月（7–8 月）；日常实习通常要求 3～6 个月",
@@ -309,7 +319,7 @@
   "sources": [
     {
       "label": "ABB 中国官方招聘申请指南（careers.abb/china/zh/how-to-apply）",
-      "date": "2026-11-22",
+      "date": "2026-12-21",
       "sourceKind": "official-portal",
       "url": "https://careers.abb/china/zh/how-to-apply",
       "lead": null
