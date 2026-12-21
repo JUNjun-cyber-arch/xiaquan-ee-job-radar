@@ -28,6 +28,30 @@ const VALID_SOURCE_KINDS = new Set(["official-portal", "intern-notice", "campus-
 const VALID_JD_TYPES = new Set(["real-intern-jd", "campus-ref", "unverified"]);
 const VALID_SKILL_LEVELS = new Set(["must", "plus"]);
 const VALID_TASK_MODES = new Set(["纸笔/读图", "Multisim仿真", "学校实验课"]);
+const VALID_RECRUIT_STATUSES = new Set([
+  "open-summer",
+  "open-daily",
+  "pre-heating",
+  "open-campus",
+  "not-opened",
+  "closed",
+  "watch"
+]);
+const VALID_TASK_TYPES = new Set(["new-research", "recruit-track", "mixed"]);
+const RECRUIT_STATUS_LABELS = {
+  "open-summer": "2027 暑期已开招",
+  "open-daily": "日常实习在招",
+  "pre-heating": "2027 预热 / 内推中",
+  "open-campus": "仅校招 / 补录在招",
+  "not-opened": "2027 暑期未启动",
+  closed: "当期已截止",
+  watch: "持续观察中"
+};
+const TASK_TYPE_LABELS = {
+  "new-research": "新企深挖",
+  "recruit-track": "招聘巡检",
+  mixed: "拓展 + 巡检"
+};
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -151,6 +175,10 @@ function validateAndLoad() {
     } else {
       assert(item.researchedAt === null, `queue.items[${idx}] 为 pending 时 researchedAt 必须为 null`);
     }
+    if (Object.hasOwn(item, "lastTrackedAt") && item.lastTrackedAt !== null) {
+      assert(item.status === "done", `queue.items[${idx}] 未完成时不可填写 lastTrackedAt`);
+      assertValidDate(item.lastTrackedAt, `queue.items[${idx}].lastTrackedAt`);
+    }
   }
   for (let i = 1; i <= queue.items.length; i += 1) {
     assert(queueOrders.has(i), `queue.items.order 必须为 1..${queue.items.length} 连续整数（缺少 ${i}）`);
@@ -237,6 +265,28 @@ function validateAndLoad() {
       }
     });
 
+    // 校验可选的 2027 招聘动态追踪字段（兼容历史未巡检档案）
+    const hasTrackingLogs = Object.hasOwn(c, "trackingLogs") && c.trackingLogs !== null;
+    if (hasTrackingLogs) {
+      assert(Array.isArray(c.trackingLogs), `${file}: trackingLogs 必须为数组`);
+      c.trackingLogs.forEach((tl, idx) => {
+        assert(tl && typeof tl === "object" && !Array.isArray(tl), `${file}: trackingLogs[${idx}] 必须为对象`);
+        assertValidDate(tl.date, `${file}: trackingLogs[${idx}].date`);
+        assert(VALID_RECRUIT_STATUSES.has(tl.status), `${file}: trackingLogs[${idx}].status 非法 (${tl.status})`);
+        assert(isNonEmptyString(tl.summary), `${file}: trackingLogs[${idx}].summary 不能为空`);
+      });
+    }
+    const hasAnyTracking =
+      (Object.hasOwn(c, "lastTrackedAt") && c.lastTrackedAt !== null) ||
+      (Object.hasOwn(c, "recruitStatus2027") && c.recruitStatus2027 !== null) ||
+      (Object.hasOwn(c, "trackingNote") && c.trackingNote !== null) ||
+      (hasTrackingLogs && c.trackingLogs.length > 0);
+    if (hasAnyTracking) {
+      assertValidDate(c.lastTrackedAt, `${file}: lastTrackedAt`);
+      assert(VALID_RECRUIT_STATUSES.has(c.recruitStatus2027), `${file}: recruitStatus2027 非法 (${c.recruitStatus2027})`);
+      assert(isNonEmptyString(c.trackingNote), `${file}: trackingNote 不能为空`);
+    }
+
     assert(Array.isArray(c.matchedRoles) && c.matchedRoles.length > 0, `${file}: matchedRoles 不能为空`);
     const seenRoleInCompany = new Set();
     for (const mr of c.matchedRoles) {
@@ -280,6 +330,7 @@ function validateAndLoad() {
       assert(c.city === item.city, `${item.id}: 档案 city ("${c.city}") 与 queue ("${item.city}") 不一致`);
       assert(c.track === item.track, `${item.id}: 档案 track ("${c.track}") 与 queue ("${item.track}") 不一致`);
       assert(c.researchedAt === item.researchedAt, `${item.id}: 档案 researchedAt ("${c.researchedAt}") 与 queue ("${item.researchedAt}") 不一致`);
+      assert((c.lastTrackedAt ?? null) === (item.lastTrackedAt ?? null), `${item.id}: 档案 lastTrackedAt ("${c.lastTrackedAt ?? null}") 与 queue ("${item.lastTrackedAt ?? null}") 不一致`);
     } else {
       assert(!companyMap.has(item.id), `queue.json 标记 pending 的企业 "${item.id}" 不应已有落盘档案`);
     }
@@ -302,10 +353,29 @@ function validateAndLoad() {
     assert(isNonEmptyString(log.batchId) && ID_RE.test(log.batchId), `changelog[${idx}].batchId 不合法`);
     assert(!seenBatchIds.has(log.batchId), `changelog[${idx}].batchId 重复: ${log.batchId}`);
     seenBatchIds.add(log.batchId);
-    assert(Array.isArray(log.addedCompanies) && log.addedCompanies.length > 0, `changelog[${idx}].addedCompanies 不能为空`);
+    if (Object.hasOwn(log, "taskType") && log.taskType !== null) {
+      assert(VALID_TASK_TYPES.has(log.taskType), `changelog[${idx}].taskType 非法 (${log.taskType})`);
+    }
+    assert(Array.isArray(log.addedCompanies), `changelog[${idx}].addedCompanies 必须为数组`);
     for (const cid of log.addedCompanies) {
       assert(companyMap.has(cid), `changelog[${idx}].addedCompanies 引用了未入库企业: ${cid}`);
     }
+    const updatedCompanies = Object.hasOwn(log, "updatedCompanies") && log.updatedCompanies !== null ? log.updatedCompanies : [];
+    assert(Array.isArray(updatedCompanies), `changelog[${idx}].updatedCompanies 必须为数组`);
+    for (const cid of updatedCompanies) {
+      assert(companyMap.has(cid), `changelog[${idx}].updatedCompanies 引用了未入库企业: ${cid}`);
+    }
+    assert(
+      log.addedCompanies.length > 0 || updatedCompanies.length > 0,
+      `changelog[${idx}] 的 addedCompanies 与 updatedCompanies 不能同时为空`
+    );
+    const resolvedTaskType =
+      log.taskType ||
+      (log.addedCompanies.length > 0 && updatedCompanies.length > 0
+        ? "mixed"
+        : updatedCompanies.length > 0
+          ? "recruit-track"
+          : "new-research");
     assert(isNonEmptyString(log.headline), `changelog[${idx}].headline 不能为空`);
     assert(isNonEmptyString(log.keyTakeaway), `changelog[${idx}].keyTakeaway 不能为空`);
     assert(Object.hasOwn(log, "reportFile"), `changelog[${idx}] 必须显式包含 reportFile 字段（可为 null 或 daily-*.md）`);
@@ -329,10 +399,12 @@ function validateAndLoad() {
         batchId: log.batchId,
         day: log.day,
         date: log.date,
+        taskType: resolvedTaskType,
         file: log.reportFile,
         title: titleMatch ? titleMatch[1].trim() : log.headline,
         headline: log.headline,
         addedCompanies: log.addedCompanies,
+        updatedCompanies,
         content
       });
     }
@@ -358,6 +430,16 @@ function buildAggregations({ roles, queue, changelog, companies, skillsCatalog, 
     "negotiable": 0,
     "long-or-senior": 0
   };
+  const recruitStatusCounts = {
+    "open-summer": 0,
+    "open-daily": 0,
+    "pre-heating": 0,
+    "open-campus": 0,
+    "not-opened": 0,
+    closed: 0,
+    watch: 0
+  };
+  let trackedCompaniesCount = 0;
   let summerSupportCount = 0;
   let totalMatchedRoleInstances = 0;
   let realInternJdRoles = 0;
@@ -389,6 +471,12 @@ function buildAggregations({ roles, queue, changelog, companies, skillsCatalog, 
     summerFitCounts[sf] = (summerFitCounts[sf] || 0) + 1;
     if (sf === "fit-8w") {
       summerSupportCount += 1;
+    }
+    if (company.lastTrackedAt) {
+      trackedCompaniesCount += 1;
+      if (company.recruitStatus2027) {
+        recruitStatusCounts[company.recruitStatus2027] = (recruitStatusCounts[company.recruitStatus2027] || 0) + 1;
+      }
     }
 
     // 单企业内技能去重集合（must 优先于 plus，用于计算真实企业级必备/加分覆盖）
@@ -550,6 +638,8 @@ function buildAggregations({ roles, queue, changelog, companies, skillsCatalog, 
       campusRefRoles,
       summerSupportCount,
       summerFitCounts,
+      trackedCompaniesCount,
+      recruitStatusCounts,
       uniqueSkillCount: skillStatsOverall.length,
       cityCounts,
       trackCounts
@@ -577,8 +667,13 @@ function writeSummaryMarkdown(bundle) {
 
   lines.push("# 厦泉电气 2027 暑期/日常实习岗位技能频次总榜（v2 数据契约自动汇总）");
   lines.push("");
+  const rc = overview.recruitStatusCounts || {};
+  const trackingSummary =
+    overview.trackedCompaniesCount > 0
+      ? ` ｜ 已动态巡检：**${overview.trackedCompaniesCount}** 家（2027 暑期已开招 **${rc["open-summer"] || 0}** · 日常在招 **${rc["open-daily"] || 0}** · 预热中 **${rc["pre-heating"] || 0}**）`
+      : "";
   lines.push(
-    `> 生成日期（Asia/Shanghai）：${overview.generatedAt || bundle.generatedAt} ｜ 已深挖：**${overview.totalCompanies} / ${overview.totalQueue}** 家（明确支持暑期 8 周 **${sf["fit-8w"]}** 家 · 4 周短项目 **${sf["short-4w"]}** 家 · 需 3 月+ **${sf["need-3m"]}** 家 · 须协商 **${sf["negotiable"]}** 家 · 长期/顶岗 **${sf["long-or-senior"]}** 家）｜ 岗位条目：**${overview.totalMatchedRoleInstances}** 条（真实实习 JD **${overview.realInternJdRoles}** 条，校招折算 **${overview.campusRefRoles}** 条）｜ 归集技能：**${overview.uniqueSkillCount}** 项`
+    `> 生成日期（Asia/Shanghai）：${overview.generatedAt || bundle.generatedAt} ｜ 已深挖：**${overview.totalCompanies} / ${overview.totalQueue}** 家（明确支持暑期 8 周 **${sf["fit-8w"]}** 家 · 4 周短项目 **${sf["short-4w"]}** 家 · 需 3 月+ **${sf["need-3m"]}** 家 · 须协商 **${sf["negotiable"]}** 家 · 长期/顶岗 **${sf["long-or-senior"]}** 家）${trackingSummary} ｜ 岗位条目：**${overview.totalMatchedRoleInstances}** 条（真实实习 JD **${overview.realInternJdRoles}** 条，校招折算 **${overview.campusRefRoles}** 条）｜ 归集技能：**${overview.uniqueSkillCount}** 项`
   );
   lines.push("");
   lines.push("## 一、全库跨企业实习技能热力总榜（企业去重覆盖 + 岗位提及双口径）");
@@ -616,21 +711,34 @@ function writeSummaryMarkdown(bundle) {
 
   lines.push("## 三、已收录企业一览");
   lines.push("");
-  lines.push("| 企业 | 城市 | 赛道 | 暑期 8 周适配 | 覆盖岗位 | 更新日期 |");
-  lines.push("| :--- | :---: | :--- | :---: | :--- | :---: |");
+  lines.push("| 企业 | 城市 | 赛道 | 暑期 8 周适配 | 2027 招聘状态 / 巡检 | 覆盖岗位 | 建档日期 |");
+  lines.push("| :--- | :---: | :--- | :---: | :---: | :--- | :---: |");
   const roleNameMap = new Map(bundle.roles.map((r) => [r.id, r.shortName]));
   for (const c of companies) {
     const rNames = c.matchedRoles.map((m) => roleNameMap.get(m.roleId) || m.roleId).join(" / ");
+    const trackCell = c.lastTrackedAt
+      ? `${RECRUIT_STATUS_LABELS[c.recruitStatus2027] || c.recruitStatus2027}（${c.lastTrackedAt}）`
+      : "待首次巡检";
     lines.push(
-      `| ${mdCell(c.name)} | ${mdCell(c.city)} | ${mdCell(c.track)} | ${mdCell(c.internshipProfile.summerFit)} | ${mdCell(rNames)} | ${mdCell(c.researchedAt)} |`
+      `| ${mdCell(c.name)} | ${mdCell(c.city)} | ${mdCell(c.track)} | ${mdCell(c.internshipProfile.summerFit)} | ${mdCell(trackCell)} | ${mdCell(rNames)} | ${mdCell(c.researchedAt)} |`
     );
   }
 
   lines.push("");
-  lines.push("## 四、每日深挖动态日志");
+  lines.push("## 四、每日深挖与巡检动态日志");
   lines.push("");
+  const companyNameMap = new Map(companies.map((c) => [c.id, c.name]));
   for (const log of [...changelog].reverse()) {
-    lines.push(`- **Day ${log.day}（${log.date} · ${log.batchId}）**：${log.headline} — ${log.keyTakeaway}`);
+    const added = log.addedCompanies || [];
+    const updated = log.updatedCompanies || [];
+    const tType =
+      log.taskType || (added.length > 0 && updated.length > 0 ? "mixed" : updated.length > 0 ? "recruit-track" : "new-research");
+    const tLabel = TASK_TYPE_LABELS[tType] || tType;
+    const scopeParts = [];
+    if (added.length > 0) scopeParts.push(`新增：${added.map((id) => companyNameMap.get(id) || id).join("、")}`);
+    if (updated.length > 0) scopeParts.push(`巡检：${updated.map((id) => companyNameMap.get(id) || id).join("、")}`);
+    const scopeText = scopeParts.length ? `（${scopeParts.join("；")}）` : "";
+    lines.push(`- **Day ${log.day}（${log.date} · ${log.batchId} · ${tLabel}）**：${log.headline}${scopeText} — ${log.keyTakeaway}`);
   }
   lines.push("");
 

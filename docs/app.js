@@ -46,6 +46,22 @@
     "unverified-lead": "历史线索（待补直链）"
   };
 
+  const RECRUIT_STATUS_META = {
+    "open-summer": { label: "2027 暑期已开招", badgeClass: "badge-ok" },
+    "open-daily": { label: "日常实习在招", badgeClass: "badge-accent" },
+    "pre-heating": { label: "2027 预热 / 内推中", badgeClass: "badge-warn" },
+    "open-campus": { label: "仅校招 / 补录在招", badgeClass: "badge-neutral" },
+    "not-opened": { label: "2027 暑期未启动", badgeClass: "badge-neutral" },
+    closed: { label: "当期已截止", badgeClass: "badge-must" },
+    watch: { label: "持续观察中", badgeClass: "badge-neutral" }
+  };
+
+  const TASK_TYPE_LABELS = {
+    "new-research": "新企深挖",
+    "recruit-track": "招聘巡检",
+    mixed: "拓展 + 巡检"
+  };
+
   const roleMap = new Map(DATA.roles.map((r) => [r.id, r]));
   const companyMap = new Map(DATA.companies.map((c) => [c.id, c]));
   const catalogMap = new Map((DATA.skillsCatalog?.skills || []).map((s) => [s.name, s]));
@@ -281,9 +297,11 @@
   function renderKpis() {
     const ov = DATA.overview;
     const sf = ov.summerFitCounts || {};
+    const rc = ov.recruitStatusCounts || {};
     const citySummary = Object.entries(ov.cityCounts)
       .map(([k, v]) => `${k}命中 ${v}`)
       .join(" · ");
+    const trackedSuffix = ` · 已巡检 ${ov.trackedCompaniesCount || 0} 家${(rc["open-summer"] || 0) > 0 ? ` · 暑期已开招 ${rc["open-summer"]}` : ""}`;
     const masteredCount = DATA.skillStatsOverall.filter((s) => getSkillState(s.name) === "mastered").length;
     const learningCount = DATA.skillStatsOverall.filter((s) => getSkillState(s.name) === "learning").length;
     const trackedCount = Object.values(state.appTracker).filter((v) => v !== "none").length;
@@ -292,7 +310,7 @@
       <div class="kpi-card">
         <div class="kpi-label">已深挖企业 / 队列</div>
         <div class="kpi-value">${ov.totalCompanies} <span style="font-size:0.9rem;color:var(--text-muted)">/ ${ov.totalQueue}</span></div>
-        <div class="kpi-sub">${escapeHtml(citySummary)} · 支持 8 周 ${sf["fit-8w"] || 0} 家</div>
+        <div class="kpi-sub">${escapeHtml(citySummary)} · 支持 8 周 ${sf["fit-8w"] || 0} 家${escapeHtml(trackedSuffix)}</div>
       </div>
       <div class="kpi-card">
         <div class="kpi-label">已拆解岗位方向</div>
@@ -537,7 +555,10 @@
       c.internshipProfile.summer2MonthOk,
       c.internshipProfile.conversionPolicy,
       c.fitForXmut.level,
-      c.fitForXmut.reason
+      c.fitForXmut.reason,
+      c.lastTrackedAt || "",
+      RECRUIT_STATUS_META[c.recruitStatus2027]?.label || "",
+      c.trackingNote || ""
     ];
     for (const mr of c.matchedRoles) {
       parts.push(...mr.officialTitles, mr.internTasks, ...mr.responsibilities);
@@ -603,6 +624,14 @@
           trackerState !== "none"
             ? `<span class="badge badge-ok">${escapeHtml(TRACKER_LABELS[trackerState])}</span>`
             : "";
+        const recruitMeta = c.recruitStatus2027 ? RECRUIT_STATUS_META[c.recruitStatus2027] : null;
+        const recruitBadge = recruitMeta
+          ? `<span class="badge ${recruitMeta.badgeClass}">${escapeHtml(recruitMeta.label)}</span>`
+          : "";
+        const dateBadgeText = c.lastTrackedAt ? `巡检 ${c.lastTrackedAt}` : c.researchedAt;
+        const trackingRow = c.trackingNote
+          ? `<div><dt>最新动态</dt><dd>${escapeHtml(c.trackingNote)}</dd></div>`
+          : "";
 
         return `
           <article class="card company-card">
@@ -613,10 +642,11 @@
                   <span class="badge badge-ok">${escapeHtml(c.city)}</span>
                   <span class="badge ${sfMeta.badgeClass}">${escapeHtml(sfMeta.label)}</span>
                   <span class="badge ${hasRealInternJd ? "badge-accent" : "badge-neutral"}">${hasRealInternJd ? "含往年实习 JD" : "校招参照折算"}</span>
+                  ${recruitBadge}
                   ${trackerBadge}
                 </div>
               </div>
-              <span class="badge badge-neutral">${escapeHtml(c.researchedAt)}</span>
+              <span class="badge badge-neutral">${escapeHtml(dateBadgeText)}</span>
             </header>
 
             <div class="card-content">
@@ -626,6 +656,7 @@
                 <div><dt>出勤时长</dt><dd>${escapeHtml(ip.weeklyDays)}；${escapeHtml(ip.durationReq)}</dd></div>
                 <div><dt>往年窗口</dt><dd>${escapeHtml(ip.openWindowRef)}</dd></div>
                 <div><dt>底线技能</dt><dd>${escapeHtml(topSkills.join(" / "))}</dd></div>
+                ${trackingRow}
               </dl>
             </div>
 
@@ -657,9 +688,13 @@
       `- **时长与出勤**：${ip.durationReq} ｜ ${ip.weeklyDays}`,
       `- **往年窗口参考**：${ip.openWindowRef}`,
       `- **转正机制**：${ip.conversionPolicy}`,
-      `- **快照核验日期**：${c.researchedAt}（基于 2025/2026 公开参考，2027 当期请二次核实）`,
-      ""
+      `- **快照核验日期**：${c.researchedAt}（基于 2025/2026 公开参考，2027 当期请二次核实）`
     ];
+    if (c.lastTrackedAt) {
+      const rLabel = RECRUIT_STATUS_META[c.recruitStatus2027]?.label || c.recruitStatus2027 || "待核实";
+      lines.push(`- **2027 招聘巡检（${c.lastTrackedAt}）**：${rLabel} — ${c.trackingNote || ""}`);
+    }
+    lines.push("");
     for (const mr of c.matchedRoles) {
       const rName = roleMap.get(mr.roleId)?.name || mr.roleId;
       lines.push(`## ${rName}（${mr.jdSourceLabel}）`);
@@ -688,9 +723,35 @@
 
     const ip = c.internshipProfile;
     const sfLabel = SUMMER_FIT_META[ip.summerFit]?.label || "待核实";
+    const trackedMetaSuffix = c.lastTrackedAt ? ` · 巡检于 ${c.lastTrackedAt}` : "";
     document.getElementById("companyDialogMeta").textContent =
-      `${c.city} · ${c.track} · ${sfLabel} · 核验于 ${c.researchedAt}`;
+      `${c.city} · ${c.track} · ${sfLabel} · 核验于 ${c.researchedAt}${trackedMetaSuffix}`;
     document.getElementById("companyDialogTitle").textContent = `${c.name}（${c.fullName}）`;
+
+    const trackingSectionHtml = c.lastTrackedAt
+      ? (() => {
+          const rMeta = RECRUIT_STATUS_META[c.recruitStatus2027] || { label: c.recruitStatus2027 || "持续观察", badgeClass: "badge-neutral" };
+          const logs = Array.isArray(c.trackingLogs) ? [...c.trackingLogs].reverse() : [];
+          const logsHtml = logs.length
+            ? `<ul>${logs
+                .map((tl) => {
+                  const lm = RECRUIT_STATUS_META[tl.status] || { label: tl.status, badgeClass: "badge-neutral" };
+                  return `<li><span class="badge ${lm.badgeClass}">${escapeHtml(lm.label)}</span> <strong>${escapeHtml(tl.date)}</strong>：${escapeHtml(tl.summary)}</li>`;
+                })
+                .join("")}</ul>`
+            : "";
+          return `
+            <div class="dialog-section">
+              <h3>2027 招聘动态巡检记录（最近核验：${escapeHtml(c.lastTrackedAt)}）</h3>
+              <div class="badge-row" style="margin-block-end:8px">
+                <span class="badge ${rMeta.badgeClass}">${escapeHtml(rMeta.label)}</span>
+              </div>
+              <p style="margin-block-end:${logs.length ? "8px" : "0"}">${escapeHtml(c.trackingNote || "")}</p>
+              ${logsHtml}
+            </div>
+          `;
+        })()
+      : "";
 
     const rolesHtml = c.matchedRoles
       .map((mr) => {
@@ -739,6 +800,7 @@
       .join("");
 
     document.getElementById("companyDialogBody").innerHTML = `
+      ${trackingSectionHtml}
       <div class="dialog-section">
         <h3>2027 暑期 / 日常实习可行性档案（基于 2025–2026 批次参考）</h3>
         <dl class="info-kv">
@@ -980,6 +1042,13 @@
       const cardsHtml = groupCompanies
         .map((c) => {
           const sfMeta = SUMMER_FIT_META[c.internshipProfile.summerFit] || { label: "待核实", badgeClass: "badge-neutral" };
+          const recruitMeta = c.recruitStatus2027 ? RECRUIT_STATUS_META[c.recruitStatus2027] : null;
+          const recruitBadge = recruitMeta
+            ? `<span class="badge ${recruitMeta.badgeClass}">${escapeHtml(recruitMeta.label)}</span>`
+            : "";
+          const trackingNoteHtml = c.trackingNote
+            ? `<p style="margin:0;font-size:0.82rem"><strong>最新巡检（${escapeHtml(c.lastTrackedAt)}）：</strong>${escapeHtml(c.trackingNote)}</p>`
+            : "";
           const curStatus = getTrackerState(c.id);
           const optionsHtml = Object.entries(TRACKER_LABELS)
             .map(([val, label]) => `<option value="${escapeHtml(val)}" ${curStatus === val ? "selected" : ""}>${escapeHtml(label)}</option>`)
@@ -988,9 +1057,13 @@
             <div class="timeline-card">
               <div class="timeline-card-top">
                 <button type="button" class="skill-name-btn" data-open-company="${escapeHtml(c.id)}">${escapeHtml(c.name)}（${escapeHtml(c.city)}）</button>
-                <span class="badge ${sfMeta.badgeClass}">${escapeHtml(sfMeta.label)}</span>
+                <div class="badge-row">
+                  <span class="badge ${sfMeta.badgeClass}">${escapeHtml(sfMeta.label)}</span>
+                  ${recruitBadge}
+                </div>
               </div>
               <p class="muted" style="margin:0;font-size:0.82rem">${escapeHtml(c.internshipProfile.openWindowRef)}</p>
+              ${trackingNoteHtml}
               <div class="timeline-card-top">
                 <label class="muted" style="font-size:0.8rem" for="tracker-${escapeHtml(c.id)}">我的投递状态：</label>
                 <select id="tracker-${escapeHtml(c.id)}" class="tracker-select" data-tracker-id="${escapeHtml(c.id)}">${optionsHtml}</select>
@@ -1031,38 +1104,42 @@
       `;
     }
 
-    // 二期候选企业池
+    // 滚动拓展候选企业池
     const candHost = document.getElementById("phase2CandidatesHost");
     const cands = DATA.queue.phase2Candidates || [];
-    candHost.innerHTML = cands
-      .map((cand) => {
-        const href = safeHttpsUrl(cand.clueUrl);
-        const roleChips = cand.roles
-          .map((rid) => `<span class="badge badge-neutral">${escapeHtml(roleMap.get(rid)?.shortName || rid)}</span>`)
-          .join("");
-        return `
-          <article class="card company-card">
-            <header>
-              <div>
-                <h3 class="company-name">${escapeHtml(cand.name)}</h3>
-                <div class="badge-row">
-                  <span class="badge badge-ok">${escapeHtml(cand.city)}</span>
-                  <span class="badge badge-accent">${escapeHtml(cand.track)}</span>
+    if (cands.length === 0) {
+      candHost.innerHTML = `<div class="empty-state">当前候选池暂空；每日雷达运行后将自动发掘新的厦泉电气/自动化企业并补充至此处。</div>`;
+    } else {
+      candHost.innerHTML = cands
+        .map((cand) => {
+          const href = safeHttpsUrl(cand.clueUrl);
+          const roleChips = cand.roles
+            .map((rid) => `<span class="badge badge-neutral">${escapeHtml(roleMap.get(rid)?.shortName || rid)}</span>`)
+            .join("");
+          return `
+            <article class="card company-card">
+              <header>
+                <div>
+                  <h3 class="company-name">${escapeHtml(cand.name)}</h3>
+                  <div class="badge-row">
+                    <span class="badge badge-ok">${escapeHtml(cand.city)}</span>
+                    <span class="badge badge-accent">${escapeHtml(cand.track)}</span>
+                  </div>
                 </div>
+                <span class="badge badge-neutral">储备候选</span>
+              </header>
+              <div class="card-content">
+                <div class="badge-row">${roleChips}</div>
+                <p style="margin:0">${escapeHtml(cand.reason)}</p>
               </div>
-              <span class="badge badge-neutral">二期储备</span>
-            </header>
-            <div class="card-content">
-              <div class="badge-row">${roleChips}</div>
-              <p style="margin:0">${escapeHtml(cand.reason)}</p>
-            </div>
-            <footer>
-              ${href ? `<a class="source-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">查看公开来源线索</a>` : `<span class="muted">线索待核实</span>`}
-            </footer>
-          </article>
-        `;
-      })
-      .join("");
+              <footer>
+                ${href ? `<a class="source-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">查看公开来源线索</a>` : `<span class="muted">线索待核实</span>`}
+              </footer>
+            </article>
+          `;
+        })
+        .join("");
+    }
   }
 
   /* =========================================================================
@@ -1122,10 +1199,17 @@
     document.getElementById("changelogTimeline").innerHTML = [...DATA.changelog]
       .reverse()
       .map((item) => {
-        const names = item.addedCompanies.map((id) => companyMap.get(id)?.name || id).join(" + ");
+        const added = item.addedCompanies || [];
+        const updated = item.updatedCompanies || [];
+        const taskType =
+          item.taskType || (added.length > 0 && updated.length > 0 ? "mixed" : updated.length > 0 ? "recruit-track" : "new-research");
+        const typeLabel = TASK_TYPE_LABELS[taskType] || taskType;
+        const parts = [];
+        if (added.length > 0) parts.push(`新增：${added.map((id) => companyMap.get(id)?.name || id).join(" + ")}`);
+        if (updated.length > 0) parts.push(`巡检：${updated.map((id) => companyMap.get(id)?.name || id).join("、")}`);
         return `
           <div class="changelog-item">
-            <div class="changelog-meta">DAY ${escapeHtml(item.day)} · ${escapeHtml(item.date)} · 批次 ${escapeHtml(item.batchId)} · 新增：${escapeHtml(names)}</div>
+            <div class="changelog-meta">DAY ${escapeHtml(item.day)} · ${escapeHtml(item.date)} · ${escapeHtml(typeLabel)} · 批次 ${escapeHtml(item.batchId)}${parts.length ? ` · ${escapeHtml(parts.join(" ｜ "))}` : ""}</div>
             <div style="font-weight:700;margin-block-end:4px">${escapeHtml(item.headline)}</div>
             <p class="muted" style="margin:0">${escapeHtml(item.keyTakeaway)}</p>
           </div>
@@ -1136,7 +1220,7 @@
     document.getElementById("queueTableHost").innerHTML = `
       <div tabindex="0" role="region" aria-labelledby="queue-caption" class="table-wrapper">
         <table class="radar-table">
-          <caption id="queue-caption">${DATA.overview.totalQueue} 家厦泉目标企业每日深挖排期（每天推进 ${DATA.queue.dailyTargetCount} 家）</caption>
+          <caption id="queue-caption">${DATA.overview.totalQueue} 家厦泉目标企业滚动清单与巡检状态（支持自主拓展与招聘动态追踪）</caption>
           <thead>
             <tr>
               <th>序号 / 企业</th>
@@ -1151,8 +1235,13 @@
             ${DATA.queue.items
               .map((it) => {
                 const isDone = it.status === "done";
+                const comp = isDone ? companyMap.get(it.id) : null;
+                const rMeta = comp?.recruitStatus2027 ? RECRUIT_STATUS_META[comp.recruitStatus2027] : null;
+                const trackedLine = it.lastTrackedAt
+                  ? `<div style="margin-block-start:4px"><span class="badge ${rMeta ? rMeta.badgeClass : "badge-neutral"}">${escapeHtml(rMeta ? rMeta.label : "已巡检")} · 巡检 ${escapeHtml(it.lastTrackedAt)}</span></div>`
+                  : "";
                 const statusBadge = isDone
-                  ? `<span class="badge badge-ok">已完成（${escapeHtml(it.researchedAt)}）</span>`
+                  ? `<span class="badge badge-ok">已完成（${escapeHtml(it.researchedAt)}）</span>${trackedLine}`
                   : `<span class="badge badge-neutral">待深挖</span>`;
                 const nameHtml = isDone
                   ? `<button type="button" class="skill-name-btn" data-open-company="${escapeHtml(it.id)}">#${escapeHtml(it.order)} ${escapeHtml(it.name)}</button>`
