@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "dailyTargetCount": 2,
   "items": [
     {
@@ -24,6 +24,7 @@
       "priority": "S",
       "status": "done",
       "researchedAt": "2026-11-22",
+      "lastTrackedAt": "2026-12-22",
       "focusHint": "泉州洛江上市装备龙头，重点扒设备电气设计与PLC调试/售后"
     },
     {
@@ -59,6 +60,7 @@
       "priority": "S",
       "status": "done",
       "researchedAt": "2026-11-22",
+      "lastTrackedAt": "2026-12-22",
       "focusHint": "全球继电器龙头，重点扒设备电气/自动化装备开发/产品测试岗"
     },
     {
@@ -70,6 +72,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-22",
+      "lastTrackedAt": "2026-12-22",
       "focusHint": "外企中低压配电与工业自动化，对比ABB看实习门槛与岗位差异"
     },
     {
@@ -303,18 +306,21 @@
       "researchedAt": "2026-12-21",
       "lastTrackedAt": "2026-12-21",
       "focusHint": "自主拓展：中国航天科工旗下集美灌口机器人系统集成“小巨人”，重点扒 PLC 调试、电气设计与售后调试实习"
+    },
+    {
+      "order": 28,
+      "id": "minghan-xm",
+      "name": "厦门明翰电气",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "priority": "A",
+      "status": "done",
+      "researchedAt": "2026-12-22",
+      "lastTrackedAt": "2026-12-22",
+      "focusHint": "候选转正：翔安火炬园国家级配电小巨人（ABB 联合制造商），重点扒中低压开关柜电气设计、DTU/TTU 配网自动化与 35kV 继保技术支持"
     }
   ],
   "phase2Candidates": [
-    {
-      "id": "minghan-xm",
-      "name": "厦门明翰电气股份有限公司",
-      "city": "厦门",
-      "track": "电力电子/储能与配电",
-      "roles": ["equip-elec", "plc-debug", "tech-support"],
-      "reason": "厦门本地智能配电与综合能源企业，公开招聘含 35kV 及以下继电保护/二次回路调试、CAD 电气设计与配电技术支持，适合与 ABB/华电开关/德基申横向对比。",
-      "clueUrl": "https://www.minghan.com.cn/cn/Index.aspx"
-    },
     {
       "id": "motic-electric-xm",
       "name": "麦克奥迪（厦门）电气科技有限公司",
@@ -332,6 +338,33 @@
       "roles": ["fab-equip", "ee-test"],
       "reason": "泉州鲤城 A 股上市专精特新“小巨人”（603678），高端电容器龙头，官网公开五天八小时+免费午餐，招收电气/自动化类设备工程师与可靠性测试方向。",
       "clueUrl": "https://www.torch.cn/"
+    },
+    {
+      "id": "evada-xm",
+      "name": "厦门市爱维达电子有限公司",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "roles": ["ee-test", "equip-elec", "tech-support"],
+      "reason": "海沧国家级专精特新“小巨人”，专注 UPS 电源、储能 PCS 与逆变器电能变换，校招明确招收电气/电力电子本科电源硬件与测试方向，可与科华数据横向对比。",
+      "clueUrl": "https://www.evadaups.com/joinus/38.html"
+    },
+    {
+      "id": "eastasia-mach-xm",
+      "name": "厦门东亚机械工业股份有限公司（捷豹空压机）",
+      "city": "厦门",
+      "track": "高端装备与智能制造",
+      "roles": ["equip-elec", "plc-debug", "fab-equip"],
+      "reason": "同安区 A 股上市高端装备企业（301028，品牌捷豹空压机/关联主体鼎熔岩科技），招聘机电、电气、PLC 变频控制与产线自动化研发岗。",
+      "clueUrl": "https://www.jaguar-compressor.com/recruit"
+    },
+    {
+      "id": "qunfeng-qz",
+      "name": "福建群峰机械有限公司",
+      "city": "泉州",
+      "track": "高端装备与智能制造",
+      "roles": ["equip-elec", "plc-debug", "tech-support"],
+      "reason": "泉州南安国家级专精特新“小巨人”，专注机电液一体化制砖/固废资源化产线与 AI 视觉质检装备，校招覆盖电气、自动化 PLC 控制与现场调试。",
+      "clueUrl": "https://www.qunfeng.com/xiaoyuanzhaopin.html"
     }
   ]
 }

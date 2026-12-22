@@ -15,6 +15,16 @@
     "装备智控自动化系统"
   ],
   "researchedAt": "2026-11-22",
+  "lastTrackedAt": "2026-12-22",
+  "recruitStatus2027": "open-campus",
+  "trackingNote": "2026-12-22 巡检：官网 2027 校招专题页（xiaoyuanzhaopin2027.htm）在线在招（研发 40 人 5-15K/月、售后 25 人 4-6K/月含电气自动化），附七险一金/免费宿舍/双休；未设 2028 届独立暑期批次，2027 年 3–4 月直联 hr@nflg.com 协商。",
+  "trackingLogs": [
+    {
+      "date": "2026-12-22",
+      "status": "open-campus",
+      "summary": "核验官网 2027 届校园招聘专题页（www.nflg.com/hr/xiaoyuanzhaopin2027.htm）HTTP 200 正常，并将历史官网未核验线索升级为官方直链。当前主招 2027 届应届生（研发类 40 人 5-15K、售后服务类 25 人 4-6K+出差补贴，明文含电气工程及其自动化与看懂电路图要求），配七险一金、免费宿舍、福利食堂与周末双休；未单设面向 2028 届的 8 周暑期夏令营。"
+    }
+  ],
   "internshipProfile": {
     "internType": "日常/暑期直招实习（较少大规模独立网申，需主动直联 HR 或走省内高校宣讲）",
     "summer2MonthOk": "支持 2～3 个月以上（具体按部门排期协商）",
@@ -244,11 +254,11 @@
   },
   "sources": [
     {
-      "label": "南方路机官网招聘与校招公告线索（nflg.com）",
-      "date": "2026-11-22",
-      "sourceKind": "unverified-lead",
-      "url": null,
-      "lead": "nflg.com 官网招聘栏目线索（待核验直达 URL 及可协商 8 周暑期部门）"
+      "label": "南方路机官网 2027 年校园招聘专题页（2026-12-22 实测 HTTP 200）",
+      "date": "2026-12-22",
+      "sourceKind": "official-portal",
+      "url": "https://www.nflg.com/hr/xiaoyuanzhaopin2027.htm",
+      "lead": null
     },
     {
       "label": "高校就业网南方路机宣讲与培养简章线索（jlu.edu.cn / nankai.edu.cn / sdu.edu.cn）",

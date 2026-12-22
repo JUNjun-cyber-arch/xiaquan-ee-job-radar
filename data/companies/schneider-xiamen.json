@@ -14,6 +14,16 @@
     "UPS 及配电自动化成套产品"
   ],
   "researchedAt": "2026-11-22",
+  "lastTrackedAt": "2026-12-22",
+  "recruitStatus2027": "open-campus",
+  "trackingNote": "2026-12-22 巡检：2027 施耐德电气秋招专题（四大新星+AI 星火实习生计划）在线，但暑期实习专页（shixisheng.html）仍停留往期版本尚未更新为 2027 暑期计划；预计 2027 年 3–5 月刷新暑期与日常 Intern 放岗。",
+  "trackingLogs": [
+    {
+      "date": "2026-12-22",
+      "status": "open-campus",
+      "summary": "核验施耐德中国校招专题页（zhipin.com/zt/schneider/index.html 与 xingyipeixunsheng.html）HTTP 200 正常，2027 秋招四大新星计划及 AI 星火实习生计划在线；原暑期实习专页（shixisheng.html）仍展示“2026暑期实习生计划”历史内容且导航暂未挂出 2027 暑期链接，se.com 官网探测返回 403/超时。建议 2027 年 3 月起重点盯紧公众号与智联/直聘厦门日常及暑期 Intern 更新。"
+    }
+  ],
   "internshipProfile": {
     "internType": "专项暑期实习（商业/供应链新星预科）+ 常年日常 Intern（Intern-to-Fulltime 强转正）",
     "summer2MonthOk": "支持暑期约 3 个月（通常 6–9 月，需核对期末考试周衔接）；日常实习 3～6 个月",
@@ -190,8 +200,22 @@
       "lead": null
     },
     {
-      "label": "施耐德电气 2025 年暑期实习生项目专页（zhipin.com/zt/schneider/shixisheng.html）",
-      "date": "2026-11-25",
+      "label": "施耐德电气 2027 秋季校园招聘专题首页（2026-12-22 实测 HTTP 200）",
+      "date": "2026-12-22",
+      "sourceKind": "official-portal",
+      "url": "https://www.zhipin.com/zt/schneider/index.html",
+      "lead": null
+    },
+    {
+      "label": "施耐德电气 2027 校招星熠培训生与 AI 星火实习专页（2026-12-22 实测 HTTP 200）",
+      "date": "2026-12-22",
+      "sourceKind": "official-portal",
+      "url": "https://www.zhipin.com/zt/schneider/xingyipeixunsheng.html",
+      "lead": null
+    },
+    {
+      "label": "施耐德电气往期暑期实习生项目专页（2026-12-22 复核仍为 2026 暑期页面，待 2027 春季更新）",
+      "date": "2026-12-22",
       "sourceKind": "intern-notice",
       "url": "https://www.zhipin.com/zt/schneider/shixisheng.html",
       "lead": null
