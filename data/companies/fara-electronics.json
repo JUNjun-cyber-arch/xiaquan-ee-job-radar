@@ -15,6 +15,16 @@
     "金属化薄膜产线自动化装备"
   ],
   "researchedAt": "2026-11-23",
+  "lastTrackedAt": "2026-12-23",
+  "recruitStatus2027": "open-campus",
+  "trackingNote": "2026-12-23 巡检：升级官网 jobs.html 与 contact.html 直链（HTTP 200），当前海沧基地在招本科设备工程师 20 人（明确 PLC 梯形图/ST 与 C#/LabVIEW 上位机优先）及工艺工程师 20 人，邮箱 farahr@faratronic.com.cn；暂未单设大三 8 周暑期批次，2027 年 3–4 月须主动邮件或双选会直联协商。",
+  "trackingLogs": [
+    {
+      "date": "2026-12-23",
+      "status": "open-campus",
+      "summary": "消除历史官网未核验线索：实测 faratronic.com.cn 重定向至 https://www.faratronic.com/，官网招聘页（jobs.html）与联系页（contact.html）均 HTTP 200 正常。核实海沧当前在招设备工程师（本科，20 人，PLC 梯形图/ST + C#/LabVIEW 上位机优先）、工艺工程师（本科，20 人）及设备维护技术员（大专，60 人，夜班），投递邮箱 farahr@faratronic.com.cn；仍无独立大三 8 周暑期网申，2027 春季须直联沟通。"
+    }
+  ],
   "internshipProfile": {
     "internType": "以校园招聘衔接的「毕业前顶岗/见习转正实习」为主（较少针对非应届生的独立暑期网申）",
     "summer2MonthOk": "较少独立大三 2 个月暑期网申（多为大四/毕业前顶岗见习，大三暑期需春季直联 HR 协商）",
@@ -242,18 +252,25 @@
   },
   "sources": [
     {
-      "label": "法拉电子官方招聘与设备/工艺工程师 JD 线索（faratronic.com.cn）",
-      "date": "2026-11-23",
-      "sourceKind": "unverified-lead",
-      "url": null,
-      "lead": "faratronic.com.cn 官方招聘线索（待核验直达 URL 及 PLC/上位机具体岗位原文）"
+      "label": "法拉电子官网人才招聘专栏（设备工程师 20 人/工艺工程师 20 人/维护技工 60 人，2026-12-23 实测 HTTP 200）",
+      "date": "2026-12-23",
+      "sourceKind": "official-portal",
+      "url": "https://www.faratronic.com/jobs.html",
+      "lead": null
     },
     {
-      "label": "高校就业网与招聘平台法拉电子校招/顶岗见习简章线索（fjpit.edu.cn / wondercv / nowcoder）",
-      "date": "2026-11-23",
+      "label": "法拉电子官网联系我们与海沧总部坐标（faratronic.com/contact.html，2026-12-23 实测 HTTP 200）",
+      "date": "2026-12-23",
+      "sourceKind": "official-portal",
+      "url": "https://www.faratronic.com/contact.html",
+      "lead": null
+    },
+    {
+      "label": "高校就业网与招聘平台法拉电子校招/顶岗见习简章线索（xidian.edu.cn / fjpit.edu.cn / wondercv / nowcoder）",
+      "date": "2026-12-23",
       "sourceKind": "unverified-lead",
       "url": null,
-      "lead": "fjpit.edu.cn / wondercv / nowcoder 顶岗见习食宿与大三暑期情况线索（待补直链）"
+      "lead": "xidian.edu.cn / fjpit.edu.cn / wondercv 顶岗见习食宿（五天 7.5h/免费两人间/免费三餐）与大三暑期情况线索（待补直链）"
     }
   ]
 }

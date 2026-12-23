@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "dailyTargetCount": 2,
   "items": [
     {
@@ -84,6 +84,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-23",
+      "lastTrackedAt": "2026-12-23",
       "focusHint": "薄膜电容全球龙头，扒设备电气/测试与产线自动化岗"
     },
     {
@@ -95,6 +96,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-23",
+      "lastTrackedAt": "2026-12-23",
       "focusHint": "翔安显示面板大厂，扒设备工程师/厂务电气真实倒班与培养情况"
     },
     {
@@ -117,6 +119,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-24",
+      "lastTrackedAt": "2026-12-23",
       "focusHint": "翔安晶圆厂，扒设备工程师/厂务电力系统要求与暑期项目详情"
     },
     {
@@ -318,6 +321,18 @@
       "researchedAt": "2026-12-22",
       "lastTrackedAt": "2026-12-22",
       "focusHint": "候选转正：翔安火炬园国家级配电小巨人（ABB 联合制造商），重点扒中低压开关柜电气设计、DTU/TTU 配网自动化与 35kV 继保技术支持"
+    },
+    {
+      "order": 29,
+      "id": "evada-xm",
+      "name": "厦门爱维达电子",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "priority": "A",
+      "status": "done",
+      "researchedAt": "2026-12-23",
+      "lastTrackedAt": "2026-12-23",
+      "focusHint": "候选转正：海沧国家级专精特新重点“小巨人”暨厦理横向合作企业，专注 UPS/储能 PCS/逆变器，重点扒电源硬件应力测试、功率硬件与技术支持"
     }
   ],
   "phase2Candidates": [
@@ -340,15 +355,6 @@
       "clueUrl": "https://www.torch.cn/"
     },
     {
-      "id": "evada-xm",
-      "name": "厦门市爱维达电子有限公司",
-      "city": "厦门",
-      "track": "电力电子/储能与配电",
-      "roles": ["ee-test", "equip-elec", "tech-support"],
-      "reason": "海沧国家级专精特新“小巨人”，专注 UPS 电源、储能 PCS 与逆变器电能变换，校招明确招收电气/电力电子本科电源硬件与测试方向，可与科华数据横向对比。",
-      "clueUrl": "https://www.evadaups.com/joinus/38.html"
-    },
-    {
       "id": "eastasia-mach-xm",
       "name": "厦门东亚机械工业股份有限公司（捷豹空压机）",
       "city": "厦门",
@@ -365,6 +371,15 @@
       "roles": ["equip-elec", "plc-debug", "tech-support"],
       "reason": "泉州南安国家级专精特新“小巨人”，专注机电液一体化制砖/固废资源化产线与 AI 视觉质检装备，校招覆盖电气、自动化 PLC 控制与现场调试。",
       "clueUrl": "https://www.qunfeng.com/xiaoyuanzhaopin.html"
+    },
+    {
+      "id": "gold-stone-qz",
+      "name": "福建省金石能源股份有限公司",
+      "city": "泉州",
+      "track": "高端装备与智能制造",
+      "roles": ["equip-elec", "plc-debug", "fab-equip"],
+      "reason": "泉州晋江/鲤城/台商区国家级专精特新“小巨人”暨高效太阳电池装备与技术国家工程研究中心，主攻 GW 级 HBC 光伏整线智能装备，常态招募电气设计与非标自动化设备工程师。",
+      "clueUrl": "https://www.g-solar.com/join-us.html"
     }
   ]
 }

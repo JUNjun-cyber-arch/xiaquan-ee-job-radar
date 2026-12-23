@@ -15,6 +15,16 @@
     "Micro-LED 新型显示产线"
   ],
   "researchedAt": "2026-11-23",
+  "lastTrackedAt": "2026-12-23",
+  "recruitStatus2027": "open-campus",
+  "trackingNote": "2026-12-23 巡检：官网 tianma.cn 已切换至 Moka 2027 校招门户（campus-recruitment/tianma/170490，在招 134 岗含厦门电路设计/自动化/MES运营），社招门户 99441 持续更新至 12-22；暂未开启面向 2028 届的 2027 T-MAN 暑期专项，预计 2027 年 3–5 月开放。",
+  "trackingLogs": [
+    {
+      "date": "2026-12-23",
+      "status": "open-campus",
+      "summary": "实测天马官网（www.tianma.cn）与最新 Moka 2027 届校园招聘系统（app.mokahr.com/campus-recruitment/tianma/170490）均 HTTP 200 正常，当前挂牌 134 个 2027 届校招岗（含厦门自动化岗、电路设计岗、MES 运营岗等），未设实习专项筛选开关；社招 99441 在招 590 岗且设备岗更新至 2026-12-22。面向 2028 届的 2027 T-MAN 暑期 8 周专项暂未启动，2027 年 3 月起高频盯紧 170490 门户刷新。"
+    }
+  ],
   "internshipProfile": {
     "internType": "T-MAN 专项暑期实习（春季开放）+ 常年日常/顶岗实习",
     "summer2MonthOk": "支持暑期约 2 个月（7–8 月）；日常/顶岗实习偏好 3 个月以上",
@@ -244,18 +254,32 @@
   },
   "sources": [
     {
-      "label": "厦门大学就业网天马光电子招聘与 T-MAN 培养说明（smcareer.xmu.edu.cn）",
-      "date": "2026-11-25",
+      "label": "天马微电子官网首页（链接至最新 Moka 2027 届校园招聘系统，2026-12-23 实测 HTTP 200）",
+      "date": "2026-12-23",
+      "sourceKind": "official-portal",
+      "url": "https://www.tianma.cn/",
+      "lead": null
+    },
+    {
+      "label": "天马微电子 2027 届校园招聘官方 Moka 门户（在招 134 岗含厦门自动化/电路设计，2026-12-23 实测 HTTP 200）",
+      "date": "2026-12-23",
+      "sourceKind": "official-portal",
+      "url": "https://app.mokahr.com/campus-recruitment/tianma/170490",
+      "lead": null
+    },
+    {
+      "label": "厦门大学就业网天马光电子招聘与 T-MAN 培养说明（smcareer.xmu.edu.cn，2026-12-23 复测 HTTP 200）",
+      "date": "2026-12-23",
       "sourceKind": "campus-notice",
       "url": "https://smcareer.xmu.edu.cn/info/1008/30945.htm",
       "lead": null
     },
     {
       "label": "高校就业网与平台厦门天马设备/厂务电气/电测暑期实习与倒班面经线索（fzu.edu.cn / ustc.edu.cn / zhipin / nowcoder）",
-      "date": "2026-11-23",
+      "date": "2026-12-23",
       "sourceKind": "unverified-lead",
       "url": null,
-      "lead": "fzu.edu.cn / ustc.edu.cn / zhipin 翔安专项暑期 2 个月、补贴及色觉体检细则线索（待补直链）"
+      "lead": "fzu.edu.cn / ustc.edu.cn / zhipin 翔安专项暑期 2 个月、日薪补贴及色觉体检细则线索（待 2027 春季暑期公告核实）"
     }
   ]
 }

@@ -14,6 +14,16 @@
     "高压 BCD 电源管理与车规级芯片代工"
   ],
   "researchedAt": "2026-11-24",
+  "lastTrackedAt": "2026-12-23",
+  "recruitStatus2027": "open-campus",
+  "trackingNote": "2026-12-23 巡检：官网简历投递与薪酬福利子页（dlyResume.asp / compensations.asp）HTTP 200 正常，主通道维持直投 Jobs@uscxm.com 面向 2027 届设备/制造课长/工艺岗；面向 2028 届的 2027 年 4 周暑期项目暨提前批尚未启动，预计 2027 年 4–5 月开放。",
+  "trackingLogs": [
+    {
+      "date": "2026-12-23",
+      "status": "open-campus",
+      "summary": "实测联芯官网（uscxm.com/Chinese/Careers/dlyResume.asp 与 compensations.asp）及华中大往期暑期参考页均 HTTP 200（官网挂接的 xmrc.com.cn 职缺外链本次 SSL 握手超时）。确认当前仍为 2027 届校招直投 Jobs@uscxm.com 周期（本科招设备工程师、制造课长），面向 2028 届的 4 周暑期实习项目暂未开启，2027 年 4 月底起重点复查「联芯英才」公众号与 Jobs@uscxm.com 格式公告。"
+    }
+  ],
   "internshipProfile": {
     "internType": "官方「暑期实习生项目暨校招提前批」+ 资深工程师 1 对 1 带教",
     "summer2MonthOk": "支持暑期专项实习（官方暑期实习暨提前批通常为 7 月下旬–8 月下旬约 4 周；如需拉满 2 个月可在面试时协商日常实习衔接）",
@@ -202,18 +212,32 @@
   },
   "sources": [
     {
-      "label": "华中科技大学就业网联芯 2025 年暑期实习项目暨提前批公告（job.hust.edu.cn）",
-      "date": "2026-11-25",
+      "label": "联芯集成电路官网「简历投递」与邮箱格式说明（uscxm.com/Chinese/Careers/dlyResume.asp，2026-12-23 实测 HTTP 200）",
+      "date": "2026-12-23",
+      "sourceKind": "official-portal",
+      "url": "https://www.uscxm.com/Chinese/Careers/dlyResume.asp",
+      "lead": null
+    },
+    {
+      "label": "联芯集成电路官网「薪酬福利」与公寓班车说明（uscxm.com/Chinese/Careers/compensations.asp，2026-12-23 实测 HTTP 200）",
+      "date": "2026-12-23",
+      "sourceKind": "official-portal",
+      "url": "https://www.uscxm.com/Chinese/Careers/compensations.asp",
+      "lead": null
+    },
+    {
+      "label": "华中科技大学就业网联芯 2025 年暑期实习项目暨提前批公告（job.hust.edu.cn，2026-12-23 复测 HTTP 200）",
+      "date": "2026-12-23",
       "sourceKind": "intern-notice",
       "url": "https://job.hust.edu.cn/zpinfo3/2280264.htm",
       "lead": null
     },
     {
-      "label": "高校就业网与招聘平台联芯设备工程师（EE）/厂务岗位及福利讨论线索（xmu.edu.cn / fit.edu.cn / jobui）",
-      "date": "2026-11-24",
+      "label": "高校就业网与招聘平台联芯 2027 届设备工程师（EE）/厂务岗位及暑期日薪讨论线索（fzu.edu.cn / xmu.edu.cn / jobui）",
+      "date": "2026-12-23",
       "sourceKind": "unverified-lead",
       "url": null,
-      "lead": "xmu.edu.cn / fit.edu.cn / jobui 设备岗校招参照与实习津贴待核实线索（待补直链）"
+      "lead": "fzu.edu.cn / xmu.edu.cn 2027 届设备岗校招参照与本科暑期实习日薪/名额待 2027-05 公告核实线索"
     }
   ]
 }
