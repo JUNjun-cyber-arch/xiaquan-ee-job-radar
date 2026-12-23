@@ -18,15 +18,15 @@ window.__RADAR_DATA__ = {
       "negotiable": 10,
       "long-or-senior": 10
     },
-    "trackedCompaniesCount": 12,
+    "trackedCompaniesCount": 17,
     "recruitStatusCounts": {
       "open-summer": 0,
       "open-daily": 1,
       "pre-heating": 0,
-      "open-campus": 9,
+      "open-campus": 11,
       "not-opened": 0,
       "closed": 0,
-      "watch": 2
+      "watch": 5
     },
     "uniqueSkillCount": 28,
     "cityCounts": {
@@ -223,6 +223,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-11-24",
+        "lastTrackedAt": "2026-12-21",
         "focusHint": "跨厦泉双基地，对比光电芯片设备工程与厂务动力电气岗"
       },
       {
@@ -246,6 +247,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-11-25",
+        "lastTrackedAt": "2026-12-22",
         "focusHint": "海沧功率半导体晶圆制造，扒设备工程与测试岗"
       },
       {
@@ -257,6 +259,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-11-25",
+        "lastTrackedAt": "2026-12-22",
         "focusHint": "（已前置优先补齐泉州与 PLC 样本）南安 5G 智能工厂标杆，重点核实设施运维/产线电气与 PLC 编程岗"
       },
       {
@@ -268,6 +271,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-11-26",
+        "lastTrackedAt": "2026-12-22",
         "focusHint": "（已前置优先补齐泉州装备与 PLC 样本）泉州洛江北交所上市装备厂，对比南方路机看厂内联调与电控要求"
       },
       {
@@ -279,6 +283,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-11-26",
+        "lastTrackedAt": "2026-12-22",
         "focusHint": "海沧智能制造与电子产品测试大户，扒自动化电气与测试工程岗"
       },
       {
@@ -3070,6 +3075,16 @@ window.__RADAR_DATA__ = {
         "车规级 Mini/Micro LED 芯片"
       ],
       "researchedAt": "2026-11-24",
+      "lastTrackedAt": "2026-12-21",
+      "recruitStatus2027": "watch",
+      "trackingNote": "2026-12-21 巡检：未找到官方校招门户直链或 2027 暑期实习公告，公开线索以社招为主（如 2026-12-03 厦门/泉州三安集成设备工程师社招，要求 2 年以上经验）；long-or-senior / autumn-watch 维持，现有来源保持 unverified-lead 不升级。",
+      "trackingLogs": [
+        {
+          "date": "2026-12-21",
+          "status": "watch",
+          "summary": "公开搜索未见官方校招门户直链与面向 2028 届的 2027 暑期公告；智联等平台线索为社招/校招混合岗位，2026-12-03 厦门/泉州三安集成社招设备工程师要求 2 年以上经验。无推翻 long-or-senior 判断的证据。"
+        }
+      ],
       "internshipProfile": {
         "internType": "日常/毕业前顶岗见习 + 秋招提前批直接衔接（较少针对大三的独立暑期专项网申）",
         "summer2MonthOk": "较少独立大三 2 个月暑期网申（以日常/毕业顶岗见习及 7–8 月秋招提前批为主；大三暑期需春季直联 HR 协商）",
@@ -3578,6 +3593,16 @@ window.__RADAR_DATA__ = {
         "8 英寸 SiC 功率器件芯片生产线（士兰集宏）"
       ],
       "researchedAt": "2026-11-25",
+      "lastTrackedAt": "2026-12-22",
+      "recruitStatus2027": "open-campus",
+      "trackingNote": "2026-12-22 巡检：2027 届校招在招（设备工程师厦门海沧、本科、电气/自动化、英语四级及以上；简章载设备工程师本科 80 人、测试设备工程师 8 人），官方校招网申系统可达；未见面向 2028 届的 2027 暑期独立 JD，long-or-senior / autumn-watch 维持。",
+      "trackingLogs": [
+        {
+          "date": "2026-12-22",
+          "status": "open-campus",
+          "summary": "智联「2027届-设备工程师」在招（7 天前更新），哈工大就业网校招简章载设备工程师本科 80 人、测试设备工程师 8 人；来源 HEAD 检查厦大管理学院就业网与官方校招网申 silanslw.zhiye.com 均 200，厦大嘉庚生产实习生页 403（疑似反爬，待浏览器复查，未判失效）。"
+        }
+      ],
       "internshipProfile": {
         "internType": "秋招/春招正式校招为主 + 产线「生产实习生」及毕业前实习留用通道（暂未见独立大三 2 个月研发暑期统招网申）",
         "summer2MonthOk": "较少独立大三 2 个月研发暑期网申；士兰明镓在本地高校招收「生产实习生」（需穿无尘服且白夜两班倒），大三暑期工程岗须春季直联 HR 协商",
@@ -3855,6 +3880,16 @@ window.__RADAR_DATA__ = {
         "智牧机器人与智能硬件电控平台"
       ],
       "researchedAt": "2026-11-25",
+      "lastTrackedAt": "2026-12-22",
+      "recruitStatus2027": "open-campus",
+      "trackingNote": "2026-12-22 巡检：2027 届「百川生」校招在招，公开线索以销售/区域管培为主，未见南安电气设计/生产技术方向 2027 届新公告及面向 2028 届的 2027 暑期独立 JD；long-or-senior / autumn-watch 维持，2027 年 3–4 月春招季复查制造类岗位。",
+      "trackingLogs": [
+        {
+          "date": "2026-12-22",
+          "status": "open-campus",
+          "summary": "2027 届百川生校招在招（公开线索以销售管培为主，培训地厦门总部）；来源 HEAD 检查 NCSS 电气设计百川生页 200，厦大嘉庚两页 403、东华大学 2027 届全球校招页超时，均待浏览器复查，未直接标失效。"
+        }
+      ],
       "internshipProfile": {
         "internType": "「百川计划（百川生）」校园招聘为主 + 局部合作院校订单班/产教融合顶岗实习（较少独立大三 8 周暑期夏令营统招）",
         "summer2MonthOk": "较少独立大三 2 个月暑期统招网申；主要通过 3 月春招、9 月秋招（百川生）及高校实习基地切入，大三暑期须春季联系南安工厂 HR 或走校友内推协商",
@@ -4136,6 +4171,16 @@ window.__RADAR_DATA__ = {
         "成套筑养路装备电气控制系统（PLC/HMI/冗余控制架构）"
       ],
       "researchedAt": "2026-11-26",
+      "lastTrackedAt": "2026-12-22",
+      "recruitStatus2027": "watch",
+      "trackingNote": "2026-12-22 巡检：在招电气工程师为社招岗（泉州洛江、本科、3–5 年经验，含电气原理图/PLC+HMI 编程/装配调试），未见校招或 2027 暑期实习公告；negotiable / rolling 维持，2027 年 3–4 月直联协商，官网 JD 线索保持 unverified-lead。",
+      "trackingLogs": [
+        {
+          "date": "2026-12-22",
+          "status": "watch",
+          "summary": "智联在招电气工程师 2 人（12 天前更新，3–5 年经验）属社招；来源 HEAD 检查泉州师范学院就业网 200，仰恩大学两页 403 待浏览器复查。无 2027 暑期公告。"
+        }
+      ],
       "internshipProfile": {
         "internType": "高校实践教学基地顶岗实习 + 常年官网/招聘平台直投（未见大规模独立大三 8 周暑期夏令营统一网申，需春季邮件或校企直联协商）",
         "summer2MonthOk": "未见统一大三 8 周暑期项目公告；依托本地高校实践教学基地与研发三部/车间常规招录，大三暑期能否 8 周进厂须 2027 年 3–4 月发送简历至 tietuo@fjttm.com 或致电 HR 协商",
@@ -4436,6 +4481,16 @@ window.__RADAR_DATA__ = {
         "自主研发 ITTS 自动化测试系统与 UDM 智能制造产线装备"
       ],
       "researchedAt": "2026-11-26",
+      "lastTrackedAt": "2026-12-22",
+      "recruitStatus2027": "watch",
+      "trackingNote": "2026-12-22 巡检：官方招聘门户 talent.intretech.com 可达，未见 2027 届校招专批或面向 2028 届的 2027 暑期独立 JD，在招以社招与 PM 管培生校招为主；need-3m / rolling 维持，2027 年 3–4 月经厦理工校企通道直联，日常实习线索保持 unverified-lead。",
+      "trackingLogs": [
+        {
+          "date": "2026-12-22",
+          "status": "watch",
+          "summary": "官方门户、官网双百计划页、厦理工 2027 届双选会页 HEAD 均 200；公开搜索未见暑期专批，在招以资深电控/自动化设备装配电工等社招与 PM 管培生为主。"
+        }
+      ],
       "internshipProfile": {
         "internType": "常态化日常实习（助理/研发/测试类）+ 厦门理工深度产教融合实践基地与“双百计划”校招（暂未见统一独立「大三 8 周暑期夏令营」品牌批）",
         "summer2MonthOk": "有日常实习渠道，但公开招聘普遍偏好每周出勤 4–5 天、连续实习 3–6 个月以上；大三仅做 8 周暑期须借助海沧技术岗 HR 直聊或厦门理工实践教学基地通道提前协商",

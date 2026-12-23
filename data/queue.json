@@ -108,6 +108,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-24",
+      "lastTrackedAt": "2026-12-21",
       "focusHint": "跨厦泉双基地，对比光电芯片设备工程与厂务动力电气岗"
     },
     {
@@ -131,6 +132,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-25",
+      "lastTrackedAt": "2026-12-22",
       "focusHint": "海沧功率半导体晶圆制造，扒设备工程与测试岗"
     },
     {
@@ -142,6 +144,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-25",
+      "lastTrackedAt": "2026-12-22",
       "focusHint": "（已前置优先补齐泉州与 PLC 样本）南安 5G 智能工厂标杆，重点核实设施运维/产线电气与 PLC 编程岗"
     },
     {
@@ -153,6 +156,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-26",
+      "lastTrackedAt": "2026-12-22",
       "focusHint": "（已前置优先补齐泉州装备与 PLC 样本）泉州洛江北交所上市装备厂，对比南方路机看厂内联调与电控要求"
     },
     {
@@ -164,6 +168,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-26",
+      "lastTrackedAt": "2026-12-22",
       "focusHint": "海沧智能制造与电子产品测试大户，扒自动化电气与测试工程岗"
     },
     {
