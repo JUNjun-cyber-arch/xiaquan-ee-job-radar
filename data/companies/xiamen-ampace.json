@@ -15,6 +15,16 @@
     "高新动力与短途出行锂电池系统（无人机、电动工具、电摩、BMS 与电力电子电源）"
   ],
   "researchedAt": "2026-11-27",
+  "lastTrackedAt": "2026-12-24",
+  "recruitStatus2027": "open-campus",
+  "trackingNote": "2026-12-24 巡检：实测官网校招接口（school.html / recruitType=1）有 41 岗 27 届秋招在招（含本科厂房电气/厂房运维/制程质量/储能交付/AIDC 售前）；官网实习专区（interns.html / recruitType=12）当前在招 0 岗，面向 2028 届的 2027 暑期专项尚未启动。",
+  "trackingLogs": [
+    {
+      "date": "2026-12-24",
+      "status": "open-campus",
+      "summary": "直查 Dayee 招聘接口：27 届校招（recruitType=1）41 岗持续在招（本科含厂房电气工程师、厂房运维工程师、制程质量工程师、储能交付工程师、AIDC 解决方案售前技术工程师；电源/硬件/系统测试等岗多标硕士及以上）；实习生专区（recruitType=12）当前返回 0 个在招职位，日常招聘（recruitType=2）404 岗仅 1 条非工科传播实习生。need-3m / rolling 维持，2027 年 3–5 月重点复查 interns.html 放岗。"
+    }
+  ],
   "internshipProfile": {
     "internType": "官网常态化「实习生招聘」入口 + 「“芯”跃计划」/校招转正蓄水池（历史上曾于 6 月前后发布过专项实习生招募令，但未见稳定的独立「大三 8 周暑期夏令营」简章）",
     "summer2MonthOk": "存在日常及暑期前后实习招募入口，但公开岗位普遍偏好每周出勤 3–4 天以上、连续实习 3 个月以上（核心研发/测试岗常与转正评估绑定）；大三仅能到岗 8 周须春季提前直联同安 HR 或通过内推协商",
@@ -334,9 +344,23 @@
     },
     {
       "label": "新能安官方校园与实习招聘网申平台（ampace.hotjob.cn）",
-      "date": "2026-11-27",
+      "date": "2026-12-24",
       "sourceKind": "official-portal",
       "url": "https://ampace.hotjob.cn/",
+      "lead": null
+    },
+    {
+      "label": "新能安官网 2027 届校园招聘实时岗位页（ampace.hotjob.cn/SU6619d98e1eb8053acd618afb/pb/school.html，2026-12-24 实测 41 岗在招）",
+      "date": "2026-12-24",
+      "sourceKind": "campus-notice",
+      "url": "https://ampace.hotjob.cn/SU6619d98e1eb8053acd618afb/pb/school.html",
+      "lead": null
+    },
+    {
+      "label": "新能安官网实习生招聘专页（ampace.hotjob.cn/SU6619d98e1eb8053acd618afb/pb/interns.html，2026-12-24 实测当前 0 岗）",
+      "date": "2026-12-24",
+      "sourceKind": "intern-notice",
+      "url": "https://ampace.hotjob.cn/SU6619d98e1eb8053acd618afb/pb/interns.html",
       "lead": null
     },
     {

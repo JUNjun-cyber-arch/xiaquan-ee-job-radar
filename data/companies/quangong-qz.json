@@ -15,6 +15,16 @@
     "成套制砖装备电控系统（EPLAN/Pro Panel 电柜集成、西门子 S7-1200/1500 TIA Portal PLC 控制与智能装备云服务平台）"
   ],
   "researchedAt": "2026-12-14",
+  "lastTrackedAt": "2026-12-24",
+  "recruitStatus2027": "watch",
+  "trackingNote": "2026-12-24 巡检：官网人才中心（talent.html）HTTP 200，页面 15 个职位仍维持 2023-03 常年挂牌批次（含经验不限「售后管培生」6–8K/月、3 年以上「电气工程师」10–15K/月），未见面向 2028 届的 2027 暑期专项公告；negotiable / rolling 维持，2027 年 3–4 月带作品直联协商。",
+  "trackingLogs": [
+    {
+      "date": "2026-12-24",
+      "status": "watch",
+      "summary": "核查 qzmachine.com/about/talent.html、about.html 与 contact.html 均 HTTP 200；人才中心 15 个在招条目均为“有效日期：不限”常年展示岗（发布日期 2023-03-17/20），未见 2027 暑期实习专项公告。大泉州人才网 qzrc.com 与华侨大学/泉州师院官网根域可达，第三方具体招聘检索线索仍保留 unverified-lead。"
+    }
+  ],
   "internshipProfile": {
     "internType": "官网常年直招（含面向应届生的售后管培生/生产管培生）+ 高校教学实践基地与工业研学合作（暂未见统一大三 8 周暑期夏令营网申，需春季致电 HR 或邮件直联协商）",
     "summer2MonthOk": "公开渠道未见面向 2028 届大三本科生的统一 8 周暑期专批公告；建议 2027 年 3–4 月携带 EPLAN/AutoCAD 原理图或西门子博途（TIA Portal）课设作品，通过官网 HR 电话（19959869512 / 18105956872）或大泉州人才网/Boss 直聘主动协商台商区基地厂内电控/调试 8 周跟岗",
@@ -278,8 +288,8 @@
   },
   "sources": [
     {
-      "label": "福建泉工股份有限公司官网人才中心（www.qzmachine.com/about/talent.html，含电气工程师 EPLAN/Pro Panel/TIA Portal 要求、售后管培生 6–8K/月 3 个月厂内培训及招聘电话）",
-      "date": "2026-12-14",
+      "label": "福建泉工股份有限公司官网人才中心（www.qzmachine.com/about/talent.html，2026-12-24 实测 HTTP 200，含常年 15 岗及招聘电话）",
+      "date": "2026-12-24",
       "sourceKind": "official-portal",
       "url": "https://www.qzmachine.com/about/talent.html",
       "lead": null

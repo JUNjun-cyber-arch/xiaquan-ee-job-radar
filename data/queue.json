@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "dailyTargetCount": 2,
   "items": [
     {
@@ -180,6 +180,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-27",
+      "lastTrackedAt": "2026-12-24",
       "focusHint": "宁德时代与ATL合资储能/小动力电池企业，扒测试/设备/自动化岗"
     },
     {
@@ -246,6 +247,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-12-14",
+      "lastTrackedAt": "2026-12-24",
       "focusHint": "二期启动：泉州台商区成套智能装备单项冠军，重点扒 EPLAN/西门子博途电气设计、PLC 厂内联调与售后技术支持"
     },
     {
@@ -257,6 +259,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-12-14",
+      "lastTrackedAt": "2026-12-24",
       "focusHint": "二期启动：集美软件园三期/翔安火炬国产 PLC/HMI/SCADA 专精特新小巨人，重点扒工控调试、技术支持与产品测试"
     },
     {
@@ -338,18 +341,21 @@
       "researchedAt": "2026-12-23",
       "lastTrackedAt": "2026-12-23",
       "focusHint": "候选转正：海沧国家级专精特新重点“小巨人”暨厦理横向合作企业，专注 UPS/储能 PCS/逆变器，重点扒电源硬件应力测试、功率硬件与技术支持"
+    },
+    {
+      "order": 30,
+      "id": "motic-electric-xm",
+      "name": "麦克奥迪（厦门）电气",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "priority": "A",
+      "status": "done",
+      "researchedAt": "2026-12-24",
+      "lastTrackedAt": "2026-12-24",
+      "focusHint": "候选转正：翔安火炬园国资控股上市电气龙头（300341）暨厦理联合培养基地/SST 创新联合体牵头单位，重点扒中高压绝缘试验、仿真研发与技术支持"
     }
   ],
   "phase2Candidates": [
-    {
-      "id": "motic-electric-xm",
-      "name": "麦克奥迪（厦门）电气科技有限公司",
-      "city": "厦门",
-      "track": "电力电子/储能与配电",
-      "roles": ["equip-elec", "ee-test", "tech-support"],
-      "reason": "翔安火炬园上市电气企业（300341），输配电绝缘件核心制造商，校招含技术管培生、技术支持与电气性能测试方向，配免费餐与班车。",
-      "clueUrl": "https://www.motic-electric.com/"
-    },
     {
       "id": "torch-electron-qz",
       "name": "福建火炬电子科技股份有限公司",
@@ -385,6 +391,24 @@
       "roles": ["equip-elec", "plc-debug", "fab-equip"],
       "reason": "泉州晋江/鲤城/台商区国家级专精特新“小巨人”暨高效太阳电池装备与技术国家工程研究中心，主攻 GW 级 HBC 光伏整线智能装备，常态招募电气设计与非标自动化设备工程师。",
       "clueUrl": "https://www.g-solar.com/join-us.html"
+    },
+    {
+      "id": "wain-xm",
+      "name": "厦门唯恩电气有限公司",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "roles": ["equip-elec", "ee-test", "tech-support"],
+      "reason": "翔安火炬园国家级专精特新“小巨人”，工业重载连接器与新能源高压线束/连接系统龙头，官网在招 2026-09 批次新能源研发、线束工艺与 QE 校招岗并常赴厦门理工专场招聘。",
+      "clueUrl": "https://www.wainconnector.com/job"
+    },
+    {
+      "id": "fourfaith-xm",
+      "name": "福建省四信数字科技集团有限公司（厦门四信）",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "roles": ["ee-test", "tech-support", "plc-debug"],
+      "reason": "集美软件园三期（紧邻厦门理工）国家级专精特新“小巨人”暨福建省制造业单项冠军，旗下含四信电力与四信工业，主攻配网自动化通信终端（DTU/FTU/RTU）与工业控制网关，研发工程人员占比达 60%。",
+      "clueUrl": "https://www.fourfaith.cn/joinus.html"
     }
   ]
 }
