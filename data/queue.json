@@ -192,6 +192,7 @@
       "priority": "B",
       "status": "done",
       "researchedAt": "2026-11-27",
+      "lastTrackedAt": "2026-12-25",
       "focusHint": "集美新能源整车，扒三电测试/整车电气与售后技术支持"
     },
     {
@@ -275,6 +276,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-12-15",
+      "lastTrackedAt": "2026-12-25",
       "focusHint": "二期储备：晋江/泉州连续高速自动化产线规模大，重点查产线设备维护与 PLC 电气控制及高校实训合作"
     },
     {
@@ -286,6 +288,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-12-15",
+      "lastTrackedAt": "2026-12-25",
       "focusHint": "二期储备：厦门本地中高压配电开关柜核心企业，横向对比 ABB/施耐德看电气设计、质量测试与技术支持"
     },
     {
@@ -407,6 +410,18 @@
       "researchedAt": "2026-12-25",
       "lastTrackedAt": "2026-12-25",
       "focusHint": "候选转正（P2）：泉州南安国家级机电液成套装备小巨人，补强泉州装备 PLC 四强样本，重点直联探测厂内电气联调/测试助理"
+    },
+    {
+      "order": 35,
+      "id": "xuji-xiamen",
+      "name": "许继（厦门）智能电力设备",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "priority": "A",
+      "status": "done",
+      "researchedAt": "2026-12-25",
+      "lastTrackedAt": "2026-12-25",
+      "focusHint": "自主拓展：中国电气装备/许继集团旗下翔安火炬园央企中高压开关底座，重点扒工程设计、出厂调试测试与技术支持"
     }
   ],
   "phase2Candidates": [
@@ -427,6 +442,33 @@
       "roles": ["equip-elec", "plc-debug", "fab-equip"],
       "reason": "【2026-12-25 深挖+实测｜暂列 P2-/P3 有条件观察池】泉州晋江五里园泉源路 17 号（另鲤城金上路 88 号），HJT/HBC 光伏整线小巨人，技术偏好 EPLAN+西门子/倍福+Profinet/EtherCAT；实测官网 join-us.html 与 /join-us 均 HTTP 200 但仅静态页无岗位单，contact-us.html 仅业务邮箱 sales@/services@ 及 400 6060 635。因未见 2028 届暑期与 2027 校招岗单、社招多限 3–10 年且现场交付出差强度极高，暂置观察池，待 2027 年 3–5 月晋江引才/直联确认厂内不外派再转正。",
       "clueUrl": "https://www.g-solar.com/join-us.html"
+    },
+    {
+      "id": "hualian-xm",
+      "name": "厦门华联电子股份有限公司",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "roles": ["ee-test", "equip-elec"],
+      "reason": "【2026-12-25 联网发掘+实测】同翔高新城舫阳南路 189-1 号，国家企业技术中心及国家技术创新示范企业；实测官网校招页 job/4317.html（HTTP 200）公开在招「硬件工程师（电源方向）」，明确欢迎电力电子/电气自动化本科优秀应届生，要求 DC-DC/正激反激拓扑、磁性器件、Altium Designer 与电源测试报告，高度匹配电源硬件测试与设计方向。",
+      "clueUrl": "https://www.xmhl.com/job/4317.html"
+    },
+    {
+      "id": "calb-xiamen",
+      "name": "中创新航新能源（厦门）有限公司（CALB）",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "roles": ["fab-equip", "plc-debug", "ee-test"],
+      "reason": "【2026-12-25 联网发掘+实测】厦门翔安区民安大道 6666 号大型动力及储能电池基地；实测官网 Recruitment.html 与 calbjs.zhiye.com/campus/jobs（HTTP 200），公开 2027 届「设备工程师（厦门 2027 届）J14780」「工艺/质量工程师」含 OEE 提升、设备参数优化与电气改造，可与海辰储能、厦门新能安形成翔安/同安储能电池三强对照。",
+      "clueUrl": "https://calbjs.zhiye.com/campus/jobs"
+    },
+    {
+      "id": "setfuse-xm",
+      "name": "厦门赛尔特电子股份有限公司（SETsafe | SETfuse）",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "roles": ["ee-test", "tech-support"],
+      "reason": "【2026-12-25 联网发掘+实测】总部位于厦门翔安，专注光伏逆变器、储能系统、EV 充电与数据中心用电路安全保护元器件与模组，自建 CNAS/WTDP/CTF 实验中心并参编国标；实测官网 Job-and-Requirements.html（HTTP 200），配多线免费班车与人才宿舍，适合补强安规可靠性测试与 FAE 支持样本。",
+      "clueUrl": "https://www.setsafe.cn/Career-Opportunities/Job-and-Requirements.html"
     }
   ]
 }

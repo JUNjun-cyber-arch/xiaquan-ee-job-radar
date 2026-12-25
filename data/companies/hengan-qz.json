@@ -15,6 +15,16 @@
     "ABB 码垛机械手、AGV 自动导引车与 MES + SCADA 数字化智能工厂中控系统"
   ],
   "researchedAt": "2026-12-15",
+  "lastTrackedAt": "2026-12-25",
+  "recruitStatus2027": "watch",
+  "trackingNote": "2026-12-25 首次巡检：实测 hengan.com/column/62/ 与 hengan1.zhiye.com（/Campus、/Intern）均 HTTP 200，但北森门户接口当前返回 0 个在招岗位；2027 届「千帆计划」主要随秋招双选/高校就业网推进，未见 2028 届 2027 暑期 8 周专项，2027 年 3 月初复查春招补录。",
+  "trackingLogs": [
+    {
+      "date": "2026-12-25",
+      "status": "watch",
+      "summary": "完成首轮动态巡检，补齐此前未巡检空缺。实测官网招聘页 hengan.com/column/62/ 与北森 hengan1.zhiye.com 均 HTTP 200，查询 GetJobAdPageList 接口各门户类型均返回 Total=0；高校端仍以 2027 届「千帆计划」生产管培生（参考 5–7K/月，部分口径 6–10K/月）宣讲为主，暂未开启 2028 届 2027 暑期 8 周专项，建议 2027-03 初复查春招及邮件直联。"
+    }
+  ],
   "internshipProfile": {
     "internType": "以秋/春「“千帆计划”校园招聘（生产管培生/设备方向）」及泉州本地院校产教融合/现代学徒制基地为主（暂未见面向外校大三本科生的统一 8 周暑期夏令营网申批）",
     "summer2MonthOk": "公开渠道未见面向 2028 届大三本科生的统一 8 周暑期夏令营公告；恒安工科类校外合作偏重长周期产教融合与「千帆计划」应届生产管培生，大三暑期仅做 8 周需在 2027 年 3–4 月尝试通过 zhaopin@hengan.com 或泉州人社校企对接会直联协商晋江基地设备助理跟岗",

@@ -170,5 +170,16 @@
     "updatedCompanies": ["runner-xiamen", "tpv-xiamen", "sinochem-quanzhou", "xiamen-tungsten", "hprt-xm", "dejishen-xm"],
     "headline": "互补巡检与候选深挖集中落地：转正 4 企（鼎熔岩/四信/唯恩/群峰）× 巡检 6 企（建霖/冠捷/中化/厦钨/汉印/德基申）",
     "keyTakeaway": "全库推进至 34 企、动态巡检覆盖 31/34 企（避开原排独立巡检的恒安/华电/金龙 3 企）：① 6 家存量巡检均未见 2028 届暑期专项，完成 41 条报告 URL 逐条实测纠偏（排除 jinlin.zhiye.com 404，核实 xtc-xny.com 证书过期、job.sinochem.com 自签/403、qpcc.com.cn 缺证书链、dgsl-e.com 仅 HTTP 可达，新增 cxtc2027 官方 HTTP 200 直链）；② 6 家候选深挖按建议转正 4 企（#31 鼎熔岩科技/原东亚机械 P1、#32 厦门四信 P1、#33 厦门唯恩电气 P2、#34 福建群峰机械 P2），2 家有条件观察标的（火炬电子 P3、金石能源 P2-/P3）保留候选池并更新实测备注。"
+  },
+  {
+    "day": 19,
+    "date": "2026-12-25",
+    "batchId": "day-19",
+    "taskType": "mixed",
+    "reportFile": "daily-2026-12-25-day-19.md",
+    "addedCompanies": ["xuji-xiamen"],
+    "updatedCompanies": ["huadian-xm", "hengan-qz", "kinglong"],
+    "headline": "首轮巡检 100% 清零（华电开关 / 恒安集团 / 金龙客车）× 自主拓展央企「许继（厦门）智能电力设备（#35）」",
+    "keyTakeaway": "全库推进至 35 企且全部 35/35 企均完成动态巡检（100% 覆盖），并新充实 3 家高匹配厦门候选（华联电子 / 中创新航厦门 / 赛尔特电子）：① 补齐最后 3 家未巡检存量企业——厦门华电开关官网 12-01 批次 27 届 9 类校招（含技术储备 20 人）持续在招；恒安集团北森门户接口当前返回 0 岗、仍靠高校「千帆计划」推进；金龙客车大易门户与嘉庚学院 27 届简章在线；三家均未见 2028 届暑期专项；② 新增 #35 许继（厦门）智能电力设备（翔安火炬园央企中高压 GIS/开关设备基地，标 negotiable + spring-main），完善厦门配电“外企+民企小巨人+央企”完整对比图谱。"
   }
 ]

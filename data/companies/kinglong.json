@@ -15,6 +15,16 @@
     "L4 级自动驾驶新能源巴士与智慧交通解决方案"
   ],
   "researchedAt": "2026-11-27",
+  "lastTrackedAt": "2026-12-25",
+  "recruitStatus2027": "open-campus",
+  "trackingNote": "2026-12-25 首次巡检：实测官网加入金龙（col15/index）、kinglong.hotjob.cn（getSLD 指向大易校招官网）及厦大嘉庚 2027 校招简章（2026-10-27）均 HTTP 200；2027 届校招仍挂靠技术研发/售后/工艺/质量通道，未见面向 2028 届的独立 2027 暑期 8 周网申，2027 年 3 月复查校内实践基地与春招。",
+  "trackingLogs": [
+    {
+      "date": "2026-12-25",
+      "status": "open-campus",
+      "summary": "完成首轮动态巡检，全库 34 企首次巡检清零。实测 king-long.com.cn/col15/index、kinglong.hotjob.cn（内部解析至 SU6aba2c13b6fae46f676c5cca/pb/index.html）及 career.xujc.com/2026/1027/c3959a173653/page.htm 均 HTTP 200；当前仍以 2027 届校园招聘（含电气自动化本科技术研发与售后支持）为主，未开 2028 届 8 周暑期专项，建议 2027-03 上旬通过院系实训通道及官方门户复查。"
+    }
+  ],
   "internshipProfile": {
     "internType": "高校联合培养/工程实践教育中心教学实习 + 校招入职「半年车间轮岗与部门实习」机制（暂未见独立公开的「大三 8 周暑期夏令营」统一网申简章）",
     "summer2MonthOk": "暂未查到面向社会自由网申的独立 8 周暑期实习简章；大三暑期切入主要依赖厦门本地高校（如厦门理工、嘉庚学院等）共建实践教育中心/专业实习通道或提前联络集美基地 HR 咨询",
