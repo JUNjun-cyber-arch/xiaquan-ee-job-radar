@@ -16,6 +16,16 @@
     "集团内部智能装备与产线自动化系统（阿匹斯智能制造、AMR 移动机器人与 MES 产线集成）"
   ],
   "researchedAt": "2026-11-28",
+  "lastTrackedAt": "2026-12-25",
+  "recruitStatus2027": "open-campus",
+  "trackingNote": "2026-12-25 巡检：实测集团官网 runner-corp.com 与官方北森门户 runner.zhiye.com（含 /Campus）均 HTTP 200；检索另现的 jinlin.zhiye.com 实测跳转 /404 已排除。2028 届暑期专项与厦门电气日常实习均未见明确在招公告，2027 届「未来引擎」简章见录但当期网申截止态未逐页核验且存在地域错位（自动化 PLC 电控设计在漳州、厦门偏机器人储干/QA），建议 2027-02-20 前后复查。",
+  "trackingLogs": [
+    {
+      "date": "2026-12-25",
+      "status": "open-campus",
+      "summary": "互补巡检 + URL 实测：确认 runner-corp.com 与 runner.zhiye.com HTTP 200 可达，核实 jinlin.zhiye.com 为 404 无效入口；未见 2028 届暑期实习及 2027 届春招补录，重点防厦门 vs 漳州岗位地点错位，下次复查建议 2027-02-20。"
+    }
+  ],
   "internshipProfile": {
     "internType": "以秋/春「“未来引擎”校园招聘」（2026/2027 届研发类·智造营运类）及零星日常/制造实习生招聘为主，暂未见公开统一的「大三 8 周暑期夏令营」专项简章",
     "summer2MonthOk": "暂未查到面向大三学生的独立 8 周暑期夏令营网申批；若要在 2027 年暑假进入集美/灌口园区实习，须在春季（3–5 月）通过 runner.zhiye.com、Boss 直聘或厦门理工宣讲现场直联 HR 协商短期研发/测试助理岗位",
@@ -349,11 +359,11 @@
       "lead": null
     },
     {
-      "label": "福建人才联合网 / 应届生求职网 / Boss 直聘 / 猎聘：2027 届「未来引擎」厦门（QA/机器人储干）与漳州（自动化设计/PLC电控设计）岗位分配、集美明理园宣讲及 2026 H1 财报业绩线索",
-      "date": "2026-11-28",
+      "label": "福建人才联合网 / 应届生求职网 / Boss 直聘 / 猎聘：2027 届「未来引擎」厦门（QA/机器人储干）与漳州（自动化设计/PLC电控设计）岗位分配、集美明理园宣讲及 2026-12-25 巡检线索",
+      "date": "2026-12-25",
       "sourceKind": "unverified-lead",
       "url": null,
-      "lead": "fjrclh.fzu.edu.cn（HTTP 422/非 HTTPS 链接含 8000–13000 元及厦漳岗位清单）、yingjiesheng.com 集美明理园宣讲记录、zhipin.com/liepin.com 日常自动化与测试岗位线索（待春季直投核实大三 8 周暑期接纳度）"
+      "lead": "fjrclh.fzu.edu.cn（HTTP 422/非 HTTPS 链接含 8000–13000 元及厦漳岗位清单）、fzu.edu.cn/fjut.edu.cn/ncu.edu.cn 简章摘要、yingjiesheng.com/wondercv.com 厦理宣讲记录、zhipin.com/liepin.com/zhaopin.com 社招主页线索；另 2026-12-25 实测 jinlin.zhiye.com 跳转 /404（非有效官方入口，应以 runner.zhiye.com 为准），待 2027-02-20 复查大三暑期与厦门电控岗"
     }
   ]
 }

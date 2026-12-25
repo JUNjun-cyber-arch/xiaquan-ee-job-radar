@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "dailyTargetCount": 2,
   "items": [
     {
@@ -203,6 +203,7 @@
       "priority": "B",
       "status": "done",
       "researchedAt": "2026-11-28",
+      "lastTrackedAt": "2026-12-25",
       "focusHint": "集美上市制造企业，扒自动化设备电气与测试工程岗"
     },
     {
@@ -214,6 +215,7 @@
       "priority": "B",
       "status": "done",
       "researchedAt": "2026-11-28",
+      "lastTrackedAt": "2026-12-25",
       "focusHint": "翔安大型电子制造厂，扒测试工程与产线自动化设备岗"
     },
     {
@@ -225,6 +227,7 @@
       "priority": "B",
       "status": "done",
       "researchedAt": "2026-11-29",
+      "lastTrackedAt": "2026-12-25",
       "focusHint": "泉州惠安大型流程工业，扒电气运行维护/继电保护与仪表自动化（区分正式用工与基地）"
     },
     {
@@ -236,6 +239,7 @@
       "priority": "B",
       "status": "done",
       "researchedAt": "2026-11-29",
+      "lastTrackedAt": "2026-12-25",
       "focusHint": "厦门新能源电池正极材料龙头，扒工厂设备电气与自动化控制岗（区分不同实体基地）"
     },
     {
@@ -293,6 +297,7 @@
       "priority": "B",
       "status": "done",
       "researchedAt": "2026-12-16",
+      "lastTrackedAt": "2026-12-25",
       "focusHint": "二期储备：厦门理工电气与智能制造专场合作硬件企业，重点查电气测试与技术支持实习入口"
     },
     {
@@ -304,6 +309,7 @@
       "priority": "B",
       "status": "done",
       "researchedAt": "2026-12-16",
+      "lastTrackedAt": "2026-12-25",
       "focusHint": "二期储备：厦门理工电气专场配网技术储干企业，重点查配电图纸设计与样品测试对比样本"
     },
     {
@@ -353,6 +359,54 @@
       "researchedAt": "2026-12-24",
       "lastTrackedAt": "2026-12-24",
       "focusHint": "候选转正：翔安火炬园国资控股上市电气龙头（300341）暨厦理联合培养基地/SST 创新联合体牵头单位，重点扒中高压绝缘试验、仿真研发与技术支持"
+    },
+    {
+      "order": 31,
+      "id": "eastasia-mach-xm",
+      "name": "鼎熔岩科技（原东亚机械 / 捷豹空压机）",
+      "city": "厦门",
+      "track": "高端装备与智能制造",
+      "priority": "A",
+      "status": "done",
+      "researchedAt": "2026-12-25",
+      "lastTrackedAt": "2026-12-25",
+      "focusHint": "候选转正（P1）：同安 A 股上市装备龙头（301028，2026-01 更名鼎熔岩），同翔新基地 2026 年中竣工验收，重点扒设备工程、永磁变频电控与售前应用"
+    },
+    {
+      "order": 32,
+      "id": "fourfaith-xm",
+      "name": "厦门四信（四信数字科技）",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "priority": "A",
+      "status": "done",
+      "researchedAt": "2026-12-25",
+      "lastTrackedAt": "2026-12-25",
+      "focusHint": "候选转正（P1）：集美软件园三期紧邻厦理国家级“小巨人”，旗下四信智慧电力专攻配网 DTU/FTU 通信与工业网关，重点扒技术支持与终端测试"
+    },
+    {
+      "order": 33,
+      "id": "wain-xm",
+      "name": "厦门唯恩电气（WAIN）",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "priority": "B",
+      "status": "done",
+      "researchedAt": "2026-12-25",
+      "lastTrackedAt": "2026-12-25",
+      "focusHint": "候选转正（P2）：翔安千人级重载连接器与新能源高压线束小巨人，官网 2026-09 校招在招 QE/新能源研发/线束研发且明文周末双休"
+    },
+    {
+      "order": 34,
+      "id": "qunfeng-qz",
+      "name": "福建群峰机械",
+      "city": "泉州",
+      "track": "高端装备与智能制造",
+      "priority": "B",
+      "status": "done",
+      "researchedAt": "2026-12-25",
+      "lastTrackedAt": "2026-12-25",
+      "focusHint": "候选转正（P2）：泉州南安国家级机电液成套装备小巨人，补强泉州装备 PLC 四强样本，重点直联探测厂内电气联调/测试助理"
     }
   ],
   "phase2Candidates": [
@@ -362,26 +416,8 @@
       "city": "泉州",
       "track": "半导体/光电与精密制造",
       "roles": ["fab-equip", "ee-test"],
-      "reason": "泉州鲤城 A 股上市专精特新“小巨人”（603678），高端电容器龙头，官网公开五天八小时+免费午餐，招收电气/自动化类设备工程师与可靠性测试方向。",
+      "reason": "【2026-12-25 深挖+实测｜暂列 P3 有条件观察池】A 股上市元器件龙头（603678，2025 年报营收 41.21 亿/员工 3,083 人，CNAS 实验室+国家企业技术中心）；实测官网 join.php（HTTP 200 跳转 http）确有五天八小时、免费午餐、双人酒店式公寓、校招邮箱 xyzp@torch.cn 及电话 0595-22353525。但未见 2028 届暑期专批及已核验 2027 届高校简章，且 8 周暑期面临泉州跨城住宿待定+MLCC 无尘服/两班倒+涉密权限受限四重阻力；暂置观察池，待 2027 春季确认白班/宿舍或 2028 届秋招再转正。",
       "clueUrl": "https://www.torch.cn/"
-    },
-    {
-      "id": "eastasia-mach-xm",
-      "name": "厦门东亚机械工业股份有限公司（捷豹空压机）",
-      "city": "厦门",
-      "track": "高端装备与智能制造",
-      "roles": ["equip-elec", "plc-debug", "fab-equip"],
-      "reason": "同安区 A 股上市高端装备企业（301028，品牌捷豹空压机/关联主体鼎熔岩科技），招聘机电、电气、PLC 变频控制与产线自动化研发岗。",
-      "clueUrl": "https://www.jaguar-compressor.com/recruit"
-    },
-    {
-      "id": "qunfeng-qz",
-      "name": "福建群峰机械有限公司",
-      "city": "泉州",
-      "track": "高端装备与智能制造",
-      "roles": ["equip-elec", "plc-debug", "tech-support"],
-      "reason": "泉州南安国家级专精特新“小巨人”，专注机电液一体化制砖/固废资源化产线与 AI 视觉质检装备，校招覆盖电气、自动化 PLC 控制与现场调试。",
-      "clueUrl": "https://www.qunfeng.com/xiaoyuanzhaopin.html"
     },
     {
       "id": "gold-stone-qz",
@@ -389,26 +425,8 @@
       "city": "泉州",
       "track": "高端装备与智能制造",
       "roles": ["equip-elec", "plc-debug", "fab-equip"],
-      "reason": "泉州晋江/鲤城/台商区国家级专精特新“小巨人”暨高效太阳电池装备与技术国家工程研究中心，主攻 GW 级 HBC 光伏整线智能装备，常态招募电气设计与非标自动化设备工程师。",
+      "reason": "【2026-12-25 深挖+实测｜暂列 P2-/P3 有条件观察池】泉州晋江五里园泉源路 17 号（另鲤城金上路 88 号），HJT/HBC 光伏整线小巨人，技术偏好 EPLAN+西门子/倍福+Profinet/EtherCAT；实测官网 join-us.html 与 /join-us 均 HTTP 200 但仅静态页无岗位单，contact-us.html 仅业务邮箱 sales@/services@ 及 400 6060 635。因未见 2028 届暑期与 2027 校招岗单、社招多限 3–10 年且现场交付出差强度极高，暂置观察池，待 2027 年 3–5 月晋江引才/直联确认厂内不外派再转正。",
       "clueUrl": "https://www.g-solar.com/join-us.html"
-    },
-    {
-      "id": "wain-xm",
-      "name": "厦门唯恩电气有限公司",
-      "city": "厦门",
-      "track": "电力电子/储能与配电",
-      "roles": ["equip-elec", "ee-test", "tech-support"],
-      "reason": "翔安火炬园国家级专精特新“小巨人”，工业重载连接器与新能源高压线束/连接系统龙头，官网在招 2026-09 批次新能源研发、线束工艺与 QE 校招岗并常赴厦门理工专场招聘。",
-      "clueUrl": "https://www.wainconnector.com/job"
-    },
-    {
-      "id": "fourfaith-xm",
-      "name": "福建省四信数字科技集团有限公司（厦门四信）",
-      "city": "厦门",
-      "track": "电力电子/储能与配电",
-      "roles": ["ee-test", "tech-support", "plc-debug"],
-      "reason": "集美软件园三期（紧邻厦门理工）国家级专精特新“小巨人”暨福建省制造业单项冠军，旗下含四信电力与四信工业，主攻配网自动化通信终端（DTU/FTU/RTU）与工业控制网关，研发工程人员占比达 60%。",
-      "clueUrl": "https://www.fourfaith.cn/joinus.html"
     }
   ]
 }

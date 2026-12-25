@@ -17,6 +17,16 @@
     "稀土磁性材料与工业现场 PLC/DCS/SCADA、变频调速、机器视觉及 IIoT/MES 数字化产线"
   ],
   "researchedAt": "2026-11-29",
+  "lastTrackedAt": "2026-12-25",
+  "recruitStatus2027": "open-campus",
+  "trackingNote": "2026-12-25 巡检：实测厦门钨业 2027 校招官网 campus.51job.com/cxtc2027/、集团官网 cxtc.com、厦钨新能北森门户 xtc-xny.zhiye.com（及移动端跳转 xtc-xny1.zhiye.com）与厦门金鹭 gesac.zhiye.com 均 HTTP 200（注：www.xtc-xny.com 实测证书过期 CERT_HAS_EXPIRED）。2027 届全球校招已启动（厦钨新能海沧基地本科电气/自动化与设备工程师最对口，母公司装备研发多限硕士），2028 届暑期专项与日常实习未见，建议 2027-03 初及 2027-04 中旬重点复查。",
+  "trackingLogs": [
+    {
+      "date": "2026-12-25",
+      "status": "open-campus",
+      "summary": "互补巡检 + URL 实测：新增实测 HTTP 200 的 campus.51job.com/cxtc2027/，确认 xtc-xny.zhiye.com 与 gesac.zhiye.com 可达（www.xtc-xny.com 证书过期）；2027 届全球校招已启，2028 届暑期未见，严格区分厦钨新能海沧核心基地与宁德/三明异地及未核实的翔安布局。"
+    }
+  ],
   "internshipProfile": {
     "internType": "以秋/春「全球校园招聘」（厦钨股份、厦钨新能、厦门金鹭分实体独立网申）+ 零星日常实习生（职能/数字化助理）及本地高校实习实践基地合作为主；2025/2026 公开渠道暂未见统一招收大三电气本科生的「8 周暑期夏令营」简章",
     "summer2MonthOk": "公开渠道暂未见面向全国大三电气本科生的统一 8 周暑期夏令营；但集团在厦门设有多家基地且与厦门大学、华侨大学、厦门理工学院等共建实习实践基地，大三暑假想争取短期电气/设备实习须在春季（3–5 月）借助学院实践基地名额或直接通过 xtc-xny.zhiye.com / gesac.zhiye.com / Boss 直聘联系海沧/集美 HR 协商",
@@ -276,6 +286,13 @@
   },
   "sources": [
     {
+      "label": "厦门钨业 2027 届校园招聘官方专题站（campus.51job.com/cxtc2027/，2026-12-25 实测 HTTP 200）",
+      "date": "2026-12-25",
+      "sourceKind": "official-portal",
+      "url": "https://campus.51job.com/cxtc2027/",
+      "lead": null
+    },
+    {
       "label": "厦门钨业股份有限公司官方网站（www.cxtc.com）",
       "date": "2026-11-29",
       "sourceKind": "official-portal",
@@ -325,11 +342,11 @@
       "lead": null
     },
     {
-      "label": "兰州大学就业网 / 国聘网 / 猎聘 / 智联：2027 届全球校招（2026-08/09 发布）、厦钨新能海沧海璟基地 7–12K 月薪及 PLC/DCS/SCADA/EPLAN/OPC UA 电气自动化职责线索",
-      "date": "2026-11-29",
+      "label": "厦钨新能官网证书异常及兰州大学/高校就业网/第三方平台 2027 届全球校招与基地线索（2026-12-25 巡检）",
+      "date": "2026-12-25",
       "sourceKind": "unverified-lead",
       "url": null,
-      "lead": "lzu.edu.cn（HTTP 412 限流页含 2026-08-25 厦门钨业 2027 校招与 2026-09-03 厦钨新能 2027 校招简章）、iguopin.com / liepin.com / zhaopin.com（海沧海璟基地电气自动化/设备岗位要求及非工程日常实习 3–4 天/周·2–3 月+要求，待 2027 春季核实大三电气暑期接纳度）"
+      "lead": "2026-12-25 实测 www.xtc-xny.com 报 CERT_HAS_EXPIRED 证书过期，未作 HTTPS 直链；lzu.edu.cn/jlu.edu.cn/tju.edu.cn/xidian.edu.cn/gaoxiaojob.com 摘要见 2027 届全球校招（2026-08/09 启动）；翔安/同翔是否有独立投产并单招电气校招生的实体厂区、历史邮箱 rd.hr@cxtc.com 有效性及 2027 届补录/日常实习口径均未核验（待 2027-03 初复查）"
     }
   ]
 }

@@ -15,6 +15,16 @@
     "全厂高低压供配电网络、大型总变电站、自备热电站及全厂 DCS/ESD 安全仪表自动化系统"
   ],
   "researchedAt": "2026-11-29",
+  "lastTrackedAt": "2026-12-25",
+  "recruitStatus2027": "open-campus",
+  "trackingNote": "2026-12-25 巡检：实测 sinochem.hotjob.cn（及 hotjob.cn/wt/Sinochem/web/index 跳转）HTTP 200；job.sinochem.com（HTTPS 自签证书失败/HTTP 403）与 qpcc.com.cn（证书链缺失）均不可直连验证。2027 届秋招已于 2026-11 启动（本科生产运行岗含电气/自动化/测控、新苗计划限硕士，当期是否截止未逐页核验）；未见 2028 届暑期实习与公开个人日常实习，定位 2028 届秋招核心目标（2027-03-01 复查补录、2027-09-15 紧盯秋招）。",
+  "trackingLogs": [
+    {
+      "date": "2026-12-25",
+      "status": "open-campus",
+      "summary": "互补巡检 + URL 实测：确认 sinochem.hotjob.cn HTTP 200，核实 job.sinochem.com（自签/403）与 qpcc.com.cn（缺证书链）不可作 HTTPS 直链；2027 届秋招已于 2026-11 启动，未见 2028 届暑期与公开日常实习，严防混淆央企直签、外包检维修与高校教学实践基地。"
+    }
+  ],
   "internshipProfile": {
     "internType": "以秋/春央企校园招聘（「生产运行岗」本科 / 「技术储备岗—新苗计划」硕士）及正式录用后提前上岗实习为主；暂未见中化泉州石化针对大三本科生独立开放的「8 周暑期夏令营」简章",
     "summer2MonthOk": "暂未查到惠安炼化基地面向大三本科的公开 8 周暑期实习专批；中国中化校招指南明确“通常安排已录用毕业生尽早实习”，本科生主力通道为大四秋招（9–11 月）直签正式工，大三仅做 8 周仅能依托院系共建认识实习或春季尝试直联 HR 沟通",
@@ -314,11 +324,11 @@
       "lead": null
     },
     {
-      "label": "中化泉州石化官网与第三方平台薪酬/倒班线索（qpcc.com.cn / iguopin.com / jgvogel.cn）",
-      "date": "2026-11-29",
+      "label": "中化泉州石化官网、中化旧域名与第三方平台 2026-11 秋招宣讲/薪酬/倒班线索（qpcc.com.cn / job.sinochem.com / iguopin.com / yingjiesheng.com / sohu.com）",
+      "date": "2026-12-25",
       "sourceKind": "unverified-lead",
       "url": null,
-      "lead": "www.qpcc.com.cn（HTTPS 证书链缺失未直接引用 URL）、iguopin.com / jgvogel.cn 披露的本科生产运行岗 8–11K/月（年薪约 8–13 万）及四班三倒、维保外包区分线索（待 2027 秋招直投核实）"
+      "lead": "2026-12-25 实测：www.qpcc.com.cn 仍缺失证书链（UNABLE_TO_VERIFY_LEAF_SIGNATURE，摘要见招贤纳士邮箱 qzsh_school@163.com），job.sinochem.com HTTPS 自签名失败且 HTTP 返回 403；iguopin.com / yingjiesheng.com / fenbi.com / jiuyeb.cn / sohu.com 载有 2026-11-26 线上宣讲、本科生产运行岗 8–11K/月及四班三倒线索（外包维保与清源创新实验室等高校基地不等同公开个人暑期实习，待 2027-03-01 复查补录及 2027-09-15 秋招）"
     }
   ]
 }
