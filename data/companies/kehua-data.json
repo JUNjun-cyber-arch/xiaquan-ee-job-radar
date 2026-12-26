@@ -17,14 +17,19 @@
     "充电桩"
   ],
   "researchedAt": "2026-11-22",
-  "lastTrackedAt": "2026-12-21",
+  "lastTrackedAt": "2026-12-26",
   "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-21 巡检：2027 届校招秋招进入尾声/补录期，Moka 官方校招门户可达；面向 2028 届的 2027 暑期实习尚未启动（预计 2027 年 3–5 月开放）。",
+  "trackingNote": "2026-12-26 巡检：官网 join 与 Moka 校招（92510）/社招（116137）门户实测均 HTTP 200，2027 届校招（含研后补录、硬件测试/电气/技术支持）持续在线；面向 2028 届的 2027 暑期专项尚未启动（预计 2027 年 3–5 月开放）。",
   "trackingLogs": [
     {
       "date": "2026-12-21",
       "status": "open-campus",
       "summary": "核验官方 Moka 校招入口（app.mokahr.com/campus_apply/kehua/92510）HTTP 200 正常。当前主招 2027 届校招（电气/硬件/测试/技术支持/供应链补录与科班计划），未见 2028 届 2027 暑期实习专项放岗；建议 2027 年 3 月起每周复查。"
+    },
+    {
+      "date": "2026-12-26",
+      "status": "open-campus",
+      "summary": "二次复查官网 kehua.com.cn/join、Moka 校招（campus_apply/kehua/92510）及 Moka 社招（social-recruitment/kehua/116137）均 HTTP 200 正常；高校端可见 2027 届全球校招及研后补录简章持续覆盖厦门研发基地（含硬件测试、电气、自动化测试与技术支持，配套“科班计划”、七险一金、免费班车与基地食堂），仍未启动 2028 届 2027 暑期实习专项，下次重点于 2027 年 3 月初复查春招与暑期开招窗口。"
     }
   ],
   "internshipProfile": {
@@ -280,10 +285,17 @@
       "lead": null
     },
     {
-      "label": "科华数据官方 Moka 校招网申门户（2026-12-21 实测 HTTP 200）",
-      "date": "2026-12-21",
+      "label": "科华数据官方 Moka 校招网申门户（2026-12-26 复查 HTTP 200）",
+      "date": "2026-12-26",
       "sourceKind": "official-portal",
       "url": "https://app.mokahr.com/campus_apply/kehua/92510",
+      "lead": null
+    },
+    {
+      "label": "科华数据官方 Moka 社会招聘门户（kehua.com.cn/join 直链，2026-12-26 实测 HTTP 200）",
+      "date": "2026-12-26",
+      "sourceKind": "official-portal",
+      "url": "https://app.mokahr.com/social-recruitment/kehua/116137",
       "lead": null
     },
     {

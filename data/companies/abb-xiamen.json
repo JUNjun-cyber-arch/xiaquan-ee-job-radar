@@ -15,14 +15,19 @@
     "数字化智慧配电解决方案"
   ],
   "researchedAt": "2026-11-22",
-  "lastTrackedAt": "2026-12-21",
+  "lastTrackedAt": "2026-12-26",
   "recruitStatus2027": "open-daily",
-  "trackingNote": "2026-12-21 巡检：官方申请指南可达；厦门基地全年滚动招日常 Intern（多要求 3 月+/每周 3–4 天），2027 暑期专项尚未启动（往年 4–6 月集中开放）。",
+  "trackingNote": "2026-12-26 巡检【重要新岗】：实测 ABB 官网厦门共 38 岗在招，含 2026-12-25 新发布的强电对口日常实习「Intern（Associate Project Engineer-Solutions）」（JR00057626，ELDS 解决方案，要求电气/自动化本科、中低压开关柜与继保基础、AutoCAD 与良好英语）；2027 暑期专项预计明年 3–5 月启动。",
   "trackingLogs": [
     {
       "date": "2026-12-21",
       "status": "open-daily",
       "summary": "核验 ABB 中国官方申请入口（careers.abb/china/zh/how-to-apply）HTTP 200 正常。2027 届秋招主窗口已收尾，春招通常 2–4 月补录；未见 2027 暑期实习专项简章上线，日常 Intern 维持按业务单元滚动释放，建议重点盯防“ABB中国招聘”与 51job/猎聘厦门列表。"
+    },
+    {
+      "date": "2026-12-26",
+      "status": "open-daily",
+      "summary": "实测 ABB 官网厦门搜索页（careers.abb/china/zh/search-results?keywords=Xiamen%20Intern）HTTP 200 抓取到 2 个厦门在招 Intern：2026-12-25 新发布强电对口岗位「Intern（Associate Project Engineer-Solutions）」（JR00057626，归属 ELDS 数字化解决方案部，覆盖售前投标报价、图纸设计/BOM、现场调试/网关配置，明确要求电气工程/自动化本科、中低压开关柜与继电保护理解、AutoCAD 与英语听说读写），另有 2026-12-09 发布的采购 Intern（JR00055958）。2027 暑期集中专项尚未上线，建议 2027 年 3 月初复查春招及暑期放岗。"
     }
   ],
   "internshipProfile": {
@@ -318,10 +323,24 @@
   },
   "sources": [
     {
-      "label": "ABB 中国官方招聘申请指南（careers.abb/china/zh/how-to-apply）",
-      "date": "2026-12-21",
+      "label": "ABB 中国官方招聘申请指南（careers.abb/china/zh/how-to-apply，2026-12-26 复查 HTTP 200）",
+      "date": "2026-12-26",
       "sourceKind": "official-portal",
       "url": "https://careers.abb/china/zh/how-to-apply",
+      "lead": null
+    },
+    {
+      "label": "ABB 中国厦门实习生岗位实时搜索页（2026-12-26 实测 HTTP 200，在招 2 个厦门 Intern）",
+      "date": "2026-12-26",
+      "sourceKind": "official-portal",
+      "url": "https://careers.abb/china/zh/search-results?keywords=Xiamen%20Intern",
+      "lead": null
+    },
+    {
+      "label": "ABB 厦门 ELDS 实时在招实习 JD：Intern（Associate Project Engineer-Solutions，2026-12-25 发布，2026-12-26 实测 HTTP 200）",
+      "date": "2026-12-26",
+      "sourceKind": "intern-notice",
+      "url": "https://careers.abb/china/zh/job/JR00057626",
       "lead": null
     },
     {

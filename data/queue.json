@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "dailyTargetCount": 2,
   "items": [
     {
@@ -12,7 +12,7 @@
       "priority": "S",
       "status": "done",
       "researchedAt": "2026-11-22",
-      "lastTrackedAt": "2026-12-21",
+      "lastTrackedAt": "2026-12-26",
       "focusHint": "UPS/储能PCS/光伏逆变器，重点扒硬件测试与技术支持岗"
     },
     {
@@ -36,7 +36,7 @@
       "priority": "S",
       "status": "done",
       "researchedAt": "2026-11-22",
-      "lastTrackedAt": "2026-12-21",
+      "lastTrackedAt": "2026-12-26",
       "focusHint": "中低压开关柜与配电外企标杆，扒电气工程/设备维护/技术支持与英语门槛"
     },
     {
@@ -48,7 +48,7 @@
       "priority": "S",
       "status": "done",
       "researchedAt": "2026-11-22",
-      "lastTrackedAt": "2026-12-21",
+      "lastTrackedAt": "2026-12-26",
       "focusHint": "厦门同安储能独角兽，扒设备工程/电气测试/储能系统技术支持"
     },
     {
@@ -422,6 +422,18 @@
       "researchedAt": "2026-12-25",
       "lastTrackedAt": "2026-12-25",
       "focusHint": "自主拓展：中国电气装备/许继集团旗下翔安火炬园央企中高压开关底座，重点扒工程设计、出厂调试测试与技术支持"
+    },
+    {
+      "order": 36,
+      "id": "hualian-xm",
+      "name": "厦门华联电子",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "priority": "A",
+      "status": "done",
+      "researchedAt": "2026-12-26",
+      "lastTrackedAt": "2026-12-26",
+      "focusHint": "候选转正：同翔高新城国家级企业技术中心（872122），官网校招明确招电力电子/电气自动化本科电源硬件方向且明文 5 天 8 小时+免费宿舍+班车"
     }
   ],
   "phase2Candidates": [
@@ -444,15 +456,6 @@
       "clueUrl": "https://www.g-solar.com/join-us.html"
     },
     {
-      "id": "hualian-xm",
-      "name": "厦门华联电子股份有限公司",
-      "city": "厦门",
-      "track": "电力电子/储能与配电",
-      "roles": ["ee-test", "equip-elec"],
-      "reason": "【2026-12-25 联网发掘+实测】同翔高新城舫阳南路 189-1 号，国家企业技术中心及国家技术创新示范企业；实测官网校招页 job/4317.html（HTTP 200）公开在招「硬件工程师（电源方向）」，明确欢迎电力电子/电气自动化本科优秀应届生，要求 DC-DC/正激反激拓扑、磁性器件、Altium Designer 与电源测试报告，高度匹配电源硬件测试与设计方向。",
-      "clueUrl": "https://www.xmhl.com/job/4317.html"
-    },
-    {
       "id": "calb-xiamen",
       "name": "中创新航新能源（厦门）有限公司（CALB）",
       "city": "厦门",
@@ -469,6 +472,42 @@
       "roles": ["ee-test", "tech-support"],
       "reason": "【2026-12-25 联网发掘+实测】总部位于厦门翔安，专注光伏逆变器、储能系统、EV 充电与数据中心用电路安全保护元器件与模组，自建 CNAS/WTDP/CTF 实验中心并参编国标；实测官网 Job-and-Requirements.html（HTTP 200），配多线免费班车与人才宿舍，适合补强安规可靠性测试与 FAE 支持样本。",
       "clueUrl": "https://www.setsafe.cn/Career-Opportunities/Job-and-Requirements.html"
+    },
+    {
+      "id": "qixing-electric-qz",
+      "name": "七星电气股份有限公司",
+      "city": "泉州",
+      "track": "电力电子/储能与配电",
+      "roles": ["equip-elec", "ee-test"],
+      "reason": "【2026-12-26 联网发掘+实测】泉州市鲤城区江南高新技术开发区七星工业园，国家级专精特新“小巨人”、省级环网柜制造业单项冠军及绿色工厂（年产值超 10 亿元），主营环网柜/固体柜/充气柜/配电自动化成套设备；实测官网 JobPosting_list.html 及 JobPosting_Detail_1/4.html（HTTP 200）公开在招泉州鲤城本科「电气工程师」「结构工程师」「质检员」，高度适合补强泉州中压配电开关柜样本。",
+      "clueUrl": "https://www.qzssec.com/JobPosting_list.html"
+    },
+    {
+      "id": "jiadeli-qz",
+      "name": "泉州嘉德利电子材料股份公司",
+      "city": "泉州",
+      "track": "半导体/光电与精密制造",
+      "roles": ["fab-equip", "plc-debug"],
+      "reason": "【2026-12-26 联网发掘+实测】泉州台商投资区杏秀路 790 号，2026 年上交所主板上市暨国家级专精特新“小巨人”与制造业单项冠军；引进 8 条德国布鲁克纳双向拉伸电容器用 BOPP 薄膜产线及整套实验室检测设备，产品供光伏/储能/工控/新能源汽车电容器；实测官网 jdlxcl.com（HTTP 200），适合作为泉州台商区产线电气/DCS-PLC 自控运维对比标的。",
+      "clueUrl": "https://www.jdlxcl.com/"
+    },
+    {
+      "id": "hollyfuse-xm",
+      "name": "好利来（厦门）电路保护科技有限公司",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "roles": ["ee-test", "tech-support"],
+      "reason": "【2026-12-26 联网发掘+实测】厦门市翔安区舫山东二路 829 号，A 股上市好利科技（002729）全资子公司，主营光伏/储能/风电/EV/数据中心用电路保护器与电力熔断器；实测官网 join.html（HTTP 200）于 2026-10-14 公开在招厦门翔安「产品开发工程师」「售前技术支持」「工艺开发专员」（本科机械/电气/自动化，简历直投 lmhay.lin@hollyfuse.com）。",
+      "clueUrl": "https://www.hollyfuse.com/join.html"
+    },
+    {
+      "id": "clenergy-xm",
+      "name": "清源科技股份有限公司",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "roles": ["equip-elec", "ee-test", "tech-support"],
+      "reason": "【2026-12-26 联网发掘+实测】总部位于厦门市翔安区，上交所主板上市（603628），产品覆盖智能光伏跟踪系统、户用储能系统、逆变器及充电桩；实测官网 join.html（HTTP 200）明确列示五险一金、免费班车、免费工作餐与福利性宿舍，常年招收光伏/储能电气设计与测试人员。",
+      "clueUrl": "https://www.clenergy.com.cn/join.html"
     }
   ]
 }

@@ -14,14 +14,19 @@
     "液冷储能集装箱系统（BMS/PCS/EMS）"
   ],
   "researchedAt": "2026-11-22",
-  "lastTrackedAt": "2026-12-21",
+  "lastTrackedAt": "2026-12-26",
   "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-21 巡检：2027 届“未来星”校招自 10 月启动后推进收尾/补录，Moka 官方门户可达；面向 2028 届的 2027 暑期实习尚未启动（预计 2027 年 3–5 月开放）。",
+  "trackingNote": "2026-12-26 巡检：官网 careers.html 与 Moka 校招（70080）/社招（142605）门户均 HTTP 200，2027 届“未来星”校招（含同安电气工程师/电气设计/智能设备开发）持续在招；面向 2028 届的 2027 暑期实习专项尚未启动（预计 2027 年 3–5 月开放）。",
   "trackingLogs": [
     {
       "date": "2026-12-21",
       "status": "open-campus",
       "summary": "核验海辰储能官方 Moka 校招门户（app.mokahr.com/campus-recruitment/hithium/70080）HTTP 200 正常。2027 届校招主招同安总部研发/工艺/设备/质量岗位（含半年首次晋升通道）；未见 2028 届 2027 暑期实习专项开放，后续关注春招同步实习补录。"
+    },
+    {
+      "date": "2026-12-26",
+      "status": "open-campus",
+      "summary": "二次复查官网 cn.hithium.com/about/careers.html、Moka 校招（70080）及官网直链 Moka 社招（142605）与民大校招简章（career.muc.edu.cn）均 HTTP 200 正常；2027 届校招同安基地继续开放电气工程/设备开发/工艺制造方向（官网明确免费食堂、免费宿舍与免费班车），未见面向 2028 届的 2027 暑期实习专项公告，下次于 2027 年 3 月初复查春招与暑期开招窗口。"
     }
   ],
   "internshipProfile": {
@@ -310,10 +315,17 @@
       "lead": null
     },
     {
-      "label": "海辰储能官方 Moka 校招网申门户（2026-12-21 实测 HTTP 200）",
-      "date": "2026-12-21",
+      "label": "海辰储能官方 Moka 校招网申门户（2026-12-26 复查 HTTP 200）",
+      "date": "2026-12-26",
       "sourceKind": "official-portal",
       "url": "https://app.mokahr.com/campus-recruitment/hithium/70080",
+      "lead": null
+    },
+    {
+      "label": "海辰储能官方 Moka 社会招聘门户（cn.hithium.com 直链，2026-12-26 实测 HTTP 200）",
+      "date": "2026-12-26",
+      "sourceKind": "official-portal",
+      "url": "https://app.mokahr.com/social-recruitment/hithium/142605",
       "lead": null
     },
     {
