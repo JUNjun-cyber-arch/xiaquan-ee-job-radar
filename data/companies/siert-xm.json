@@ -15,10 +15,15 @@
     "数字化工厂整体自动化解决方案"
   ],
   "researchedAt": "2026-12-21",
-  "lastTrackedAt": "2026-12-21",
+  "lastTrackedAt": "2026-12-27",
   "recruitStatus2027": "watch",
-  "trackingNote": "首次建档（2026-12-21）：暂未发现面向 2028 届的独立 8 周暑期网申批；总部就在集美灌口（近厦门理工），2027 年 3–5 月重点关注厦理/集大就业网与 51job/BOSS 直联实习。",
+  "trackingNote": "2026-12-27 巡检（官网 HTTPS 恢复并升级直链）：实测官网 www.siert.net、gong-si-jie-shao 与 lian-xi-wo-men 已恢复正常 HTTPS（HTTP 200），公开邮箱 wangtianchao@siert.net；官网仍为产品展示站未单设 2027 暑期专页，暂未见 2028 届暑期公告，维持 negotiable / rolling，2027 年 3–5 月结合厦理/集大双选会及 51job/智联直联。",
   "trackingLogs": [
+    {
+      "date": "2026-12-27",
+      "status": "watch",
+      "summary": "复查确认厦门航天思尔特官网（www.siert.net）此前存在的 TLS 证书异常已恢复正常，公司介绍与联系我们页均实测 HTTP 200 并升级为官方直链（公开邮箱 wangtianchao@siert.net，主营机器人工作站、AS/RS 立体库、输变电设备及智慧能源自动化）。官网未设独立招聘板块，公开搜索亦暂未见 2028 届 2027 暑期集中网申；维持 negotiable / rolling，下次复查 2027 年 3–5 月春季双选会与嘉庚学院/厦理校企对接通知。"
+    },
     {
       "date": "2026-12-21",
       "status": "watch",
@@ -45,7 +50,7 @@
     "channels": [
       "厦门理工学院 / 集美大学就业信息网双选会及实习专栏",
       "前程无忧（51job）/ 智联招聘 / 猎聘搜索“厦门航天思尔特”",
-      "厦门航天思尔特官网人才招聘栏（siert.net，当前 HTTPS 报证书错误，需 HTTP 访问）"
+      "厦门航天思尔特官网（https://www.siert.net/gong-si-jie-shao 及联系邮箱 wangtianchao@siert.net）"
     ],
     "program": "高校产学研/毕业生实习对接 + 厂内装配/调试导师带教",
     "timelineNote": "建议 2027 年 3–5 月结合厦理/集大春季双选会或招聘平台直接联系集美厂区 HR，主动询问能否安排 7–8 月电气助理/厂内调试实习。",
@@ -265,18 +270,25 @@
   },
   "sources": [
     {
-      "label": "厦门航天思尔特官网与招聘专栏线索（siert.net）",
-      "date": "2026-12-21",
-      "sourceKind": "unverified-lead",
-      "url": null,
-      "lead": "siert.net 官网 HTTPS 存在 TLS 证书信任异常（2026-12-21 实测），业务范围涵盖工业机器人集成/AGV立库/智能专机，地址为集美区灌口镇南塘路 7 号"
+      "label": "厦门航天思尔特官网公司介绍（2026-12-27 实测 HTTPS 已恢复且 HTTP 200）",
+      "date": "2026-12-27",
+      "sourceKind": "official-portal",
+      "url": "https://www.siert.net/gong-si-jie-shao",
+      "lead": null
     },
     {
-      "label": "高校就业网厦门航天思尔特校招/实习简章线索（xujc.com / fenbi.com）",
+      "label": "厦门航天思尔特官网联系我们（2026-12-27 实测 HTTP 200，公开联络邮箱 wangtianchao@siert.net）",
+      "date": "2026-12-27",
+      "sourceKind": "official-portal",
+      "url": "https://www.siert.net/lian-xi-wo-men",
+      "lead": null
+    },
+    {
+      "label": "高校就业网厦门航天思尔特校招/实习简章线索（xujc.com / fjut.edu.cn / fenbi.com）",
       "date": "2026-12-21",
       "sourceKind": "unverified-lead",
       "url": null,
-      "lead": "xujc.com 公开简章含电气调试工程师/AGV立库电气/装配电工职责与实习补贴参考（本科约 3500 元/月、硕士约 4000 元/月、包餐、五险一金与落户支持），待补直接 HTTPS 原文链接"
+      "lead": "xujc.com / fjut.edu.cn 公开简章含电气调试工程师/AGV立库电气/装配电工职责与实习补贴参考（本科约 3500 元/月、硕士约 4000 元/月、包餐、五险一金与落户支持），待补直接 HTTPS 原文链接"
     }
   ]
 }

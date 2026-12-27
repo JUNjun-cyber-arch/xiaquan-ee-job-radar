@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "dailyTargetCount": 2,
   "items": [
     {
@@ -60,7 +60,7 @@
       "priority": "S",
       "status": "done",
       "researchedAt": "2026-11-22",
-      "lastTrackedAt": "2026-12-22",
+      "lastTrackedAt": "2026-12-27",
       "focusHint": "全球继电器龙头，重点扒设备电气/自动化装备开发/产品测试岗"
     },
     {
@@ -108,7 +108,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-24",
-      "lastTrackedAt": "2026-12-21",
+      "lastTrackedAt": "2026-12-27",
       "focusHint": "跨厦泉双基地，对比光电芯片设备工程与厂务动力电气岗"
     },
     {
@@ -324,7 +324,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-12-21",
-      "lastTrackedAt": "2026-12-21",
+      "lastTrackedAt": "2026-12-27",
       "focusHint": "自主拓展：中国航天科工旗下集美灌口机器人系统集成“小巨人”，重点扒 PLC 调试、电气设计与售后调试实习"
     },
     {
@@ -434,6 +434,18 @@
       "researchedAt": "2026-12-26",
       "lastTrackedAt": "2026-12-26",
       "focusHint": "候选转正：同翔高新城国家级企业技术中心（872122），官网校招明确招电力电子/电气自动化本科电源硬件方向且明文 5 天 8 小时+免费宿舍+班车"
+    },
+    {
+      "order": 37,
+      "id": "calb-xiamen",
+      "name": "中创新航（厦门）",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "priority": "A",
+      "status": "done",
+      "researchedAt": "2026-12-27",
+      "lastTrackedAt": "2026-12-27",
+      "focusHint": "候选转正：翔安民安大道 6666 号港股上市大型动力及储能电池基地（HK 03931），补齐海辰/新能安/中创新航厦门储能电池三强对照，官网在招 27 届厦门设备/质量（电气优先）/工艺工程师"
     }
   ],
   "phase2Candidates": [
@@ -454,15 +466,6 @@
       "roles": ["equip-elec", "plc-debug", "fab-equip"],
       "reason": "【2026-12-25 深挖+实测｜暂列 P2-/P3 有条件观察池】泉州晋江五里园泉源路 17 号（另鲤城金上路 88 号），HJT/HBC 光伏整线小巨人，技术偏好 EPLAN+西门子/倍福+Profinet/EtherCAT；实测官网 join-us.html 与 /join-us 均 HTTP 200 但仅静态页无岗位单，contact-us.html 仅业务邮箱 sales@/services@ 及 400 6060 635。因未见 2028 届暑期与 2027 校招岗单、社招多限 3–10 年且现场交付出差强度极高，暂置观察池，待 2027 年 3–5 月晋江引才/直联确认厂内不外派再转正。",
       "clueUrl": "https://www.g-solar.com/join-us.html"
-    },
-    {
-      "id": "calb-xiamen",
-      "name": "中创新航新能源（厦门）有限公司（CALB）",
-      "city": "厦门",
-      "track": "电力电子/储能与配电",
-      "roles": ["fab-equip", "plc-debug", "ee-test"],
-      "reason": "【2026-12-25 联网发掘+实测】厦门翔安区民安大道 6666 号大型动力及储能电池基地；实测官网 Recruitment.html 与 calbjs.zhiye.com/campus/jobs（HTTP 200），公开 2027 届「设备工程师（厦门 2027 届）J14780」「工艺/质量工程师」含 OEE 提升、设备参数优化与电气改造，可与海辰储能、厦门新能安形成翔安/同安储能电池三强对照。",
-      "clueUrl": "https://calbjs.zhiye.com/campus/jobs"
     },
     {
       "id": "setfuse-xm",
@@ -508,6 +511,24 @@
       "roles": ["equip-elec", "ee-test", "tech-support"],
       "reason": "【2026-12-26 联网发掘+实测】总部位于厦门市翔安区，上交所主板上市（603628），产品覆盖智能光伏跟踪系统、户用储能系统、逆变器及充电桩；实测官网 join.html（HTTP 200）明确列示五险一金、免费班车、免费工作餐与福利性宿舍，常年招收光伏/储能电气设计与测试人员。",
       "clueUrl": "https://www.clenergy.com.cn/join.html"
+    },
+    {
+      "id": "leedarson-xm",
+      "name": "立达信物联科技股份有限公司",
+      "city": "厦门",
+      "track": "高端装备与智能制造",
+      "roles": ["ee-test", "fab-equip", "equip-elec"],
+      "reason": "【2026-12-27 联网发掘+实测】总部位于厦门（湖里/翔安研发+漳州智能制造基地），A 股主板上市（605365）及国家级智能工厂；实测官网北森门户 leedarson.zhiye.com/campus/jobs（HTTP 200，接口实时在招 78 岗），含 2027 届校招「助理电子工程师」「助理 PQE/QPL 工程师」「电机控制算法」「制造储备干部」，适合补强厦门电子硬件测试与智能制造质量样本。",
+      "clueUrl": "https://leedarson.zhiye.com/campus/jobs"
+    },
+    {
+      "id": "weiyaauto-xm",
+      "name": "厦门微亚智能科技股份有限公司",
+      "city": "厦门",
+      "track": "高端装备与智能制造",
+      "roles": ["plc-debug", "ee-test", "tech-support"],
+      "reason": "【2026-12-27 联网发掘+实测】总部位于厦门，专注锂电电芯外观 AOI、FPC 折弯设备及 SCADA 数据采集系统的机器视觉与非标自动化专精特新“小巨人”；实测官网 recruit.html（HTTP 200），公开招募涵盖 C#/WPF/Modbus/RS485 上位机与机台现场调试售后工程师，适合补强厦门机器视觉检测与产线调试样本。",
+      "clueUrl": "https://www.weiyaauto.com/recruit.html"
     }
   ]
 }

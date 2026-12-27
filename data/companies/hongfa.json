@@ -15,10 +15,15 @@
     "自动化精密装配产线设备"
   ],
   "researchedAt": "2026-11-22",
-  "lastTrackedAt": "2026-12-22",
+  "lastTrackedAt": "2026-12-27",
   "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-22 巡检：官方智业校招门户 2027 届（产品/电气/设备/检测等厦门岗）持续在线；官方实习生页（hongfa.zhiye.com/intern）当前显示「无任何在招职位」，2027 暑期/日常实习尚未放岗（预计 2027 年 3–5 月开启）。",
+  "trackingNote": "2026-12-27 二轮巡检：实测 hongfa.zhiye.com/Campus?c=3502（HTTP 200）厦门 2027 届校招维持 24 岗在招（含电气设计 230742653、设备技术 230742647、检测分析 230742636，发布批次仍为 2026-08-28）；官方实习生专区（hongfa.zhiye.com/intern）仍显示 0 岗“无任何在招职位”，2027 暑期/日常实习预计 2027 年 3–5 月放岗。",
   "trackingLogs": [
+    {
+      "date": "2026-12-27",
+      "status": "open-campus",
+      "summary": "二轮复查宏发官方智业门户：hongfa.zhiye.com/Campus?c=3502（HTTP 200）维持 24 个厦门 2027 届校招岗位（发布日期仍为 2026-08-28，含电气设计/设备技术/检测分析/产品设计等）；hongfa.zhiye.com/intern 与 intern?c=3502 均 HTTP 200 但仍显示“无任何在招职位”。暂未开启 2028 届暑期或日常实习网申，下次重点复查 2027 年 3 月初官网放岗与厦理春季双选会。"
+    },
     {
       "date": "2026-12-22",
       "status": "open-campus",
@@ -241,15 +246,15 @@
   },
   "sources": [
     {
-      "label": "宏发股份官方校园招聘平台（hongfa.zhiye.com/Campus）",
-      "date": "2026-12-22",
+      "label": "宏发股份官方校园招聘平台厦门专区（hongfa.zhiye.com/Campus?c=3502，2026-12-27 实测 24 岗在招）",
+      "date": "2026-12-27",
       "sourceKind": "official-portal",
-      "url": "https://hongfa.zhiye.com/Campus",
+      "url": "https://hongfa.zhiye.com/Campus?c=3502",
       "lead": null
     },
     {
-      "label": "宏发股份官方实习生招聘专区（2026-12-22 实测 HTTP 200，暂显示无在招职位）",
-      "date": "2026-12-22",
+      "label": "宏发股份官方实习生招聘专区（2026-12-27 复查 HTTP 200，仍显示无在招职位）",
+      "date": "2026-12-27",
       "sourceKind": "intern-notice",
       "url": "https://hongfa.zhiye.com/intern",
       "lead": null

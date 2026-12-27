@@ -16,10 +16,15 @@
     "车规级 Mini/Micro LED 芯片"
   ],
   "researchedAt": "2026-11-24",
-  "lastTrackedAt": "2026-12-21",
-  "recruitStatus2027": "watch",
-  "trackingNote": "2026-12-21 巡检：未找到官方校招门户直链或 2027 暑期实习公告，公开线索以社招为主（如 2026-12-03 厦门/泉州三安集成设备工程师社招，要求 2 年以上经验）；long-or-senior / autumn-watch 维持，现有来源保持 unverified-lead 不升级。",
+  "lastTrackedAt": "2026-12-27",
+  "recruitStatus2027": "open-campus",
+  "trackingNote": "2026-12-27 巡检（成功消除官网未核验线索）：实测三安光电官网、三安集成人才页及官方北森门户 sanan-e.zhiye.com（HTTP 200，全集团 159 岗在线），含 14 个 2026-09-08 批次 2027 届校招岗（设备工程师 310939710、制造工程师、测试工程师 311182939 均本科电气/自动化对口）；“实习”关键词返回 0 岗，暂未开 2028 届暑期专批，维持 long-or-senior / autumn-watch。",
   "trackingLogs": [
+    {
+      "date": "2026-12-27",
+      "status": "open-campus",
+      "summary": "成功抓获并实测三安光电官方北森招聘门户（sanan-e.zhiye.com，HTTP 200，共 159 岗在招）及三安集成人才管理页（sanan-ic.com/career，HTTP 200），消除原官网未核验线索。API 实测当前在线 14 个 2027 届校招岗（2026-09-08 刷新，含本科「设备工程师（2027应届）」「制造工程师」「测试工程师」及泉州安溪/南安生产管理岗），“实习”返回 0 岗；暂未开启大三暑期专批，下次复查 2027 年 3–4 月春招与高校宣讲会。"
+    },
     {
       "date": "2026-12-21",
       "status": "watch",
@@ -253,11 +258,25 @@
   },
   "sources": [
     {
-      "label": "三安光电官方招聘与厦门/泉州南安基地校招简章线索（sanan-e.com / zhaopin / liepin）",
-      "date": "2026-11-24",
-      "sourceKind": "unverified-lead",
-      "url": null,
-      "lead": "sanan-e.com / zhaopin / liepin 厦门思明/翔安与泉州南安分基地招聘线索（待补直链）"
+      "label": "三安光电官方北森招聘门户：全集团 159 岗及 14 个 2027 届校招岗（2026-12-27 实测 HTTP 200）",
+      "date": "2026-12-27",
+      "sourceKind": "official-portal",
+      "url": "https://sanan-e.zhiye.com/",
+      "lead": null
+    },
+    {
+      "label": "三安光电官方校招职位详情：设备工程师（2027应届）（2026-12-27 实测 HTTP 200，机械/电气/自动化本科）",
+      "date": "2026-12-27",
+      "sourceKind": "campus-notice",
+      "url": "https://sanan-e.zhiye.com/campus/jobdetail?id=310939710",
+      "lead": null
+    },
+    {
+      "label": "三安集成官网人才管理页面（2026-12-27 实测 HTTP 200）",
+      "date": "2026-12-27",
+      "sourceKind": "official-portal",
+      "url": "https://www.sanan-ic.com/career",
+      "lead": null
     },
     {
       "label": "高校就业网三安光电工艺设备、厂务动力及测试工程师要求与福利线索（fjnu.edu.cn / xmut.edu.cn / nowcoder）",
