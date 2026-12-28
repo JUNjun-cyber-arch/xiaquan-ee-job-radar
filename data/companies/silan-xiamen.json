@@ -14,14 +14,19 @@
     "8 英寸 SiC 功率器件芯片生产线（士兰集宏）"
   ],
   "researchedAt": "2026-11-25",
-  "lastTrackedAt": "2026-12-22",
+  "lastTrackedAt": "2026-12-28",
   "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-22 巡检：2027 届校招在招（设备工程师厦门海沧、本科、电气/自动化、英语四级及以上；简章载设备工程师本科 80 人、测试设备工程师 8 人），官方校招网申系统可达；未见面向 2028 届的 2027 暑期独立 JD，long-or-senior / autumn-watch 维持。",
+  "trackingNote": "2026-12-28 二轮巡检：官方北森门户（silanslw.zhiye.com）接口实测全集团 62 岗在招（60 校招+2 社招，实习 0 岗），厦门区 2027 届 SiC/LED/12吋设备工程师（本科电气/自动化+四级）及 11-25 刷新的应用开发工程师仍在招；同时核实嘉庚学院生产实习生页（mee.xujc.com）GET HTTP 200 正常，暂未见 2028 届 8 周暑期研发批。",
   "trackingLogs": [
     {
       "date": "2026-12-22",
       "status": "open-campus",
       "summary": "智联「2027届-设备工程师」在招（7 天前更新），哈工大就业网校招简章载设备工程师本科 80 人、测试设备工程师 8 人；来源 HEAD 检查厦大管理学院就业网与官方校招网申 silanslw.zhiye.com 均 200，厦大嘉庚生产实习生页 403（疑似反爬，待浏览器复查，未判失效）。"
+    },
+    {
+      "date": "2026-12-28",
+      "status": "open-campus",
+      "summary": "二轮复查士兰半导体制造事业总部北森官方接口（silanslw.zhiye.com/api/Jobad/GetJobAdPageList）实测 HTTP 200：当前全集团在招 62 岗（校园招聘 60 岗、社会招聘 2 岗、实习生 0 岗），含厦门区「2027届 厦门区 SiC设备工程师（351608859）」「2027届 厦门区 LED设备工程师（351608853）」「2027届 设备工程师（351606581）」等（明确电气/自动化本科及英语四级）；另用标准 GET 核验厦大嘉庚学院生产实习生公告页（mee.xujc.com）HTTP 200 可达（排除此前 HEAD 403 疑虑），暂未见 2028 届独立 8 周暑期研发项目。"
     }
   ],
   "internshipProfile": {
@@ -259,24 +264,24 @@
   },
   "sources": [
     {
-      "label": "厦门大学管理学院就业网：厦门士兰集科（含厦门制造中心）2026 届秋招简章与岗位薪资表（smcareer.xmu.edu.cn）",
-      "date": "2026-11-25",
+      "label": "厦门大学管理学院就业网：厦门士兰集科（含厦门制造中心）2026 届秋招简章与岗位薪资表（2026-12-28 实测 HTTP 200）",
+      "date": "2026-12-28",
       "sourceKind": "campus-notice",
       "url": "https://smcareer.xmu.edu.cn/info/1008/26795.htm",
       "lead": null
     },
     {
-      "label": "厦大嘉庚学院机电学院：厦门士兰明镓生产实习生招聘与两班倒排班公告（mee.xujc.com）",
-      "date": "2026-11-25",
+      "label": "厦大嘉庚学院机电学院：厦门士兰明镓生产实习生招聘与两班倒排班公告（2026-12-28 GET 实测 HTTP 200）",
+      "date": "2026-12-28",
       "sourceKind": "intern-notice",
       "url": "https://mee.xujc.com/2025/1224/c2715a164227/page.htm",
       "lead": null
     },
     {
-      "label": "士兰半导体制造事业总部官方校招网申系统（silanslw.zhiye.com）",
-      "date": "2026-11-25",
+      "label": "士兰半导体制造事业总部官方校招网申系统：60 校招/0 实习在招（2026-12-28 实测 HTTP 200）",
+      "date": "2026-12-28",
       "sourceKind": "official-portal",
-      "url": "https://silanslw.zhiye.com/campus/detail?jobAdId=642e8bfb-d101-4162-ad21-0063c3c5acea",
+      "url": "https://silanslw.zhiye.com/campus/jobs",
       "lead": null
     }
   ]

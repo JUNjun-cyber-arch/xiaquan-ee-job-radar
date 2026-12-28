@@ -15,14 +15,19 @@
     "装备智控自动化系统"
   ],
   "researchedAt": "2026-11-22",
-  "lastTrackedAt": "2026-12-22",
+  "lastTrackedAt": "2026-12-28",
   "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-22 巡检：官网 2027 校招专题页（xiaoyuanzhaopin2027.htm）在线在招（研发 40 人 5-15K/月、售后 25 人 4-6K/月含电气自动化），附七险一金/免费宿舍/双休；未设 2028 届独立暑期批次，2027 年 3–4 月直联 hr@nflg.com 协商。",
+  "trackingNote": "2026-12-28 二轮巡检：官网 2027 校招专题页（xiaoyuanzhaopin2027.htm）持续 HTTP 200 在线（研发 40 人 5-15K/月、售后 25 人 4-6K/月含电气自动化、销售 20 人），七险一金+免费宿舍+双休口径不变；官网 /hr/ 下未单设独立实习专页，暂未开 2028 届暑期批次，2027 年 3–4 月直联 hr@nflg.com 或春季双选会协商。",
   "trackingLogs": [
     {
       "date": "2026-12-22",
       "status": "open-campus",
       "summary": "核验官网 2027 届校园招聘专题页（www.nflg.com/hr/xiaoyuanzhaopin2027.htm）HTTP 200 正常，并将历史官网未核验线索升级为官方直链。当前主招 2027 届应届生（研发类 40 人 5-15K、售后服务类 25 人 4-6K+出差补贴，明文含电气工程及其自动化与看懂电路图要求），配七险一金、免费宿舍、福利食堂与周末双休；未单设面向 2028 届的 8 周暑期夏令营。"
+    },
+    {
+      "date": "2026-12-28",
+      "status": "open-campus",
+      "summary": "二轮复查官网首页（www.nflg.com）与 xiaoyuanzhaopin2027.htm 均 HTTP 200 正常，2027 届校招岗位口径（研发 40 人 / 售后 25 人 / 销售 20 人，联系邮箱 hr@nflg.com、电话 0595-22915800 / 0595-28201107）维持不变；探测 /hr/ 目录未设独立实习生子页，南开/吉林/山东等高校网仍转发过「路启未来 机驭智造」2027 校招简章，暂未开启面向 2028 届的 2027 暑期专项。"
     }
   ],
   "internshipProfile": {
@@ -254,8 +259,8 @@
   },
   "sources": [
     {
-      "label": "南方路机官网 2027 年校园招聘专题页（2026-12-22 实测 HTTP 200）",
-      "date": "2026-12-22",
+      "label": "南方路机官网 2027 年校园招聘专题页（2026-12-28 二轮复查 HTTP 200）",
+      "date": "2026-12-28",
       "sourceKind": "official-portal",
       "url": "https://www.nflg.com/hr/xiaoyuanzhaopin2027.htm",
       "lead": null

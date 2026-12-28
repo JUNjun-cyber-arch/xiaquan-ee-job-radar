@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "dailyTargetCount": 2,
   "items": [
     {
@@ -24,7 +24,7 @@
       "priority": "S",
       "status": "done",
       "researchedAt": "2026-11-22",
-      "lastTrackedAt": "2026-12-22",
+      "lastTrackedAt": "2026-12-28",
       "focusHint": "泉州洛江上市装备龙头，重点扒设备电气设计与PLC调试/售后"
     },
     {
@@ -72,7 +72,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-22",
-      "lastTrackedAt": "2026-12-22",
+      "lastTrackedAt": "2026-12-28",
       "focusHint": "外企中低压配电与工业自动化，对比ABB看实习门槛与岗位差异"
     },
     {
@@ -132,7 +132,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-25",
-      "lastTrackedAt": "2026-12-22",
+      "lastTrackedAt": "2026-12-28",
       "focusHint": "海沧功率半导体晶圆制造，扒设备工程与测试岗"
     },
     {
@@ -446,6 +446,18 @@
       "researchedAt": "2026-12-27",
       "lastTrackedAt": "2026-12-27",
       "focusHint": "候选转正：翔安民安大道 6666 号港股上市大型动力及储能电池基地（HK 03931），补齐海辰/新能安/中创新航厦门储能电池三强对照，官网在招 27 届厦门设备/质量（电气优先）/工艺工程师"
+    },
+    {
+      "order": 38,
+      "id": "qixing-electric-qz",
+      "name": "七星电气",
+      "city": "泉州",
+      "track": "电力电子/储能与配电",
+      "priority": "A",
+      "status": "done",
+      "researchedAt": "2026-12-28",
+      "lastTrackedAt": "2026-12-28",
+      "focusHint": "候选转正：泉州鲤城江南高新区国家级专精特新“小巨人”暨省级环网柜单项冠军，官网在招泉州本科电气工程师（2人）与质检员（7人），补齐泉州中压配电开关柜对比样本"
     }
   ],
   "phase2Candidates": [
@@ -475,15 +487,6 @@
       "roles": ["ee-test", "tech-support"],
       "reason": "【2026-12-25 联网发掘+实测】总部位于厦门翔安，专注光伏逆变器、储能系统、EV 充电与数据中心用电路安全保护元器件与模组，自建 CNAS/WTDP/CTF 实验中心并参编国标；实测官网 Job-and-Requirements.html（HTTP 200），配多线免费班车与人才宿舍，适合补强安规可靠性测试与 FAE 支持样本。",
       "clueUrl": "https://www.setsafe.cn/Career-Opportunities/Job-and-Requirements.html"
-    },
-    {
-      "id": "qixing-electric-qz",
-      "name": "七星电气股份有限公司",
-      "city": "泉州",
-      "track": "电力电子/储能与配电",
-      "roles": ["equip-elec", "ee-test"],
-      "reason": "【2026-12-26 联网发掘+实测】泉州市鲤城区江南高新技术开发区七星工业园，国家级专精特新“小巨人”、省级环网柜制造业单项冠军及绿色工厂（年产值超 10 亿元），主营环网柜/固体柜/充气柜/配电自动化成套设备；实测官网 JobPosting_list.html 及 JobPosting_Detail_1/4.html（HTTP 200）公开在招泉州鲤城本科「电气工程师」「结构工程师」「质检员」，高度适合补强泉州中压配电开关柜样本。",
-      "clueUrl": "https://www.qzssec.com/JobPosting_list.html"
     },
     {
       "id": "jiadeli-qz",
@@ -529,6 +532,24 @@
       "roles": ["plc-debug", "ee-test", "tech-support"],
       "reason": "【2026-12-27 联网发掘+实测】总部位于厦门，专注锂电电芯外观 AOI、FPC 折弯设备及 SCADA 数据采集系统的机器视觉与非标自动化专精特新“小巨人”；实测官网 recruit.html（HTTP 200），公开招募涵盖 C#/WPF/Modbus/RS485 上位机与机台现场调试售后工程师，适合补强厦门机器视觉检测与产线调试样本。",
       "clueUrl": "https://www.weiyaauto.com/recruit.html"
+    },
+    {
+      "id": "yudian-xm",
+      "name": "厦门宇电自动化科技有限公司",
+      "city": "厦门",
+      "track": "高端装备与智能制造",
+      "roles": ["ee-test", "plc-debug", "tech-support"],
+      "reason": "【2026-12-28 联网发掘+实测】位于厦门火炬高新区火炬北路 17 号及翔安龙窟东路 6 号，国家级专精特新“小巨人”，专注高精度智能温控器、PID 调节器、温控一体化 PLC、电力测量仪表与干式变压器温控器；实测官网校招专页 yudian.com/jobs/10049.html（HTTP 200）公开在招厦门「嵌入式软件开发工程师（PLC/调功器，欢迎优秀应届生）」「销售助理（电气自动化/仪器仪表测控优先，欢迎优秀应届生）」「硬件开发工程师」，涵盖 Modbus/RS485 与板级硬件测试。",
+      "clueUrl": "https://www.yudian.com/jobs/10049.html"
+    },
+    {
+      "id": "solex-xm",
+      "name": "厦门松霖科技股份有限公司",
+      "city": "厦门",
+      "track": "高端装备与智能制造",
+      "roles": ["ee-test", "equip-elec", "fab-equip"],
+      "reason": "【2026-12-28 联网发掘+实测】A 股主板上市（603992），总部位于厦门，主营智能机器人、AI 硬件与智能制造 IDM；实测官网新门户 esolex.cn 招聘入口（HTTP 200）及北森校招门户 solex.zhiye.com/Campus（HTTP 200，接口在招 7 岗含机器人测试工程师、嵌入式硬件工程师、电源工程师、质量工程师），适合作为厦门智能硬件测试与机器人电控扩展标的。",
+      "clueUrl": "https://www.esolex.cn/solexApi/solexOut/hr/recruitment/portal/out/index.html"
     }
   ]
 }
