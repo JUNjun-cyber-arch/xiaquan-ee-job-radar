@@ -15,14 +15,19 @@
     "自主研发 ITTS 自动化测试系统与 UDM 智能制造产线装备"
   ],
   "researchedAt": "2026-11-26",
-  "lastTrackedAt": "2026-12-22",
+  "lastTrackedAt": "2026-12-29",
   "recruitStatus2027": "watch",
-  "trackingNote": "2026-12-22 巡检：官方招聘门户 talent.intretech.com 可达，未见 2027 届校招专批或面向 2028 届的 2027 暑期独立 JD，在招以社招与 PM 管培生校招为主；need-3m / rolling 维持，2027 年 3–4 月经厦理工校企通道直联，日常实习线索保持 unverified-lead。",
+  "trackingNote": "2026-12-29 二轮巡检：实测 talent.intretech.com 及其 UHRM 接口（uhrm.umsin.com:8089）当前校招通道（type=2）为 0 岗、社招通道（type=1）实时在招 91 岗（含厦门盈趣「电子助理工程师」及海沧子公司厦门攸信「电控调试/电控助理/自动化项目助理/初级质检助理」），暂未开 2028 届暑期专项；need-3m / rolling 维持，2027 年 3–4 月经厦理工校企通道直联。",
   "trackingLogs": [
     {
       "date": "2026-12-22",
       "status": "watch",
       "summary": "官方门户、官网双百计划页、厦理工 2027 届双选会页 HEAD 均 200；公开搜索未见暑期专批，在招以资深电控/自动化设备装配电工等社招与 PM 管培生为主。"
+    },
+    {
+      "date": "2026-12-29",
+      "status": "watch",
+      "summary": "二轮深核官网 UHRM 后端接口（uhrm.umsin.com:8089/uhrm/website/postWebsite，HTTP 200）：校招板块（type=2）当前 0 岗；社招板块（type=1）实时在招 91 岗，涵盖厦门盈趣「电子助理工程师（1542）」及厦门攸信「电控调试工程师（2491，明确要求 PLC/HMI/控制柜与自控原理）」「电控助理工程师（1577）」「自动化项目助理（990）」「工装助理（1237）」「初级质检助理（2675，海沧）」等（另有大量岗设于漳州众环）。已验证官网双百计划页（Ne_d_gci_19_id_149.html）与厦理工 2027 届双选会页（xmut.edu.cn/info/1043/17406.htm）均 HTTP 200；未见 2028 届暑期独立 JD。"
     }
   ],
   "internshipProfile": {
@@ -294,32 +299,32 @@
   },
   "sources": [
     {
-      "label": "盈趣科技官方招聘门户（talent.intretech.com）",
-      "date": "2026-11-26",
+      "label": "盈趣科技官方招聘门户（talent.intretech.com，2026-12-29 实测 HTTP 200，接口在招 91 社招岗/校招 0 岗）",
+      "date": "2026-12-29",
       "sourceKind": "official-portal",
       "url": "https://talent.intretech.com/",
       "lead": null
     },
     {
-      "label": "盈趣科技官网资讯：在厦门理工学院推出“双百计划”暨授牌实践教学基地与研究生联合培养基地（www.intretech.com.cn）",
-      "date": "2026-11-26",
+      "label": "盈趣科技官网资讯：在厦门理工学院推出“双百计划”暨授牌实践教学基地与研究生联合培养基地（2026-12-29 实测 HTTP 200）",
+      "date": "2026-12-29",
       "sourceKind": "official-portal",
       "url": "https://www.intretech.com.cn/Ne_d_gci_19_id_149.html",
       "lead": null
     },
     {
-      "label": "厦门理工学院官网：光电与通信工程学院 2027 届毕业生秋季双选会（含盈趣科技参会及岗位类型，www.xmut.edu.cn）",
-      "date": "2026-11-26",
+      "label": "厦门理工学院官网：光电与通信工程学院 2027 届毕业生秋季双选会（含盈趣科技参会及岗位类型，2026-12-29 实测 HTTP 200）",
+      "date": "2026-12-29",
       "sourceKind": "campus-notice",
       "url": "https://www.xmut.edu.cn/info/1043/17406.htm",
       "lead": null
     },
     {
       "label": "Boss 直聘 / 智联招聘 / 东方财富研报：盈趣科技日常实习生 150–200 元/天、3–6 个月出勤及 ITTS 测试系统描述线索",
-      "date": "2026-11-26",
+      "date": "2026-12-29",
       "sourceKind": "unverified-lead",
       "url": null,
-      "lead": "zhipin.com / zhaopin.com / dfcfw.com 日常实习出勤周期、日薪及硬件测试/自动化电控/ITTS 系统参考线索（待校内双选或直聊核实）"
+      "lead": "zhipin.com / zhaopin.com / dfcfw.com 日常实习出勤周期、日薪及硬件测试/自动化电控/ITTS 系统参考线索（待 2027 春季校内双选或直聊核实）"
     }
   ]
 }

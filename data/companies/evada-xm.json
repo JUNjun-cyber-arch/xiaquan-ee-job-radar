@@ -14,14 +14,19 @@
     "微模块数据中心（MDC）基础设施及电力模组解决方案"
   ],
   "researchedAt": "2026-12-23",
-  "lastTrackedAt": "2026-12-23",
-  "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-23 首次建档巡检：官网 joinus/38.html（2026-09-20 批次）与 joinus/37.html 校招页均 HTTP 200 在线，公开招聘厦门硬件/软件/售前/项目支持岗；暂未单设 2028 届独立暑期实习专批，2027 春季可依托厦理横向项目联系或直投 hr@evadaups.com 协商。",
+  "lastTrackedAt": "2026-12-28",
+  "recruitStatus2027": "watch",
+  "trackingNote": "2026-12-28 二轮巡检：官网 joinus/38.html 维持 2026-09-20 批次（售前 2 人/项目支持 2 人/营销 10 人及软硬件工程师，hr@evadaups.com），joinus/37.html 校招页仍停 2025 批次，故由 open-campus 调为 watch；已补齐厦理电气学院 2024-09 横向合作政务/央媒直链（非招聘通知），未见 2028 届暑期专批，2027 春季可依托横向项目或直投协商。",
   "trackingLogs": [
     {
       "date": "2026-12-23",
       "status": "open-campus",
       "summary": "候选池转正入库 #29。实测 evadaups.com/about/、joinus/37.html 与 joinus/38.html（2026-09-20 更新）均 HTTP 200，确认五天八小时工作制及厦门硬件（含 UPS 单板及器件应力测试）、软件、售前、售后校招口径；暂未见 2028 届独立 8 周暑期实习简章。"
+    },
+    {
+      "date": "2026-12-28",
+      "status": "watch",
+      "summary": "二轮复查官网社招页 38.html 与校招页 37.html 均 HTTP 200，岗位与日期同 12-23 无变化（38.html 最新 2026-09-20，37.html 仍为 2025-05-25/2025-09-10 批次）；公司新闻 2026-12-21 为产品宣传，无招聘/实习公告。已实测补齐 2024-09-02 福建省工信厅与人民网福建频道关于厦门理工学院电气学院与爱维达签约“高效智能储能变流系统关键技术研发”的报道直链（均 HTTP 200，属科研合作背景、非招聘通知，不升级 sourceKind）；第三方日薪线索仍未核实，recruitStatus2027 调为 watch。"
     }
   ],
   "internshipProfile": {
@@ -290,31 +295,31 @@
   "sources": [
     {
       "label": "爱维达官方企业简介与发展历程（含专精特新重点小巨人及 IP66 PCS 认证，evadaups.com/about）",
-      "date": "2026-12-23",
+      "date": "2026-12-28",
       "sourceKind": "official-portal",
       "url": "https://www.evadaups.com/about/",
       "lead": null
     },
     {
-      "label": "爱维达官方招聘专栏（2026-09-20 更新批次：硬件/软件/售前/项目支持及五天八小时福利）",
-      "date": "2026-12-23",
+      "label": "爱维达官方招聘专栏（2026-09-20 更新批次：硬件/软件/售前/项目支持，2026-12-28 实测 HTTP 200）",
+      "date": "2026-12-28",
       "sourceKind": "official-portal",
       "url": "https://www.evadaups.com/joinus/38.html",
       "lead": null
     },
     {
-      "label": "爱维达官方校园招聘专栏（硬件/软件/售前/售后校招要求与 hr@evadaups.com）",
-      "date": "2026-12-23",
+      "label": "爱维达官方校园招聘专栏（仍停 2025 批次：硬件/软件/售前/售后校招要求与 hr@evadaups.com，2026-12-28 实测 HTTP 200）",
+      "date": "2026-12-28",
       "sourceKind": "official-portal",
       "url": "https://www.evadaups.com/joinus/37.html",
       "lead": null
     },
     {
       "label": "厦门理工学院电气学院与爱维达重大横向合作及第三方实习日薪线索（fj.gov.cn / people.com.cn / zhipin）",
-      "date": "2026-12-23",
+      "date": "2026-12-28",
       "sourceKind": "unverified-lead",
       "url": null,
-      "lead": "fj.gov.cn / people.com.cn 报道厦门理工学院电气学院与爱维达签约“高效智能储能变流系统关键技术研发”重大横向项目，2027 春季可核实具体合作实验室接口与大三暑期日薪标准"
+      "lead": "厦理电气学院横向合作已核实直链（2024-09-02，非招聘通知）：https://gxt.fj.gov.cn/zwgk/xw/hydt/snhydt/202409/t20240902_6509605.htm 与 http://fj.people.com.cn/n2/2024/0902/c181466-40963793.html（均 2026-12-28 实测 HTTP 200）；第三方大三暑期日薪线索仍未核实，2027 春季核实合作实验室接口"
     }
   ]
 }

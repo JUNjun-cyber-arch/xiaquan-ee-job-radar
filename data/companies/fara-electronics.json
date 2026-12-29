@@ -15,14 +15,19 @@
     "金属化薄膜产线自动化装备"
   ],
   "researchedAt": "2026-11-23",
-  "lastTrackedAt": "2026-12-23",
+  "lastTrackedAt": "2026-12-28",
   "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-23 巡检：升级官网 jobs.html 与 contact.html 直链（HTTP 200），当前海沧基地在招本科设备工程师 20 人（明确 PLC 梯形图/ST 与 C#/LabVIEW 上位机优先）及工艺工程师 20 人，邮箱 farahr@faratronic.com.cn；暂未单设大三 8 周暑期批次，2027 年 3–4 月须主动邮件或双选会直联协商。",
+  "trackingNote": "2026-12-28 二轮巡检：官网 jobs.html 实测 HTTP 200，岗位同 12-23 无变化（本科设备工程师 20 人、明确 PLC 梯形图/ST 与 C#/LabVIEW 上位机优先，工艺工程师 20 人，大专设备维护 60 人，均无发布日期，邮箱 farahr@faratronic.com.cn）；未见 2028 届 2027 暑期/日常实习专批，2027 年 3–4 月须主动邮件或双选会直联协商，高校顶岗见习线索仍待直链。",
   "trackingLogs": [
     {
       "date": "2026-12-23",
       "status": "open-campus",
       "summary": "消除历史官网未核验线索：实测 faratronic.com.cn 重定向至 https://www.faratronic.com/，官网招聘页（jobs.html）与联系页（contact.html）均 HTTP 200 正常。核实海沧当前在招设备工程师（本科，20 人，PLC 梯形图/ST + C#/LabVIEW 上位机优先）、工艺工程师（本科，20 人）及设备维护技术员（大专，60 人，夜班），投递邮箱 farahr@faratronic.com.cn；仍无独立大三 8 周暑期网申，2027 春季须直联沟通。"
+    },
+    {
+      "date": "2026-12-28",
+      "status": "open-campus",
+      "summary": "二轮复查官网招聘页（faratronic.com/jobs.html）与联系页均 HTTP 200，设备工程师（本科 20 人，PLC 梯形图/ST + C#/LabVIEW 优先）、工艺工程师（本科 20 人）、设备维护技术人员（大专 60 人）同 12-23 无变化且无发布日期；新闻列表最新仍为 2026-11-30 环保验收公示。未见面向 2028 届的 2027 暑期实习或日常实习新公告。核查 wondercv 页（HTTP 200）标题标“27秋招”但正文为面向 2025 届且已过期，fjpit 两页 HTTP 000 不可达，xidian 列表页静态 HTML 无正文，故维持 unverified-lead 与 open-campus。"
     }
   ],
   "internshipProfile": {
@@ -252,25 +257,25 @@
   },
   "sources": [
     {
-      "label": "法拉电子官网人才招聘专栏（设备工程师 20 人/工艺工程师 20 人/维护技工 60 人，2026-12-23 实测 HTTP 200）",
-      "date": "2026-12-23",
+      "label": "法拉电子官网人才招聘专栏（设备工程师 20 人/工艺工程师 20 人/维护技工 60 人，2026-12-28 实测 HTTP 200）",
+      "date": "2026-12-28",
       "sourceKind": "official-portal",
       "url": "https://www.faratronic.com/jobs.html",
       "lead": null
     },
     {
-      "label": "法拉电子官网联系我们与海沧总部坐标（faratronic.com/contact.html，2026-12-23 实测 HTTP 200）",
-      "date": "2026-12-23",
+      "label": "法拉电子官网联系我们与海沧总部坐标（faratronic.com/contact.html，2026-12-28 实测 HTTP 200）",
+      "date": "2026-12-28",
       "sourceKind": "official-portal",
       "url": "https://www.faratronic.com/contact.html",
       "lead": null
     },
     {
       "label": "高校就业网与招聘平台法拉电子校招/顶岗见习简章线索（xidian.edu.cn / fjpit.edu.cn / wondercv / nowcoder）",
-      "date": "2026-12-23",
+      "date": "2026-12-28",
       "sourceKind": "unverified-lead",
       "url": null,
-      "lead": "xidian.edu.cn / fjpit.edu.cn / wondercv 顶岗见习食宿（五天 7.5h/免费两人间/免费三餐）与大三暑期情况线索（待补直链）"
+      "lead": "顶岗见习食宿（五天 7.5h/免费两人间/免费三餐）与大三暑期线索待补直链；2026-12-28 复查：xidian.edu.cn 列表页静态 HTML 无正文、fjpit.edu.cn 两页不可达、wondercv 页正文为 2025 届已过期"
     }
   ]
 }

@@ -15,14 +15,19 @@
     "电力工程总承包及电力设施运维试验（子公司雄山电力具承装/修/试三级资质）"
   ],
   "researchedAt": "2026-12-22",
-  "lastTrackedAt": "2026-12-22",
+  "lastTrackedAt": "2026-12-29",
   "recruitStatus2027": "watch",
-  "trackingNote": "2026-12-22 首次建档巡检：官网招聘页展示 2025-06-10 批次社招/校招兼顾岗（电气设计/售前支持均注明“优秀应届生亦可”），暂未单设 2028 届独立暑期批次；2027 年 3–5 月重点盯紧厦门理工春季双选会与官网/直聘对接。",
+  "trackingNote": "2026-12-29 二轮巡检：实测 minghan.com.cn/cn/JobList.aspx（HTTP 200）仍挂 2025-06-10 批次 6 岗（「电气设计工程师」「售前技术支持工程师」均明文“优秀应届生亦可”，另有项目工程师/售后继保/低压柜机械/大区销售），NewsList.aspx 最新动态停留在 2026-11-06，暂未见 2027 校招新批次或 2028 届暑期专项；2027 年 3–5 月重点盯紧厦理春季双选会与直联。",
   "trackingLogs": [
     {
       "date": "2026-12-22",
       "status": "watch",
       "summary": "候选池转正入库 #28。核验 minghan.com.cn 官网介绍、招聘信息与联系页均 HTTP 200 正常，确认电气设计（优秀应届生亦可）、售前技术支持（优秀应届生亦可）、项目工程师及 35kV/110kV 售后继保岗位口径，暂未见 2028 届独立暑期实习公告。"
+    },
+    {
+      "date": "2026-12-29",
+      "status": "watch",
+      "summary": "二轮复查 minghan.com.cn/cn/JobList.aspx、aboutInfo.aspx、Contact.aspx 及 NewsList.aspx 均 HTTP 200；JobList 仍维持 2025-06-10 批次 6 个职位无新增，NewsList 最新资讯为 2026-11-06 雄山电力 QC 小组获奖，未发 2027 暑期实习或春季专场公告；第三方高校双选（福州大学-明翰电气联合实验室及厦理联培）直达页与暑期日薪仍保留待春季核补。"
     }
   ],
   "internshipProfile": {
@@ -266,32 +271,32 @@
   },
   "sources": [
     {
-      "label": "厦门明翰电气官方企业介绍（含明翰自动化与雄山电力）",
-      "date": "2026-12-22",
+      "label": "厦门明翰电气官方企业介绍（含明翰自动化与雄山电力，2026-12-29 实测 HTTP 200）",
+      "date": "2026-12-29",
       "sourceKind": "official-portal",
       "url": "https://www.minghan.com.cn/cn/aboutInfo.aspx",
       "lead": null
     },
     {
-      "label": "厦门明翰电气官方招聘信息栏（含售后继保/项目/电气设计/售前技术支持 JD）",
-      "date": "2026-12-22",
+      "label": "厦门明翰电气官方招聘信息栏（维持 2025-06-10 批次 6 岗，2026-12-29 实测 HTTP 200）",
+      "date": "2026-12-29",
       "sourceKind": "official-portal",
       "url": "https://www.minghan.com.cn/cn/JobList.aspx",
       "lead": null
     },
     {
-      "label": "厦门明翰电气官方联系与翔安基地地址页",
-      "date": "2026-12-22",
+      "label": "厦门明翰电气官方联系与翔安基地地址页（2026-12-29 实测 HTTP 200）",
+      "date": "2026-12-29",
       "sourceKind": "official-portal",
       "url": "https://www.minghan.com.cn/cn/Contact.aspx",
       "lead": null
     },
     {
       "label": "高校就业网与双选会明翰电气校招及联培线索（fzu.edu.cn / xujc.com / chsi.com.cn）",
-      "date": "2026-12-22",
+      "date": "2026-12-29",
       "sourceKind": "unverified-lead",
       "url": null,
-      "lead": "fzu.edu.cn / xujc.com / chsi.com.cn 公开报道明翰电气与厦门理工校企联培及双选会参会记录，2027 春季需补具体专场直达链接与暑期日薪标准"
+      "lead": "fzu.edu.cn（福州大学-明翰电气联合实验室及校招）/ xujc.com / chsi.com.cn 公开记录，2027 春季需补厦门理工双选会具体专场直达链接与暑期日薪标准"
     }
   ]
 }

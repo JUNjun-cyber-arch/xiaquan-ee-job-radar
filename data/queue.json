@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "dailyTargetCount": 2,
   "items": [
     {
@@ -84,7 +84,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-23",
-      "lastTrackedAt": "2026-12-23",
+      "lastTrackedAt": "2026-12-28",
       "focusHint": "薄膜电容全球龙头，扒设备电气/测试与产线自动化岗"
     },
     {
@@ -96,7 +96,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-23",
-      "lastTrackedAt": "2026-12-23",
+      "lastTrackedAt": "2026-12-28",
       "focusHint": "翔安显示面板大厂，扒设备工程师/厂务电气真实倒班与培养情况"
     },
     {
@@ -120,7 +120,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-24",
-      "lastTrackedAt": "2026-12-23",
+      "lastTrackedAt": "2026-12-28",
       "focusHint": "翔安晶圆厂，扒设备工程师/厂务电力系统要求与暑期项目详情"
     },
     {
@@ -156,7 +156,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-26",
-      "lastTrackedAt": "2026-12-22",
+      "lastTrackedAt": "2026-12-29",
       "focusHint": "（已前置优先补齐泉州装备与 PLC 样本）泉州洛江北交所上市装备厂，对比南方路机看厂内联调与电控要求"
     },
     {
@@ -168,7 +168,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-26",
-      "lastTrackedAt": "2026-12-22",
+      "lastTrackedAt": "2026-12-29",
       "focusHint": "海沧智能制造与电子产品测试大户，扒自动化电气与测试工程岗"
     },
     {
@@ -336,7 +336,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-12-22",
-      "lastTrackedAt": "2026-12-22",
+      "lastTrackedAt": "2026-12-29",
       "focusHint": "候选转正：翔安火炬园国家级配电小巨人（ABB 联合制造商），重点扒中低压开关柜电气设计、DTU/TTU 配网自动化与 35kV 继保技术支持"
     },
     {
@@ -348,7 +348,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-12-23",
-      "lastTrackedAt": "2026-12-23",
+      "lastTrackedAt": "2026-12-28",
       "focusHint": "候选转正：海沧国家级专精特新重点“小巨人”暨厦理横向合作企业，专注 UPS/储能 PCS/逆变器，重点扒电源硬件应力测试、功率硬件与技术支持"
     },
     {
@@ -458,6 +458,18 @@
       "researchedAt": "2026-12-28",
       "lastTrackedAt": "2026-12-28",
       "focusHint": "候选转正：泉州鲤城江南高新区国家级专精特新“小巨人”暨省级环网柜单项冠军，官网在招泉州本科电气工程师（2人）与质检员（7人），补齐泉州中压配电开关柜对比样本"
+    },
+    {
+      "order": 39,
+      "id": "leedarson-xm",
+      "name": "立达信物联",
+      "city": "厦门",
+      "track": "高端装备与智能制造",
+      "priority": "A",
+      "status": "done",
+      "researchedAt": "2026-12-29",
+      "lastTrackedAt": "2026-12-29",
+      "focusHint": "候选转正：厦门湖里总部 A 股主板上市龙头（605365），北森门户实时 78 岗在招含 27 届助理电子/QPL/PQE/下位机测试治具/制造储备工艺岗（明文招电气工程及其自动化本科），补强硬件单板测试与智能制造工艺样本"
     }
   ],
   "phase2Candidates": [
@@ -516,15 +528,6 @@
       "clueUrl": "https://www.clenergy.com.cn/join.html"
     },
     {
-      "id": "leedarson-xm",
-      "name": "立达信物联科技股份有限公司",
-      "city": "厦门",
-      "track": "高端装备与智能制造",
-      "roles": ["ee-test", "fab-equip", "equip-elec"],
-      "reason": "【2026-12-27 联网发掘+实测】总部位于厦门（湖里/翔安研发+漳州智能制造基地），A 股主板上市（605365）及国家级智能工厂；实测官网北森门户 leedarson.zhiye.com/campus/jobs（HTTP 200，接口实时在招 78 岗），含 2027 届校招「助理电子工程师」「助理 PQE/QPL 工程师」「电机控制算法」「制造储备干部」，适合补强厦门电子硬件测试与智能制造质量样本。",
-      "clueUrl": "https://leedarson.zhiye.com/campus/jobs"
-    },
-    {
       "id": "weiyaauto-xm",
       "name": "厦门微亚智能科技股份有限公司",
       "city": "厦门",
@@ -550,6 +553,24 @@
       "roles": ["ee-test", "equip-elec", "fab-equip"],
       "reason": "【2026-12-28 联网发掘+实测】A 股主板上市（603992），总部位于厦门，主营智能机器人、AI 硬件与智能制造 IDM；实测官网新门户 esolex.cn 招聘入口（HTTP 200）及北森校招门户 solex.zhiye.com/Campus（HTTP 200，接口在招 7 岗含机器人测试工程师、嵌入式硬件工程师、电源工程师、质量工程师），适合作为厦门智能硬件测试与机器人电控扩展标的。",
       "clueUrl": "https://www.esolex.cn/solexApi/solexOut/hr/recruitment/portal/out/index.html"
+    },
+    {
+      "id": "sinictek-xm",
+      "name": "厦门思泰克智能科技股份有限公司",
+      "city": "厦门",
+      "track": "半导体/光电与精密制造",
+      "roles": ["ee-test", "tech-support", "plc-debug"],
+      "reason": "【2026-12-29 联网发掘+实测】A 股创业板上市（301568），位于厦门火炬高新区同翔高新城市头东一路 273 号及联发文创口岸；主营 3D SPI / 3D AOI / 在线 X-Ray 机器视觉检测设备；实测官网 sinictek.com/join/recruitment（HTTP 200）在招 C# Dot Net 图形工程师（明文欢迎优秀本科/研究生实习生培养）、MES 开发工程师（欢迎实习生）、图像算法工程师（自动化/电子信息工程优秀应届生可作储备人才培养），适合补强厦门机器视觉检测与上位机测试样本。",
+      "clueUrl": "https://www.sinictek.com/join/recruitment"
+    },
+    {
+      "id": "goproled-xm",
+      "name": "厦门光莆电子股份有限公司",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "roles": ["equip-elec", "ee-test", "fab-equip"],
+      "reason": "【2026-12-29 联网发掘+实测】A 股创业板上市（300632），位于厦门翔安区民安大道光莆产业园；业务涵盖光电传感器封测、LED 照明及「储充项目中心」光储充/充电桩/能碳管理；实测官网 Jo_index_gci_32.html（HTTP 200）列有研发中心「电源工程师」「嵌入式硬件工程师 IOT」、传感器封测事业部「设备工程师（ME）」「QE 工程师」及储充项目中心架构，后续须复核 2027 刷新批次。",
+      "clueUrl": "https://www.goproled.com/Jo_index_gci_32.html"
     }
   ]
 }

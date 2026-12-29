@@ -14,14 +14,19 @@
     "成套筑养路装备电气控制系统（PLC/HMI/冗余控制架构）"
   ],
   "researchedAt": "2026-11-26",
-  "lastTrackedAt": "2026-12-22",
+  "lastTrackedAt": "2026-12-29",
   "recruitStatus2027": "watch",
-  "trackingNote": "2026-12-22 巡检：在招电气工程师为社招岗（泉州洛江、本科、3–5 年经验，含电气原理图/PLC+HMI 编程/装配调试），未见校招或 2027 暑期实习公告；negotiable / rolling 维持，2027 年 3–4 月直联协商，官网 JD 线索保持 unverified-lead。",
+  "trackingNote": "2026-12-29 二轮巡检：实测官网 HTTP 页（fjttm.com/job/zhi-wei-zhao-pin-list-0.htm，https 仍因 TLS EOF 不可达故保留 unverified-lead）在招研发三部「电气工程师（1人·泉州洛江·2026-07-13发布·周末双休/PLC+HMI+AutoCAD+SolidWorks）」与客服部「售后工程师（3人·2026-07-13）」等，暂未见 2027 暑期专项；三项高校 https 来源均实测 HTTP 200。",
   "trackingLogs": [
     {
       "date": "2026-12-22",
       "status": "watch",
       "summary": "智联在招电气工程师 2 人（12 天前更新，3–5 年经验）属社招；来源 HEAD 检查泉州师范学院就业网 200，仰恩大学两页 403 待浏览器复查。无 2027 暑期公告。"
+    },
+    {
+      "date": "2026-12-29",
+      "status": "watch",
+      "summary": "二轮巡检：标准 GET 实测原三项高校 https 来源（news.yeu.edu.cn 2026-11 访企、yeu.edu.cn 实践基地、jy.qztc.edu.cn 送岗引才）全部返回 HTTP 200；同时核实 https://www.fjttm.com/ 仍报 SSL EOF 错误，但 http://www.fjttm.com/job/zhi-wei-zhao-pin-list-0.htm 与 ren-li-zheng-ce.htm 均 HTTP 200 可达，确认在招 2026-07-13 批次研发三部「电气工程师（1人）」与客服部「售后工程师（3人）」，人力政策明确载有应届生培养计划、免费工作餐、通勤车与宿舍，仍未见独立 2028 届暑期实习简章。"
     }
   ],
   "internshipProfile": {
@@ -275,32 +280,32 @@
   },
   "sources": [
     {
-      "label": "仰恩大学新闻网：电气工程与自动化学院走访铁拓机械开展调研座谈（含电气控制/调试/运维需求与实习机制，news.yeu.edu.cn）",
-      "date": "2026-11-26",
+      "label": "仰恩大学新闻网：电气工程与自动化学院走访铁拓机械开展调研座谈（2026-12-29 实测 HTTP 200，news.yeu.edu.cn）",
+      "date": "2026-12-29",
       "sourceKind": "campus-notice",
       "url": "https://news.yeu.edu.cn/2026/1123/c705a59661/page.htm",
       "lead": null
     },
     {
-      "label": "仰恩大学官网：工程技术学院与福建铁拓机械股份有限公司共建实践教学基地（www.yeu.edu.cn）",
-      "date": "2026-11-26",
+      "label": "仰恩大学官网：工程技术学院与福建铁拓机械股份有限公司共建实践教学基地（2026-12-29 实测 HTTP 200，www.yeu.edu.cn）",
+      "date": "2026-12-29",
       "sourceKind": "campus-notice",
       "url": "https://www.yeu.edu.cn/2022/0706/c781a23256/page.htm",
       "lead": null
     },
     {
-      "label": "泉州师范学院就业网：泉州市“送岗引才进校园”暨 2026 届招聘会企业名录（jy.qztc.edu.cn）",
-      "date": "2026-11-26",
+      "label": "泉州师范学院就业网：泉州市“送岗引才进校园”暨 2026 届招聘会企业名录（2026-12-29 实测 HTTP 200，jy.qztc.edu.cn）",
+      "date": "2026-12-29",
       "sourceKind": "campus-notice",
       "url": "https://jy.qztc.edu.cn/news/view?aid=449892&tag=xwkd",
       "lead": null
     },
     {
-      "label": "铁拓机械官网（fjttm.com）研发三部电气工程师、售后工程师 JD 及 tietuo@fjttm.com 投递线索",
-      "date": "2026-11-26",
+      "label": "铁拓机械官网研发三部电气工程师、售后工程师 JD 与人力政策及 tietuo@fjttm.com 投递线索",
+      "date": "2026-12-29",
       "sourceKind": "unverified-lead",
       "url": null,
-      "lead": "fjttm.com 官网职位招聘栏目与 51job/大泉州人才网电气/售后工程师描述（因官网 TLS 握手受限未置直链）"
+      "lead": "http://www.fjttm.com/job/zhi-wei-zhao-pin-list-0.htm 与 ren-li-zheng-ce.htm 2026-12-29 实测 HTTP 200（载明 2026-07-13 批次电气/售后岗及应届生培养与食宿通勤福利），因官网 https:// 仍报 SSL EOF 错误按 v2 规范不置 https 直链"
     }
   ]
 }

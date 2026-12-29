@@ -14,14 +14,19 @@
     "高压 BCD 电源管理与车规级芯片代工"
   ],
   "researchedAt": "2026-11-24",
-  "lastTrackedAt": "2026-12-23",
+  "lastTrackedAt": "2026-12-28",
   "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-23 巡检：官网简历投递与薪酬福利子页（dlyResume.asp / compensations.asp）HTTP 200 正常，主通道维持直投 Jobs@uscxm.com 面向 2027 届设备/制造课长/工艺岗；面向 2028 届的 2027 年 4 周暑期项目暨提前批尚未启动，预计 2027 年 4–5 月开放。",
+  "trackingNote": "2026-12-28 二轮巡检：官网 dlyResume.asp/compensations.asp 实测 HTTP 200，仅列直投 Jobs@uscxm.com、无实时岗位表，主通道仍为 2027 届校招直投；面向 2028 届的 4 周暑期项目未启动（2026-05-25 暑期批面向 2027 届、已于 2026-08-21 截止），预计 2027 年 4–5 月开放。",
   "trackingLogs": [
     {
       "date": "2026-12-23",
       "status": "open-campus",
       "summary": "实测联芯官网（uscxm.com/Chinese/Careers/dlyResume.asp 与 compensations.asp）及华中大往期暑期参考页均 HTTP 200（官网挂接的 xmrc.com.cn 职缺外链本次 SSL 握手超时）。确认当前仍为 2027 届校招直投 Jobs@uscxm.com 周期（本科招设备工程师、制造课长），面向 2028 届的 4 周暑期实习项目暂未开启，2027 年 4 月底起重点复查「联芯英才」公众号与 Jobs@uscxm.com 格式公告。"
+    },
+    {
+      "date": "2026-12-28",
+      "status": "open-campus",
+      "summary": "二轮复查官网简历投递与薪酬福利页均 HTTP 200，站内未公开岗位/人数/日期（searchJob.asp、careers.asp 均为 404）。未见面向 2028 届的 2027 暑期 4 周项目新公告；核实 upcv.tech 收录页（HTTP 200）系 2026-05-25 发布的暑期暨 2027 届提前批、已于 2026-08-21 截止，非 2028 届项目。西电就业网 749525（HTTP 200）正文为 2024-10-08 发布且已过期，wondercv 27 秋招页称 2027-01-07 截止但缺岗位明细待官方核实，故维持 unverified-lead 与 open-campus。"
     }
   ],
   "internshipProfile": {
@@ -212,32 +217,32 @@
   },
   "sources": [
     {
-      "label": "联芯集成电路官网「简历投递」与邮箱格式说明（uscxm.com/Chinese/Careers/dlyResume.asp，2026-12-23 实测 HTTP 200）",
-      "date": "2026-12-23",
+      "label": "联芯集成电路官网「简历投递」与邮箱格式说明（uscxm.com/Chinese/Careers/dlyResume.asp，2026-12-28 实测 HTTP 200）",
+      "date": "2026-12-28",
       "sourceKind": "official-portal",
       "url": "https://www.uscxm.com/Chinese/Careers/dlyResume.asp",
       "lead": null
     },
     {
-      "label": "联芯集成电路官网「薪酬福利」与公寓班车说明（uscxm.com/Chinese/Careers/compensations.asp，2026-12-23 实测 HTTP 200）",
-      "date": "2026-12-23",
+      "label": "联芯集成电路官网「薪酬福利」与公寓班车说明（uscxm.com/Chinese/Careers/compensations.asp，2026-12-28 实测 HTTP 200）",
+      "date": "2026-12-28",
       "sourceKind": "official-portal",
       "url": "https://www.uscxm.com/Chinese/Careers/compensations.asp",
       "lead": null
     },
     {
-      "label": "华中科技大学就业网联芯 2025 年暑期实习项目暨提前批公告（job.hust.edu.cn，2026-12-23 复测 HTTP 200）",
-      "date": "2026-12-23",
+      "label": "华中科技大学就业网联芯 2025 年暑期实习项目暨提前批公告（job.hust.edu.cn，2026-12-28 实测 HTTP 200）",
+      "date": "2026-12-28",
       "sourceKind": "intern-notice",
       "url": "https://job.hust.edu.cn/zpinfo3/2280264.htm",
       "lead": null
     },
     {
       "label": "高校就业网与招聘平台联芯 2027 届设备工程师（EE）/厂务岗位及暑期日薪讨论线索（fzu.edu.cn / xmu.edu.cn / jobui）",
-      "date": "2026-12-23",
+      "date": "2026-12-28",
       "sourceKind": "unverified-lead",
       "url": null,
-      "lead": "fzu.edu.cn / xmu.edu.cn 2027 届设备岗校招参照与本科暑期实习日薪/名额待 2027-05 公告核实线索"
+      "lead": "fzu.edu.cn / xmu.edu.cn / jobui 2027 届设备岗与暑期日薪线索仍未核实；西电 749525 已核实为 2024 年过期校招页，不作当前 campus-notice"
     }
   ]
 }
