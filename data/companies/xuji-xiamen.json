@@ -14,14 +14,19 @@
     "面向国网/南网、发电、轨交与新能源的智能化变配电系统集成解决方案"
   ],
   "researchedAt": "2026-12-25",
-  "lastTrackedAt": "2026-12-25",
+  "lastTrackedAt": "2026-12-29",
   "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-25 首次建档巡检：中国电气装备集团官网（cee-group.cn）及加入我们页实测 HTTP 200，许继集团/许继电气 2027 届校招工作地含「厦门」（网申入口 campus.51job.com/xjzp2027 及 ideal.51job.com/CEE2027 均跳转 http），暂未见 2028 届 2027 暑期专项，2027 年 3–4 月盯紧集团春招与福建高校双选会。",
+  "trackingNote": "2026-12-29 二轮巡检：许继 2027 届校招网申站 campus.51job.com/xjzp2027 仍在线（HTTP 200，跳转 http），岗位数据含「许继（厦门）智能电力设备股份有限公司」10 条（现场工艺/工程设计/智能制造专责等，本科/硕士/博士），属 2027 届校招，未见 2028 届暑期专项，维持 open-campus，2027 年 3–4 月盯集团春招与福建高校双选会。",
   "trackingLogs": [
     {
       "date": "2026-12-25",
       "status": "open-campus",
       "summary": "自主拓展新增入库 #35。实测母公司中国电气装备集团 cee-group.cn、gywm/jtjj.htm、xxgk/jrwm.htm 均 HTTP 200；公开渠道显示许继集团 2027 届校招将厦门列为工作地（统一邮箱 xjzp@xj.cee-group.cn，厦门本地历史招聘联络 yangli_xmxj@163.com / 0592-3671666），未见 2028 届独立暑期网申，后续于 2027-03 中旬复查春招宣讲与实习窗口。"
+    },
+    {
+      "date": "2026-12-29",
+      "status": "open-campus",
+      "summary": "二轮复查中国电气装备集团官网与许继 2027 届校招站均 HTTP 200，厦门单位 10 条岗位仍在招（本轮新基线，上轮未记厦门岗位数），宣讲行程页动态加载未抓取，无 2028 届暑期实习专项，维持 open-campus。"
     }
   ],
   "internshipProfile": {
@@ -282,21 +287,21 @@
   "sources": [
     {
       "label": "中国电气装备集团有限公司官方门户（cee-group.cn，实测 HTTP 200，许继厦门上级央企集团主页）",
-      "date": "2026-12-25",
+      "date": "2026-12-29",
       "sourceKind": "official-portal",
       "url": "https://www.cee-group.cn/",
       "lead": null
     },
     {
       "label": "中国电气装备集团官网集团简介（cee-group.cn/gywm/jtjj.htm，实测 HTTP 200，含央企定位与产业布局）",
-      "date": "2026-12-25",
+      "date": "2026-12-29",
       "sourceKind": "official-portal",
       "url": "https://www.cee-group.cn/gywm/jtjj.htm",
       "lead": null
     },
     {
       "label": "中国电气装备集团官网加入我们专栏（cee-group.cn/xxgk/jrwm.htm，实测 HTTP 200，指向集团 2027 校招统一入口）",
-      "date": "2026-12-25",
+      "date": "2026-12-29",
       "sourceKind": "official-portal",
       "url": "https://www.cee-group.cn/xxgk/jrwm.htm",
       "lead": null

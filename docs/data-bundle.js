@@ -1,24 +1,24 @@
 /* 自动生成文件，请勿手动编辑。运行 node scripts/build_and_verify.mjs 更新 */
 window.__RADAR_DATA__ = {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "overview": {
-    "totalCompanies": 39,
-    "totalQueue": 39,
+    "totalCompanies": 40,
+    "totalQueue": 40,
     "pendingQueue": 0,
     "completionPct": 100,
-    "totalMatchedRoleInstances": 119,
+    "totalMatchedRoleInstances": 122,
     "realInternJdRoles": 19,
-    "campusRefRoles": 100,
+    "campusRefRoles": 103,
     "summerSupportCount": 5,
     "summerFitCounts": {
       "fit-8w": 5,
       "short-4w": 1,
       "need-3m": 4,
-      "negotiable": 19,
+      "negotiable": 20,
       "long-or-senior": 10
     },
-    "trackedCompaniesCount": 39,
+    "trackedCompaniesCount": 40,
     "recruitStatusCounts": {
       "open-summer": 0,
       "open-daily": 1,
@@ -26,15 +26,15 @@ window.__RADAR_DATA__ = {
       "open-campus": 22,
       "not-opened": 0,
       "closed": 0,
-      "watch": 16
+      "watch": 17
     },
     "uniqueSkillCount": 28,
     "cityCounts": {
-      "厦门": 31,
+      "厦门": 32,
       "泉州": 9
     },
     "trackCounts": {
-      "电力电子/储能与配电": 19,
+      "电力电子/储能与配电": 20,
       "高端装备与智能制造": 14,
       "半导体/光电与精密制造": 5,
       "流程工业与能源央国企": 1
@@ -115,7 +115,7 @@ window.__RADAR_DATA__ = {
   ],
   "queue": {
     "schemaVersion": 2,
-    "updatedAt": "2026-12-29",
+    "updatedAt": "2026-12-30",
     "dailyTargetCount": 2,
     "items": [
       {
@@ -259,7 +259,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-11-25",
-        "lastTrackedAt": "2026-12-22",
+        "lastTrackedAt": "2026-12-30",
         "focusHint": "（已前置优先补齐泉州与 PLC 样本）南安 5G 智能工厂标杆，重点核实设施运维/产线电气与 PLC 编程岗"
       },
       {
@@ -295,7 +295,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-11-27",
-        "lastTrackedAt": "2026-12-24",
+        "lastTrackedAt": "2026-12-30",
         "focusHint": "宁德时代与ATL合资储能/小动力电池企业，扒测试/设备/自动化岗"
       },
       {
@@ -379,7 +379,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-12-14",
-        "lastTrackedAt": "2026-12-24",
+        "lastTrackedAt": "2026-12-29",
         "focusHint": "二期启动：集美软件园三期/翔安火炬国产 PLC/HMI/SCADA 专精特新小巨人，重点扒工控调试、技术支持与产品测试"
       },
       {
@@ -403,7 +403,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-12-15",
-        "lastTrackedAt": "2026-12-25",
+        "lastTrackedAt": "2026-12-29",
         "focusHint": "二期储备：厦门本地中高压配电开关柜核心企业，横向对比 ABB/施耐德看电气设计、质量测试与技术支持"
       },
       {
@@ -475,7 +475,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-12-24",
-        "lastTrackedAt": "2026-12-24",
+        "lastTrackedAt": "2026-12-30",
         "focusHint": "候选转正：翔安火炬园国资控股上市电气龙头（300341）暨厦理联合培养基地/SST 创新联合体牵头单位，重点扒中高压绝缘试验、仿真研发与技术支持"
       },
       {
@@ -499,7 +499,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-12-25",
-        "lastTrackedAt": "2026-12-25",
+        "lastTrackedAt": "2026-12-29",
         "focusHint": "候选转正（P1）：集美软件园三期紧邻厦理国家级“小巨人”，旗下四信智慧电力专攻配网 DTU/FTU 通信与工业网关，重点扒技术支持与终端测试"
       },
       {
@@ -535,7 +535,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-12-25",
-        "lastTrackedAt": "2026-12-25",
+        "lastTrackedAt": "2026-12-29",
         "focusHint": "自主拓展：中国电气装备/许继集团旗下翔安火炬园央企中高压开关底座，重点扒工程设计、出厂调试测试与技术支持"
       },
       {
@@ -585,6 +585,18 @@ window.__RADAR_DATA__ = {
         "researchedAt": "2026-12-29",
         "lastTrackedAt": "2026-12-29",
         "focusHint": "候选转正：厦门湖里总部 A 股主板上市龙头（605365），北森门户实时 78 岗在招含 27 届助理电子/QPL/PQE/下位机测试治具/制造储备工艺岗（明文招电气工程及其自动化本科），补强硬件单板测试与智能制造工艺样本"
+      },
+      {
+        "order": 40,
+        "id": "setfuse-xm",
+        "name": "厦门赛尔特电子",
+        "city": "厦门",
+        "track": "电力电子/储能与配电",
+        "priority": "A",
+        "status": "done",
+        "researchedAt": "2026-12-30",
+        "lastTrackedAt": "2026-12-30",
+        "focusHint": "候选转正：翔安火炬二期国家级电路保护“小巨人”（SETsafe | SETfuse），建有 CNAS / UL WTDP / TUV 授权测试中心，产品应用工程师明确电气工程与自动化本科为佳且官网明文五天制+多线班车+人才宿舍，补强安规可靠性测试与 FAE 支持样本"
       }
     ],
     "phase2Candidates": [
@@ -612,18 +624,6 @@ window.__RADAR_DATA__ = {
         ],
         "reason": "【2026-12-25 深挖+实测｜暂列 P2-/P3 有条件观察池】泉州晋江五里园泉源路 17 号（另鲤城金上路 88 号），HJT/HBC 光伏整线小巨人，技术偏好 EPLAN+西门子/倍福+Profinet/EtherCAT；实测官网 join-us.html 与 /join-us 均 HTTP 200 但仅静态页无岗位单，contact-us.html 仅业务邮箱 sales@/services@ 及 400 6060 635。因未见 2028 届暑期与 2027 校招岗单、社招多限 3–10 年且现场交付出差强度极高，暂置观察池，待 2027 年 3–5 月晋江引才/直联确认厂内不外派再转正。",
         "clueUrl": "https://www.g-solar.com/join-us.html"
-      },
-      {
-        "id": "setfuse-xm",
-        "name": "厦门赛尔特电子股份有限公司（SETsafe | SETfuse）",
-        "city": "厦门",
-        "track": "电力电子/储能与配电",
-        "roles": [
-          "ee-test",
-          "tech-support"
-        ],
-        "reason": "【2026-12-25 联网发掘+实测】总部位于厦门翔安，专注光伏逆变器、储能系统、EV 充电与数据中心用电路安全保护元器件与模组，自建 CNAS/WTDP/CTF 实验中心并参编国标；实测官网 Job-and-Requirements.html（HTTP 200），配多线免费班车与人才宿舍，适合补强安规可靠性测试与 FAE 支持样本。",
-        "clueUrl": "https://www.setsafe.cn/Career-Opportunities/Job-and-Requirements.html"
       },
       {
         "id": "jiadeli-qz",
@@ -726,6 +726,32 @@ window.__RADAR_DATA__ = {
         ],
         "reason": "【2026-12-29 联网发掘+实测】A 股创业板上市（300632），位于厦门翔安区民安大道光莆产业园；业务涵盖光电传感器封测、LED 照明及「储充项目中心」光储充/充电桩/能碳管理；实测官网 Jo_index_gci_32.html（HTTP 200）列有研发中心「电源工程师」「嵌入式硬件工程师 IOT」、传感器封测事业部「设备工程师（ME）」「QE 工程师」及储充项目中心架构，后续须复核 2027 刷新批次。",
         "clueUrl": "https://www.goproled.com/Jo_index_gci_32.html"
+      },
+      {
+        "id": "taihang-xm",
+        "name": "厦门大恒科技有限公司",
+        "city": "厦门",
+        "track": "电力电子/储能与配电",
+        "roles": [
+          "ee-test",
+          "equip-elec",
+          "tech-support"
+        ],
+        "reason": "【2026-12-30 联网发掘+实测】位于厦门市火炬高新区（翔安）产业区同龙二路 573 号，主营大恒防雷（SPD 浪涌保护器）、大恒电器、大恒仪器与大恒电工，自建 CNAS 及 ILAC 互认实验室（雷电冲击 260kA / SPD 安全 / 电磁兼容 / 环境实验室）；实测官网招聘页（HTTP 200）挂牌厦门「储备干部（10人·4–7K·应届毕业生也可·5天8小时制·五险一金·工作餐）」「硬件工程师（电力参数测量/模拟电路/PCB/单片机）」「技术支持（本科·售前方案）」，适合补强防雷电工仪器与 EMC 实验样本。",
+        "clueUrl": "https://www.taihang.cc/Job/index/classid/74.html"
+      },
+      {
+        "id": "iotcomm-xm",
+        "name": "厦门市智联信通物联网科技有限公司",
+        "city": "厦门",
+        "track": "高端装备与智能制造",
+        "roles": [
+          "equip-elec",
+          "ee-test",
+          "tech-support"
+        ],
+        "reason": "【2026-12-30 联网发掘+实测】位于厦门市同安区同集北路 188 号智联信通科技园，国家级高新技术企业暨科技小巨人领军企业，主营智慧照明单灯控制器（漏电监测/调光/自动断电）、5G 智慧路灯杆、物联网网关与照明云平台，2026-11 落地厦门海天码头及翔安新机场照明项目；实测官网招贤纳士页 /outlets（HTTP 200）在线，适合作为同安区电力物联网智能控制终端延伸标的。",
+        "clueUrl": "https://www.iotcomm.com.cn/outlets"
       }
     ]
   },
@@ -1065,6 +1091,27 @@ window.__RADAR_DATA__ = {
       ],
       "headline": "转正「立达信物联（#39 · 厦门主板 IoT 与智造龙头）」× 巡检三重点（盈趣 / 明翰 / 铁拓）兼落地法拉等四企互补巡检",
       "keyTakeaway": "全库推进至 39 企并补充 2 家厦门 A 股候选（思泰克智能 301568 / 光莆电子 300632，候选池共 11 家）：① 转正 #39 立达信物联（605365，厦门湖里总部），实测北森接口实时 78 岗在招，含 2027 届助理电子（2岗）/助理QPL（2岗）/助理PQE/助理下位机（测试治具 C#/C）/制造储备工艺（明确招电气工程及其自动化本科），标 negotiable + spring-main + open-campus；② 今日桌面二轮巡检盈趣科技（UHRM 接口实测校招 type=2 为 0 岗、社招 type=1 在招 91 岗含攸信电控调试/助理）、明翰电气（维持 2025-06-10 批次 6 岗）、铁拓机械（HTTP 页在招 2026-07-13 研发三部电气工程师与客服售后，https 仍报 SSL EOF 故保留 unverified-lead），三企高校来源均实测 HTTP 200；③ 同步落地 12-28 互补巡检 4 企（法拉电子/天马微电子/联芯维持 open-campus，爱维达调为 watch），全库除九牧外已全面推进至 12-28/29 最新巡检。"
+    },
+    {
+      "day": 24,
+      "date": "2026-12-30",
+      "batchId": "day-24",
+      "taskType": "mixed",
+      "reportFile": "daily-2026-12-30-day-24.md",
+      "addedCompanies": [
+        "setfuse-xm"
+      ],
+      "updatedCompanies": [
+        "jomoo",
+        "xiamen-ampace",
+        "motic-electric-xm",
+        "haiwell-xm",
+        "huadian-xm",
+        "xuji-xiamen",
+        "fourfaith-xm"
+      ],
+      "headline": "破 40 企里程碑：转正「厦门赛尔特电子（#40 · 翔安电路保护小巨人）」× 巡检三重点（九牧 / 新能安 / 麦克奥迪）兼收口 12-29 晚四企互补巡检",
+      "keyTakeaway": "全库正式突破 40 企（40/40）并补充 2 家厦门实测 https:// 候选（大恒科技 / 智联信通，候选池共 12 家）：① 候选转正 #40 厦门赛尔特电子（SETsafe | SETfuse，翔安火炬二期国家级小巨人），自建 CNAS / UL WTDP / TUV 授权实验中心，官网产品应用工程师明确电气工程与自动化本科为佳且明文周一至周五五天制+多线班车+人才宿舍，标 negotiable + spring-main + watch；② 清零历史最久未巡检遗留九牧集团（Playwright 实测 Moka 2027 校招站 30 岗在线、实习筛选 0 结果，新捕获 11-13「硬件研发百川生（电子/电气/自动化本科）」、11-18「生产技术百川生（工业机器人联调与设备电气接线）」及 12-01「售前技术支持百川生」，原 4 条高校来源 GET 均 HTTP 200）；③ 复查厦门新能安（Dayee 校招增至 43 岗且昨日刚刷新硬件开发工程师，实习专区仍 0 岗）与麦克奥迪电气（官网仍显示暂无招聘，确认 2027 秋招曾赴福大与厦理电气学院专场）；④ 同步校验并收口 12-29 晚四企互补巡检（海为科技 / 华电开关 / 许继厦门 / 四信），全库 40 企最新巡检全部收口至最近一周内。"
     }
   ],
   "companies": [
@@ -4313,14 +4360,19 @@ window.__RADAR_DATA__ = {
         "智牧机器人与智能硬件电控平台"
       ],
       "researchedAt": "2026-11-25",
-      "lastTrackedAt": "2026-12-22",
+      "lastTrackedAt": "2026-12-30",
       "recruitStatus2027": "open-campus",
-      "trackingNote": "2026-12-22 巡检：2027 届「百川生」校招在招，公开线索以销售/区域管培为主，未见南安电气设计/生产技术方向 2027 届新公告及面向 2028 届的 2027 暑期独立 JD；long-or-senior / autumn-watch 维持，2027 年 3–4 月春招季复查制造类岗位。",
+      "trackingNote": "2026-12-30 二轮巡检：实测 Moka 2027 届校招官方门户（142937）当前实时在招 30 岗（均属全职百川生，筛选「实习」为 0 结果），已明确覆盖「生产技术百川生」（11-18，含工业机器人产线联调与设备电气装配接线）、「硬件研发百川生」（11-13，明确招电子/电气/自动化本科，AD/示波器/模数电）及「售前技术支持百川生」（12-01，会 CAD 更佳）；原 4 条高校来源标准 GET 均 HTTP 200，暂未见 2028 届 8 周暑期专项，维持 long-or-senior / autumn-watch。",
       "trackingLogs": [
         {
           "date": "2026-12-22",
           "status": "open-campus",
           "summary": "2027 届百川生校招在招（公开线索以销售管培为主，培训地厦门总部）；来源 HEAD 检查 NCSS 电气设计百川生页 200，厦大嘉庚两页 403、东华大学 2027 届全球校招页超时，均待浏览器复查，未直接标失效。"
+        },
+        {
+          "date": "2026-12-30",
+          "status": "open-campus",
+          "summary": "二轮巡检 Playwright 实测 Moka 官方 2027 校招站（142937）实时在招 30 岗（「实习」筛选 0 结果）：新增捕获 11-18「生产技术百川生」（五金事业部，机器人联调与设备电气接线）、11-13「硬件研发百川生」（创新研发中心，电子/电气/自动化本科）及 12-01「售前技术支持百川生」；同步标准 GET 复核 NCSS、厦大嘉庚两页及东华大学页全部 HTTP 200，已将 Moka 门户正式写入 sources。"
         }
       ],
       "internshipProfile": {
@@ -4556,29 +4608,36 @@ window.__RADAR_DATA__ = {
       },
       "sources": [
         {
-          "label": "国家大学生就业服务平台（NCSS）：九牧厨卫「电气设计百川生」南安校招岗位职责与薪资要求（ncss.cn）",
-          "date": "2026-11-25",
+          "label": "九牧集团官方 Moka 2027 届校园招聘门户（app.mokahr.com/campus-recruitment/jomoo/142937，2026-12-30 实测 30 岗全职在招，实习筛选 0 岗）",
+          "date": "2026-12-30",
+          "sourceKind": "official-portal",
+          "url": "https://app.mokahr.com/campus-recruitment/jomoo/142937#/jobs",
+          "lead": null
+        },
+        {
+          "label": "国家大学生就业服务平台（NCSS）：九牧厨卫「电气设计百川生」南安校招岗位职责与薪资要求（ncss.cn，2026-12-30 GET HTTP 200）",
+          "date": "2026-12-30",
           "sourceKind": "campus-notice",
           "url": "https://www.ncss.cn/student/jobs/9GJTZH8W5mrCr4J7qu83Uo/detail.html",
           "lead": null
         },
         {
-          "label": "厦大嘉庚学院就业网：九牧集团 2026 校招岗位、南安公寓与厦泉南安周末班车说明（career.xujc.com）",
-          "date": "2026-11-25",
+          "label": "厦大嘉庚学院就业网：九牧集团 2026 校招岗位、南安公寓与厦泉南安周末班车说明（career.xujc.com，2026-12-30 GET HTTP 200）",
+          "date": "2026-12-30",
           "sourceKind": "campus-notice",
           "url": "https://career.xujc.com/2025/0905/c3959a161608/page.htm",
           "lead": null
         },
         {
-          "label": "厦大嘉庚学院就业网：九牧集团春招制造类「生产技术（电子/电气/机械/工艺）」岗位目录（career.xujc.com）",
-          "date": "2026-11-25",
+          "label": "厦大嘉庚学院就业网：九牧集团春招制造类「生产技术（电子/电气/机械/工艺）」岗位目录（career.xujc.com，2026-12-30 GET HTTP 200）",
+          "date": "2026-12-30",
           "sourceKind": "campus-notice",
           "url": "https://career.xujc.com/2025/0314/c3959a158688/page.htm",
           "lead": null
         },
         {
-          "label": "东华大学就业网：九牧集团 2027 届全球校园招聘公告及 Moka 网申入口（ejob.dhu.edu.cn）",
-          "date": "2026-11-25",
+          "label": "东华大学就业网：九牧集团 2027 届全球校园招聘公告及 Moka 网申入口（ejob.dhu.edu.cn，2026-12-30 GET HTTP 200）",
+          "date": "2026-12-30",
           "sourceKind": "campus-notice",
           "url": "https://ejob.dhu.edu.cn/pros_wjdc/s/cms/DongHua/single/2026/09/29/26092916002192136603",
           "lead": null
@@ -5252,14 +5311,19 @@ window.__RADAR_DATA__ = {
         "高新动力与短途出行锂电池系统（无人机、电动工具、电摩、BMS 与电力电子电源）"
       ],
       "researchedAt": "2026-11-27",
-      "lastTrackedAt": "2026-12-24",
+      "lastTrackedAt": "2026-12-30",
       "recruitStatus2027": "open-campus",
-      "trackingNote": "2026-12-24 巡检：实测官网校招接口（school.html / recruitType=1）有 41 岗 27 届秋招在招（含本科厂房电气/厂房运维/制程质量/储能交付/AIDC 售前）；官网实习专区（interns.html / recruitType=12）当前在招 0 岗，面向 2028 届的 2027 暑期专项尚未启动。",
+      "trackingNote": "2026-12-30 二轮巡检：Playwright 实测 Dayee 官网校招（school.html）实时在招 43 岗（较 12-24 的 41 岗净增 2 岗，含 12-29 刚更新「27届秋招 硬件开发工程师（硕士及以上）」、12-28 更新「嵌入式软件工程师（BMS）」及本科「制程质量/IT/EHS」岗）；社招（social.html）实时 373 岗（含 12-25 更新「资深机电/项目工程师（电芯厂房 · 同安）」）；实习专区（interns.html）仍为 0 岗，2028 届暑期专项未启动。",
       "trackingLogs": [
         {
           "date": "2026-12-24",
           "status": "open-campus",
           "summary": "直查 Dayee 招聘接口：27 届校招（recruitType=1）41 岗持续在招（本科含厂房电气工程师、厂房运维工程师、制程质量工程师、储能交付工程师、AIDC 解决方案售前技术工程师；电源/硬件/系统测试等岗多标硕士及以上）；实习生专区（recruitType=12）当前返回 0 个在招职位，日常招聘（recruitType=2）404 岗仅 1 条非工科传播实习生。need-3m / rolling 维持，2027 年 3–5 月重点复查 interns.html 放岗。"
+        },
+        {
+          "date": "2026-12-30",
+          "status": "open-campus",
+          "summary": "二轮巡检 Playwright 渲染查验 ampace.hotjob.cn：27 届校招（school.html）由 41 岗增至 43 岗，12-29 新刷新「27届秋招 硬件开发工程师（厦门·硕士及以上）」、12-28 刷新「嵌入式软件工程师（BMS）」，本科可投「制程质量工程师」「IT系统开发工程师」「EHS工程师」等持续在招；社招（social.html）373 岗（较 12-24 的 404 岗微调，12-25 更新同安电芯厂房机电工程师）；实习专区（interns.html）仍为 0 岗，维持 open-campus 与 need-3m / rolling。"
         }
       ],
       "internshipProfile": {
@@ -5587,15 +5651,15 @@ window.__RADAR_DATA__ = {
           "lead": null
         },
         {
-          "label": "新能安官网 2027 届校园招聘实时岗位页（ampace.hotjob.cn/SU6619d98e1eb8053acd618afb/pb/school.html，2026-12-24 实测 41 岗在招）",
-          "date": "2026-12-24",
+          "label": "新能安官网 2027 届校园招聘实时岗位页（ampace.hotjob.cn/SU6619d98e1eb8053acd618afb/pb/school.html，2026-12-30 实测 43 岗在招）",
+          "date": "2026-12-30",
           "sourceKind": "campus-notice",
           "url": "https://ampace.hotjob.cn/SU6619d98e1eb8053acd618afb/pb/school.html",
           "lead": null
         },
         {
-          "label": "新能安官网实习生招聘专页（ampace.hotjob.cn/SU6619d98e1eb8053acd618afb/pb/interns.html，2026-12-24 实测当前 0 岗）",
-          "date": "2026-12-24",
+          "label": "新能安官网实习生招聘专页（ampace.hotjob.cn/SU6619d98e1eb8053acd618afb/pb/interns.html，2026-12-30 实测当前 0 岗）",
+          "date": "2026-12-30",
           "sourceKind": "intern-notice",
           "url": "https://ampace.hotjob.cn/SU6619d98e1eb8053acd618afb/pb/interns.html",
           "lead": null
@@ -7737,14 +7801,19 @@ window.__RADAR_DATA__ = {
         "Haiwell Cloud SCADA 免费云组态软件、海为云平台与工业物联网整体解决方案"
       ],
       "researchedAt": "2026-12-14",
-      "lastTrackedAt": "2026-12-24",
+      "lastTrackedAt": "2026-12-29",
       "recruitStatus2027": "watch",
-      "trackingNote": "2026-12-24 巡检：官网招贤纳士第 1–2 页 HTTP 200，页内 19 个岗位发布时间仍为 2020-10 至 2022-03（属静态常年展位，含测试工程师、硬件开发、区域技术、STM32、生产储备干部），未见 2027 暑期独立简章；negotiable / rolling 维持，2027 年 3–5 月携海为 PLC/SCADA 仿真作品直联集美总部。",
+      "trackingNote": "2026-12-29 二轮巡检：官网 haiwell.com/job/ 第 1–2 页仍共 19 岗（发布时间 2020-10-21 至 2022-03-30 静态常年展位，含测试/硬件/区域技术/STM32/生产储备干部），无 2027 暑期/2028 届实习或校招字样，维持 watch / negotiable / rolling，2027 年 3–5 月携海为 PLC/SCADA 仿真作品直联集美总部。",
       "trackingLogs": [
         {
           "date": "2026-12-24",
           "status": "watch",
           "summary": "核查 haiwell.com/job/ 第 1–2 页、about 及企业简介页均 HTTP 200；官网招聘列表未见 2026/2027 年新批次公告。翔安/海沧/集美人才网根站可达，原搜索查询路径返回 404，故第三方线索保持 unverified-lead 不伪造链接。"
+        },
+        {
+          "date": "2026-12-29",
+          "status": "watch",
+          "summary": "二轮复查 haiwell.com/job/ 第 1–2 页均 HTTP 200，19 岗与发布日期同 12-24 无变化，未见 2028 届暑期实习或校招新公告；厦理工就业网校招列表第 1 页未见海为专场，第三方线索保持 unverified-lead，状态维持 watch。"
         }
       ],
       "internshipProfile": {
@@ -8011,28 +8080,28 @@ window.__RADAR_DATA__ = {
       "sources": [
         {
           "label": "厦门海为科技官网招贤纳士第 1 页（haiwell.com/job/，2026-12-24 实测 HTTP 200，含测试/硬件/区域技术岗及专线 0592-2230312 转 830）",
-          "date": "2026-12-24",
+          "date": "2026-12-29",
           "sourceKind": "official-portal",
           "url": "https://haiwell.com/job/",
           "lead": null
         },
         {
           "label": "厦门海为科技官网招贤纳士第 2 页（haiwell.com/job/index.php?class1=36&page=2，含 EMC/开关电源要求、5 天 8 小时 8:30–17:15 公示及岛内免费班车）",
-          "date": "2026-12-14",
+          "date": "2026-12-29",
           "sourceKind": "official-portal",
           "url": "https://haiwell.com/job/index.php?class1=36&page=2",
           "lead": null
         },
         {
           "label": "厦门海为科技官网关于海为（haiwell.com/haiwell1/show.php?id=610，含 2026 国家级专精特新“小巨人”、2025 厦门市未来产业骨干企业与 50%+ 研发占比）",
-          "date": "2026-12-14",
+          "date": "2026-12-29",
           "sourceKind": "official-portal",
           "url": "https://haiwell.com/haiwell1/show.php?id=610",
           "lead": null
         },
         {
           "label": "厦门海为科技官网联系我们（haiwell.com/about/show.php?id=1，含集美软件园三期 C03 栋总部、翔安火炬产业区制造中心及周六技术值班公示）",
-          "date": "2026-12-14",
+          "date": "2026-12-29",
           "sourceKind": "official-portal",
           "url": "https://haiwell.com/about/show.php?id=1",
           "lead": null
@@ -8331,14 +8400,19 @@ window.__RADAR_DATA__ = {
         "高压 GIS 预制舱、配网自动化及 iEDS 智能专家诊断系统（服务电网、储能、风电、算力中心等场景）"
       ],
       "researchedAt": "2026-12-15",
-      "lastTrackedAt": "2026-12-25",
+      "lastTrackedAt": "2026-12-29",
       "recruitStatus2027": "open-campus",
-      "trackingNote": "2026-12-25 首次巡检：官网招聘页（job.html 第 1–4 页共 27 岗，最新 2026-12-01）与新闻页（11-27）均无更新，仍为 27 届 9 类校招（含技术储备工程师 20 人）及社招；暂未见 2028 届 2027 暑期/日常实习独立岗位，2027 年 4–5 月可直投 recruitment@huadianswg.cn 协商。",
+      "trackingNote": "2026-12-29 二轮巡检：官网招聘页 /cn/talent/recruitment/job.html 第 1–4 页仍共 27 岗、最新发布 2026-12-01，其中 10 行为 27 届应届生校招（技术储备工程师 20 人等，上轮记 9 类、口径待核），无 2028 届 2027 暑期/日常实习岗，维持 open-campus，2027 年 4–5 月可直投 recruitment@huadianswg.cn 协商。",
       "trackingLogs": [
         {
           "date": "2026-12-25",
           "status": "open-campus",
           "summary": "完成首轮动态巡检，补齐此前未巡检空缺。实测 huadianswg.com/cn/talent/recruitment/job.html（p1–p4）、news/923.html 与 job/105.html 均 HTTP 200；在招列表仍维持 2026-12-01 批次（9 个 27 届校招岗 + 18 个社招岗），未见 2028 届暑期或日常实习专批，建议 2027-04 上旬再查官网及 Boss 直聘/实习僧。"
+        },
+        {
+          "date": "2026-12-29",
+          "status": "open-campus",
+          "summary": "二轮复查 huadianswg.com/cn/talent/recruitment/job.html 第 1–4 页均 HTTP 200，共 27 岗且最新仍为 2026-12-01，27 届校招 10 行在招，未见暑期实习新岗；厦理工就业网未见华电专场（仅查列表第 1 页），第三方线索保持 unverified-lead，维持 open-campus。"
         }
       ],
       "internshipProfile": {
@@ -8605,42 +8679,42 @@ window.__RADAR_DATA__ = {
       "sources": [
         {
           "label": "厦门华电开关官网 2027 届校园招聘启动公告（huadianswg.com/cn/news/923.html，2026-09-08 发布，含四大职类、六险一金/人才公寓/免费工作餐与 0592-5798635）",
-          "date": "2026-12-15",
+          "date": "2026-12-29",
           "sourceKind": "campus-notice",
           "url": "https://www.huadianswg.com/cn/news/923.html",
           "lead": null
         },
         {
           "label": "厦门华电开关官网招聘信息汇总页（huadianswg.com/cn/talent/recruitment/job.html，2026-12-01 更新，含校招与社招全部在招列表）",
-          "date": "2026-12-15",
+          "date": "2026-12-29",
           "sourceKind": "official-portal",
           "url": "https://www.huadianswg.com/cn/talent/recruitment/job.html",
           "lead": null
         },
         {
           "label": "厦门华电开关官网「校招 | 技术储备工程师（27届应届生）」JD（job/105.html，总经办直属 20 人、6–12 月跨部门轮岗与 CAD/CAE/样机测试职责）",
-          "date": "2026-12-15",
+          "date": "2026-12-29",
           "sourceKind": "campus-notice",
           "url": "https://www.huadianswg.com/cn/talent/recruitment/job/105.html",
           "lead": null
         },
         {
           "label": "厦门华电开关官网「校招 | 过程质量工程师（27届应届生）」JD（job/113.html，含海外项目 FAT 跟踪与 S9 漏气/绝缘击穿/拒分控制）",
-          "date": "2026-12-15",
+          "date": "2026-12-29",
           "sourceKind": "campus-notice",
           "url": "https://www.huadianswg.com/cn/talent/recruitment/job/113.html",
           "lead": null
         },
         {
           "label": "厦门华电开关官网「校招 | 海外支持工程师（27届应届生）」JD（job/110.html，含 PLM 问题跟踪、指导书制作与国内外现场指导）",
-          "date": "2026-12-15",
+          "date": "2026-12-29",
           "sourceKind": "campus-notice",
           "url": "https://www.huadianswg.com/cn/talent/recruitment/job/110.html",
           "lead": null
         },
         {
           "label": "厦门华电开关官网公司介绍（huadianswg.com/cn/aboutus.html，含国家级专精特新“小巨人”、三大基地、405 件专利与 5%+ 研发投入）",
-          "date": "2026-12-15",
+          "date": "2026-12-29",
           "sourceKind": "official-portal",
           "url": "https://www.huadianswg.com/cn/aboutus.html",
           "lead": null
@@ -10260,14 +10334,19 @@ window.__RADAR_DATA__ = {
         "固态变压器（SST）高频高压绝缘关键技术研发（厦门市 SST 创新联合体牵头单位）"
       ],
       "researchedAt": "2026-12-24",
-      "lastTrackedAt": "2026-12-24",
+      "lastTrackedAt": "2026-12-30",
       "recruitStatus2027": "watch",
-      "trackingNote": "2026-12-24 首次建档巡检：官网招聘信息页 JobsInfo/ 当前显示“暂无招聘”，CandidatesGuide/ 明确投递邮箱 recruit@motic-electric.com 与三路班车/免费工作餐；暂未见面向 2028 届的 2027 暑期专项公告，2027 春季可依托厦理联合培养基地/SST 创新联合体线索及直投邮箱沟通。",
+      "trackingNote": "2026-12-30 二轮巡检：实测官网 JobsInfo/、CandidatesGuide/、TalentConcept/ 均 HTTP 200，JobsInfo/ 仍显示「暂无招聘」；联网核查第三方高校线索显示 2027 届秋招曾赴福州大学办“青蓝计划”宣讲及参与厦理电气与智能学院秋季专场，当前处于冬春交替空窗期，维持 watch / negotiable / spring-main，2027 年 3–4 月借厦理联合培养基地/SST 联合体线索直投 recruit@motic-electric.com。",
       "trackingLogs": [
         {
           "date": "2026-12-24",
           "status": "watch",
           "summary": "候选池转正入库 #30。实测 motic-electric.com/About/、TalentConcept/、JobsInfo/、CandidatesGuide/、Contact/ 均 HTTP 200；JobsInfo/ 当前显示暂无公开在招职位，后续盯紧 2027 春招宣讲与猎聘/BOSS 直聘岗位释放。"
+        },
+        {
+          "date": "2026-12-30",
+          "status": "watch",
+          "summary": "二轮巡检实测 motic-electric.com/JobsInfo/、CandidatesGuide/ 与 TalentConcept/ 均 HTTP 200，JobsInfo/ 仍显示「暂无招聘」；联网核查确认 2027 届秋招曾赴福州大学宣讲及参与厦理电气与智能学院秋季专场（电气/工艺/设备/质量），目前未见 2028 届 8 周暑期专项公告，状态维持 watch，待 2027 年 3–4 月春招复查。"
         }
       ],
       "internshipProfile": {
@@ -10528,22 +10607,22 @@ window.__RADAR_DATA__ = {
           "lead": null
         },
         {
-          "label": "麦克奥迪（厦门）电气官网人才理念（motic-electric.com/TalentConcept，含三通道发展、免费工作餐/通勤车/宿舍、双薪与落户）",
-          "date": "2026-12-24",
+          "label": "麦克奥迪（厦门）电气官网人才理念（motic-electric.com/TalentConcept，2026-12-30 HTTP 200，含三通道发展与免费餐车）",
+          "date": "2026-12-30",
           "sourceKind": "official-portal",
           "url": "https://www.motic-electric.com/TalentConcept/",
           "lead": null
         },
         {
-          "label": "麦克奥迪（厦门）电气官网招聘信息页（motic-electric.com/JobsInfo，2026-12-24 实测 HTTP 200，当前显示“暂无招聘”）",
-          "date": "2026-12-24",
+          "label": "麦克奥迪（厦门）电气官网招聘信息页（motic-electric.com/JobsInfo，2026-12-30 实测 HTTP 200，当前仍显示“暂无招聘”）",
+          "date": "2026-12-30",
           "sourceKind": "official-portal",
           "url": "https://www.motic-electric.com/JobsInfo/",
           "lead": null
         },
         {
-          "label": "麦克奥迪（厦门）电气官网应聘指南（motic-electric.com/CandidatesGuide，含 recruit@motic-electric.com 与三路班车/加班车信息）",
-          "date": "2026-12-24",
+          "label": "麦克奥迪（厦门）电气官网应聘指南（motic-electric.com/CandidatesGuide，2026-12-30 HTTP 200，含 recruit@motic-electric.com 与三路班车）",
+          "date": "2026-12-30",
           "sourceKind": "official-portal",
           "url": "https://www.motic-electric.com/CandidatesGuide/",
           "lead": null
@@ -10888,14 +10967,19 @@ window.__RADAR_DATA__ = {
         "智慧水利、智慧消防、智慧水务及工业物联网一站式通信与数据采集解决方案"
       ],
       "researchedAt": "2026-12-25",
-      "lastTrackedAt": "2026-12-25",
+      "lastTrackedAt": "2026-12-29",
       "recruitStatus2027": "watch",
-      "trackingNote": "2026-12-25 候选转正入库 #32（P1 高优）：实测官网 fourfaith.cn、/about.html 与 /joinus.html 均 HTTP 200；/joinus.html 当前仅挂牌社招（Java/招投标/渠道/售前专家，邮箱 sxsz@four-faith.com），未见 2028 届 2027 暑期专项及明确的 2027 届官方校招公告（Hotjob 未核验为官方 2027 入口）。因紧邻厦理（集美软三零搬迁通勤）且“四信智慧电力”贴合技术支持与终端测试，建议 2027 年 3–5 月定向直联“四信智慧电力/四信通信”HR 摸底。",
+      "trackingNote": "2026-12-29 二轮巡检：官网 fourfaith.cn/joinus.html 仍仅 4 个社招岗（java 中级工程师/招投标专员/渠道经理/售前解决方案专家），无 2028 届暑期实习及 2027 届校招字样，维持 watch，建议 2027 年 3–5 月定向直联四信智慧电力/四信通信 HR 摸底。",
       "trackingLogs": [
         {
           "date": "2026-12-25",
           "status": "watch",
           "summary": "候选深挖转正入库 #32（P1）：实测 fourfaith.cn/about.html 与 /joinus.html 均 HTTP 200（当前挂牌社招，公开邮箱 sxsz@four-faith.com）；厘清集团母公司、四信通信与四信智慧电力三主体边界，未见 2028 届暑期公告，排除 Hotjob 未核验线索。"
+        },
+        {
+          "date": "2026-12-29",
+          "status": "watch",
+          "summary": "二轮复查 fourfaith.cn 与 /joinus.html 均 HTTP 200，仍仅 4 个社招岗，未见暑期实习或校招公告；厦理工/厦大就业网未找到四信专场直达页，历史线索保持 unverified-lead，状态维持 watch。"
         }
       ],
       "internshipProfile": {
@@ -11131,21 +11215,21 @@ window.__RADAR_DATA__ = {
       "sources": [
         {
           "label": "四信集团官方网站首页（fourfaith.cn，2026-12-25 实测 HTTP 200，含通信/电力/工业产品线与事业集群架构）",
-          "date": "2026-12-25",
+          "date": "2026-12-29",
           "sourceKind": "official-portal",
           "url": "https://www.fourfaith.cn/",
           "lead": null
         },
         {
           "label": "四信集团官网集团介绍（fourfaith.cn/about.html，2026-12-25 实测 HTTP 200，含 2008 年成立、国家级专精特新小巨人、单项冠军、60% 研发与技术工程人员占比及 700+ 项专利）",
-          "date": "2026-12-25",
+          "date": "2026-12-29",
           "sourceKind": "official-portal",
           "url": "https://www.fourfaith.cn/about.html",
           "lead": null
         },
         {
           "label": "四信集团官网加入我们（fourfaith.cn/joinus.html，2026-12-25 实测 HTTP 200，含在招社招岗示例及官方招聘邮箱 sxsz@four-faith.com）",
-          "date": "2026-12-25",
+          "date": "2026-12-29",
           "sourceKind": "official-portal",
           "url": "https://www.fourfaith.cn/joinus.html",
           "lead": null
@@ -11768,14 +11852,19 @@ window.__RADAR_DATA__ = {
         "面向国网/南网、发电、轨交与新能源的智能化变配电系统集成解决方案"
       ],
       "researchedAt": "2026-12-25",
-      "lastTrackedAt": "2026-12-25",
+      "lastTrackedAt": "2026-12-29",
       "recruitStatus2027": "open-campus",
-      "trackingNote": "2026-12-25 首次建档巡检：中国电气装备集团官网（cee-group.cn）及加入我们页实测 HTTP 200，许继集团/许继电气 2027 届校招工作地含「厦门」（网申入口 campus.51job.com/xjzp2027 及 ideal.51job.com/CEE2027 均跳转 http），暂未见 2028 届 2027 暑期专项，2027 年 3–4 月盯紧集团春招与福建高校双选会。",
+      "trackingNote": "2026-12-29 二轮巡检：许继 2027 届校招网申站 campus.51job.com/xjzp2027 仍在线（HTTP 200，跳转 http），岗位数据含「许继（厦门）智能电力设备股份有限公司」10 条（现场工艺/工程设计/智能制造专责等，本科/硕士/博士），属 2027 届校招，未见 2028 届暑期专项，维持 open-campus，2027 年 3–4 月盯集团春招与福建高校双选会。",
       "trackingLogs": [
         {
           "date": "2026-12-25",
           "status": "open-campus",
           "summary": "自主拓展新增入库 #35。实测母公司中国电气装备集团 cee-group.cn、gywm/jtjj.htm、xxgk/jrwm.htm 均 HTTP 200；公开渠道显示许继集团 2027 届校招将厦门列为工作地（统一邮箱 xjzp@xj.cee-group.cn，厦门本地历史招聘联络 yangli_xmxj@163.com / 0592-3671666），未见 2028 届独立暑期网申，后续于 2027-03 中旬复查春招宣讲与实习窗口。"
+        },
+        {
+          "date": "2026-12-29",
+          "status": "open-campus",
+          "summary": "二轮复查中国电气装备集团官网与许继 2027 届校招站均 HTTP 200，厦门单位 10 条岗位仍在招（本轮新基线，上轮未记厦门岗位数），宣讲行程页动态加载未抓取，无 2028 届暑期实习专项，维持 open-campus。"
         }
       ],
       "internshipProfile": {
@@ -12036,21 +12125,21 @@ window.__RADAR_DATA__ = {
       "sources": [
         {
           "label": "中国电气装备集团有限公司官方门户（cee-group.cn，实测 HTTP 200，许继厦门上级央企集团主页）",
-          "date": "2026-12-25",
+          "date": "2026-12-29",
           "sourceKind": "official-portal",
           "url": "https://www.cee-group.cn/",
           "lead": null
         },
         {
           "label": "中国电气装备集团官网集团简介（cee-group.cn/gywm/jtjj.htm，实测 HTTP 200，含央企定位与产业布局）",
-          "date": "2026-12-25",
+          "date": "2026-12-29",
           "sourceKind": "official-portal",
           "url": "https://www.cee-group.cn/gywm/jtjj.htm",
           "lead": null
         },
         {
           "label": "中国电气装备集团官网加入我们专栏（cee-group.cn/xxgk/jrwm.htm，实测 HTTP 200，指向集团 2027 校招统一入口）",
-          "date": "2026-12-25",
+          "date": "2026-12-29",
           "sourceKind": "official-portal",
           "url": "https://www.cee-group.cn/xxgk/jrwm.htm",
           "lead": null
@@ -13298,6 +13387,324 @@ window.__RADAR_DATA__ = {
       "cities": [
         "厦门"
       ]
+    },
+    {
+      "id": "setfuse-xm",
+      "name": "厦门赛尔特电子",
+      "fullName": "厦门赛尔特电子股份有限公司（SETsafe | SETfuse）",
+      "city": "厦门",
+      "districts": [
+        "厦门市火炬高新区（翔安）产业区翔安西路 8001 号 / 8067 号（总部办公、产品设计、制造、测试验证中心及售前售后服务基地，两院区步行相距约 2 分钟）"
+      ],
+      "track": "电力电子/储能与配电",
+      "companyType": "国家级专精特新“小巨人”企业 / 国家级高新技术企业 / 市级劳动关系和谐公司（2000 年创立，参编国标及国际标准）",
+      "coreProducts": [
+        "主动/复合电路保护器件（iTCO 智能受控熔断器、PCO 烟火切断器、HCO 热熔切断器、TFMOV 热保护压敏电阻、SPD 电涌保护器与模组）",
+        "过电流与过温保护器件（储能 ESS / EV 充电桩 / 光伏 PV / 数据中心 HVDC 用低压熔断器 LV Fuses、小型熔断器、ATCO/DC-ATCO 温度保险丝）",
+        "过电压保护器件（TVS 瞬态抑制二极管、MOV 压敏电阻、GDT 气体放电管、ESD/TSS）及面向新能源与算力电源的系统级保护解决方案"
+      ],
+      "researchedAt": "2026-12-30",
+      "lastTrackedAt": "2026-12-30",
+      "recruitStatus2027": "watch",
+      "trackingNote": "2026-12-30 从候选池转正入库 #40：实测官网 Job-and-Requirements.html、WTDP 实验室页与 HEADQUARTERS.html 均 HTTP 200；官网当前公开挂牌产品应用工程师（明确电气工程与自动化本科优先）、品质工程师、产品开发/工艺工程师与销售等 15 岗（偏 1–10 年社招），明文实行周一至周五五天制（08:00–12:15 / 13:15–17:00）并配多线免费班车、高级人才宿舍与自有餐厅；暂未见 2028 届 8 周暑期夏令营专批，2027 年 3–5 月结合厦门本地高校宣讲与直投试探可靠性测试/应用支持实习。",
+      "trackingLogs": [
+        {
+          "date": "2026-12-30",
+          "status": "watch",
+          "summary": "从 phase2Candidates 转正入库 #40。实测 setsafe.cn 招聘页、产品应用工程师（Marketing/15.html）、品质工程师（Quality/7.html）、实验中心 WTDP 页及 HEADQUARTERS.html 均 HTTP 200；确认 CNAS（ISO/IEC 17025）标准实验室及 UL 永久授权 / TUV 莱茵 WTDP（有效期至 2027-11-21）资质，官网暂未挂独立 2028 届暑期或校招专页，状态标 watch。"
+        }
+      ],
+      "internshipProfile": {
+        "internType": "官网「加入赛尔特」社招岗 + 厦门本地高校春秋季理工科双选会/第三方平台应届测试、品质与生产储干通道（暂未单设面向 2028 届大三的统一 8 周暑期夏令营）",
+        "summer2MonthOk": "官网暂未发布 2028 届大三 8 周暑期专项公告；但总部位于厦门翔安火炬园且实验中心测试需求与光储/数据中心产品应用岗对电气工程本科高度对口，2027 年 3–5 月可通过厦门本地高校双选会或直接联系翔安总机/官网投递入口主动沟通 8 周安规可靠性测试或应用技术支持跟岗",
+        "durationReq": "未公布统一大三暑期最短周数条款；元器件可靠性测试（浪涌/温升/耐压/分断能力）与应用支持流程明确，8 周内可完成标准测试台架跟做与安规报告整理，具体周期须面试前与 HR 确认",
+        "weeklyDays": "官网总部页明确公示工作时间为周一至周五（08:00–12:15、13:15–17:00），法定节假日休息（规范五天制；具体实习出勤天数待核实）",
+        "openWindowRef": "官网社招页面常年挂牌；第三方与高校就业网通常于春季（3–5 月）及秋季（9–11 月）通过本地双选会或猎聘/Boss 直聘释放应届测试/品质/生产储干与技术支持岗位",
+        "conversionPolicy": "官网「人才发展」与「工作生活文化」页明确提出「核心人才内部选拔」「培训计划 100% 达成」「不限资历凭贡献与专业能力晋升」；第三方线索显示应届生多走「储备干部→专员→工程师」培养路径（独立暑期转正比例未披露）",
+        "stipendNote": "大三暑期独立实习日薪未在官网披露（待 2027 春季核实）；第三方线索显示大专/本科应届测试/品质/生产储干参考月薪约 4,000–6,000 元/月（社招 FAE/应用工程师随经验跃升）；官网明文配套多线路免费通勤交通、高级人才宿舍、自有餐厅（南北口味几十种菜品）、公积金与保险及司龄补贴",
+        "summerFit": "negotiable",
+        "windowGroup": "spring-main",
+        "evidenceStatus": "campus-inferred"
+      },
+      "fitForXmut": {
+        "level": "高匹配（翔安电路保护“小巨人” + CNAS/UL WTDP/TUV 国际级实验中心 + 明确五天制与免费班车人才宿舍）",
+        "reason": "厦门赛尔特电子扎根翔安火炬二期 26 年，产品直供全球前列的户用储能、光伏逆变器、EV 充电桩与数据中心高压直流（HVDC/UPS/BBU）头部客户。其拥有超 3,000 ㎡、300+ 台套设备的专业测试中心（按 CNAS 标准管理并获 UL/TUV 目击测试 WTDP 永久/延续授权），官网「产品应用工程师」明确点名「电气工程与自动化本科为佳」，且五天制、多线免费班车、人才宿舍与自有食堂非常贴合厦理学生就近实习与长期留厦发展。"
+      },
+      "internshipAndRecruit": {
+        "channels": [
+          "赛尔特官网招聘中心（https://www.setsafe.cn/Career-Opportunities/Job-and-Requirements.html，支持在线投递简历）",
+          "厦门总部总机直联（https://www.setsafe.cn/Contact/HEADQUARTERS.html ，总机：0592-5718839）",
+          "厦门本地高校双选会（厦大/厦门理工等渠道）及猎聘 / BOSS 直聘检索“厦门赛尔特电子股份有限公司”"
+        ],
+        "program": "专业分工与跨职能团队协作 + 应届生测试/品质/工艺储备干部梯队",
+        "timelineNote": "建议 2027 年 3–4 月先梳理过压/过流/防雷保护基础（MOV/TVS/熔断器特性曲线与浪涌防护选型）及安规测试（UL 1449 / IEC 61643 / IEC 62368-1 概念），关注厦门本地春季双选会与猎聘/BOSS 岗位释放，主动沟通翔安实验中心测试助理或产品应用（FAE）助理 8 周暑期跟岗。",
+        "benefits": [
+          "官网明文公示周一至周五标准五天制工作时间（08:00–12:15、13:15–17:00）及法定节假日休息",
+          "多线路免费通勤班车、高级人才宿舍及厦门园区自有餐厅（荤素搭配、南北口味）",
+          "公积金与社会保险、司龄补贴、年终奖、工龄年假、工会互助医疗及海外学习机会"
+        ]
+      },
+      "workConditionSummary": {
+        "shiftWork": "研发、实验中心测试、品质与产品应用（FAE）岗位以周一至周五五天常白班为主（部分产线/制程检验如遇交付节点需配合安排）",
+        "travelLevel": "测试、品质与工艺工程立足厦门翔安火炬园区，基本不出差；产品应用工程师（FAE）与销售工程师需配合拜访新能源/电源客户或参加行业展会",
+        "certNote": "不强制电工证；但实验中心按 CNAS（ISO/IEC 17025）与 UL/TUV WTDP 规范运行，产品应用岗明确看重电气工程背景与良好英语读写能力（阅读英文 Datasheet 及 UL/IEC 国际标准）。"
+      },
+      "matchedRoles": [
+        {
+          "roleId": "ee-test",
+          "jdSourceType": "campus-ref",
+          "jdSourceLabel": "未见 2028 届独立暑期实习 JD · 参照赛尔特实验中心（CNAS / UL WTDP / TUV CTF）测试规范、官网「品质工程师」及第三方应届测试储干线索折算",
+          "officialTitles": [
+            "产品测试与可靠性验证助理实习生（实验中心方向 · 参照折算）",
+            "品质工程师 / 应届测试品质储干（参照官网与公开线索折算）"
+          ],
+          "internTasks": "在翔安测试与验证实验中心或品保部门协助工程师完成熔断器、压敏电阻（MOV）、电涌保护器（SPD）等器件的常规电性能、温升、浪涌冲击及环境可靠性试验记录，协助核对仪器点检校准并参与 5Why/8D 制程异常数据整理。",
+          "responsibilities": [
+            "协助开展电路保护元器件功能与性能试验、安规认证（UL/TUV 目击测试）样品前处理及试验数据记录",
+            "配合使用示波器、万用表及专用浪涌/温升/环境试验设备采集波形与参数，协助点检仪器状态",
+            "协助整理产品检验作业指导书、失效样本统计及 QC 七大手法/5Why/8D 改善跟踪表"
+          ],
+          "skills": [
+            {
+              "name": "电路与模数电基础",
+              "category": "基础理论",
+              "level": "must",
+              "detail": "【官网品质岗明确要求】了解基础电工原理与电子技术，能理解保护器件串联/并联回路电气特性"
+            },
+            {
+              "name": "安规与 EMC 测试基础",
+              "category": "仪器测试",
+              "level": "must",
+              "detail": "【实验中心核心】赛尔特实验室覆盖 UL 1449/1434 与 IEC 61643/62368-1 等标准，懂浪涌/耐压/隔离概念极其关键"
+            },
+            {
+              "name": "示波器与万用表实操",
+              "category": "仪器测试",
+              "level": "must",
+              "detail": "【测试基础底线】熟练使用示波器与万用表抓测电压箝位、分断波形及器件参数漂移"
+            },
+            {
+              "name": "质量工具与 8D/RCA 分析",
+              "category": "工程与软实力",
+              "level": "must",
+              "detail": "【官网品质岗明确点名】掌握 ISO9001 体系思维及 QC 七大手法、5Why 与 8D 制程问题处理方法"
+            },
+            {
+              "name": "技术文档与测试报告编写",
+              "category": "工程与软实力",
+              "level": "must",
+              "detail": "【CNAS 实验室底线】严格按 ISO/IEC 17025 规范记录原始试验数据并输出可追溯测试报告"
+            },
+            {
+              "name": "英语读写与技术交流",
+              "category": "工程与软实力",
+              "level": "plus",
+              "detail": "【官网明确优先】官网品质岗明确提出英文邮件处理及读写 UL/IEC 国际标准文献能力"
+            },
+            {
+              "name": "电池充放电与环境可靠性测试设备",
+              "category": "仪器测试",
+              "level": "plus",
+              "detail": "【可靠性方向加分】实验室含高低温与锂电过热/二次保护验证项目，懂环境箱与温升测试加分"
+            }
+          ],
+          "interviewFocus": [
+            "器件与标准认知：压敏电阻（MOV）、TVS 与熔断器在储能/光伏回路中分别起什么保护作用？浪涌测试和过流分断测试有何区别？",
+            "实验室严谨度：在 CNAS/UL WTDP 授权实验室做测试时，为什么要特别强调仪器校准、原始记录完整性和 8D 闭环？"
+          ],
+          "shiftWork": "实验室与品保工程岗执行周一至周五五天常白班（08:00–17:00）",
+          "travelLevel": "极少出差（立足厦门翔安实验中心与园区）"
+        },
+        {
+          "roleId": "tech-support",
+          "jdSourceType": "campus-ref",
+          "jdSourceLabel": "未见 2028 届独立暑期实习 JD · 参照官网「产品应用工程师（明确电气工程与自动化本科优先）」与「国内销售工程师」真实 JD 折算",
+          "officialTitles": [
+            "产品应用工程师（FAE / 技术支持 · 官网明确电气工程与自动化本科为佳）",
+            "应用技术支持与产品资料助理实习生（参照折算）"
+          ],
+          "internTasks": "协助产品应用（FAE）团队整理面向光伏逆变器、储能系统、EV 充电桩及数据中心电源客户的电路保护选型应用指南与参数对比表，并跟学协同技术质量部门处理客户现场应用反馈与客诉排查文档。",
+          "responsibilities": [
+            "协助建立与更新产品目录、电路保护选型应用指南（Application Note）及客户应用参数清单",
+            "跟学分析新能源（光伏/储能/充电桩）与数据中心（HVDC/UPS/PSU）客户电路保护需求并整理对应标准",
+            "协助产品应用工程师对接技术质量部门，记录现场应用异常与客诉技术沟通闭环"
+          ],
+          "skills": [
+            {
+              "name": "电路与模数电基础",
+              "category": "基础理论",
+              "level": "must",
+              "detail": "【官网应用岗明确要求】本科含以上，电气工程与自动化为佳，理解电子元器件机理与电路应用"
+            },
+            {
+              "name": "低压配电与元器件选型",
+              "category": "电气制图与选型",
+              "level": "must",
+              "detail": "【核心业务能力】熟悉直流/交流熔断器、SPD、TVS/MOV 等保护元器件额定电压、分断能力与选型匹配"
+            },
+            {
+              "name": "技术文档与测试报告编写",
+              "category": "工程与软实力",
+              "level": "must",
+              "detail": "【官网应用岗明确职责】承担产品应用指南、选型手册及客户技术沟通文档的建立与管理"
+            },
+            {
+              "name": "客户沟通与现场抗压",
+              "category": "工程与软实力",
+              "level": "must",
+              "detail": "【官网应用/销售岗底线】参与客户技术沟通与客诉协同，需逻辑清晰、沟通表达稳健"
+            },
+            {
+              "name": "英语读写与技术交流",
+              "category": "工程与软实力",
+              "level": "plus",
+              "detail": "【官网应用岗明确要求】英语水平良好、具备英语沟通及阅读国际标准（IEC/UL）文献能力"
+            },
+            {
+              "name": "储能系统架构（BMS / PCS / EMS）",
+              "category": "基础理论",
+              "level": "plus",
+              "detail": "【官网市场重点】官网明确要求熟悉 EV、风电、光伏、储能及电源客户行业应用习惯"
+            },
+            {
+              "name": "现场故障诊断与排故思维",
+              "category": "工程与软实力",
+              "level": "plus",
+              "detail": "【客诉支持加分】能协助定位客户端保护器件误动作或不动作的电路根因"
+            }
+          ],
+          "interviewFocus": [
+            "跨行业应用理解：光伏直流侧、储能电池簇（BDU）和数据中心 PSU 对过流/过压保护选型有什么不同痛点？",
+            "英语与文档能力：能否直接读懂一份英文保护器件 Datasheet 并给客户讲清楚选型降额曲线？"
+          ],
+          "shiftWork": "周一至周五五天常白班",
+          "travelLevel": "实习期以厦门翔安总部支持为主；正式 FAE 需配合拜访重点客户与参加行业展会"
+        },
+        {
+          "roleId": "fab-equip",
+          "jdSourceType": "campus-ref",
+          "jdSourceLabel": "未见 2028 届独立暑期实习 JD · 参照官网「产品工艺工程师（制程自动化与工装治具）」及「产品开发工程师」真实 JD 折算",
+          "officialTitles": [
+            "产品工艺工程师 / 生产储干（自动化装配与工装治具方向 · 参照折算）",
+            "元器件自动产线工艺与测试工装助理"
+          ],
+          "internTasks": "协助工艺与设备团队整理精密电路保护元器件的自动化装配工艺卡、SOP 与工装治具图纸，参与制程异常统计、测试/装配治具点检调试及自动化产线效率改善数据收集。",
+          "responsibilities": [
+            "协助编写与维护元器件装配工艺卡、作业指导书（SOP）及材料零件规格书",
+            "配合工艺工程师跟进制程改善工装、测试治具的装配调试与日常点检维护",
+            "协助记录试生产及量产初期工艺/设备异常数据，配合推动良率与自动化产线稳定提升"
+          ],
+          "skills": [
+            {
+              "name": "设备点检保养（PM）与 OEE 改善",
+              "category": "产线设备运维",
+              "level": "must",
+              "detail": "【官网工艺/品质岗折算】协助稳定成品率、跟进产线设备工装状态与标准工时/效率改善"
+            },
+            {
+              "name": "现场故障诊断与排故思维",
+              "category": "工程与软实力",
+              "level": "must",
+              "detail": "【官网职责要求】汇总试产与量产初期流程/设备/工装问题并协助排查解决"
+            },
+            {
+              "name": "技术文档与测试报告编写",
+              "category": "工程与软实力",
+              "level": "must",
+              "detail": "【官网工艺岗明确点名】具有良好的文字、规格书与产品工艺卡编制能力"
+            },
+            {
+              "name": "SolidWorks 机械识图基础",
+              "category": "电气制图与选型",
+              "level": "plus",
+              "detail": "【官网工艺/开发岗明确要求】熟练使用 2D/3D 相关软件辅助识读工装治具与结构件图纸"
+            },
+            {
+              "name": "质量工具与 8D/RCA 分析",
+              "category": "工程与软实力",
+              "level": "plus",
+              "detail": "【制程改善加分】熟悉 PFMEA、SPC、5Why/8D 等精益制造工具更契合赛尔特工艺体系"
+            },
+            {
+              "name": "电气原理图识读",
+              "category": "电气制图与选型",
+              "level": "plus",
+              "detail": "【自动化产线加分】能看懂非标自动化装配与电测工装的控制回路接线图"
+            }
+          ],
+          "interviewFocus": [
+            "制造与工装意识：怎么理解“探索全自动化生产的可能性”与工装治具防呆（Poka-Yoke）设计？",
+            "跨专业协作：电气工程本科生在精密元器件工艺/工装团队中能发挥哪些电测与控制优势？"
+          ],
+          "shiftWork": "工程工艺岗位原则五天常白班（量产爬坡或设备调试节点需配合现场跟进）",
+          "travelLevel": "极少出差（立足厦门翔安制造基地）"
+        }
+      ],
+      "prosAndCons": {
+        "pros": [
+          "国家级专精特新“小巨人”，产品深度嵌入储能（ESS）、光伏、EV 充电桩与数据中心 HVDC 等高景气电路安全保护赛道，技术护城河清晰",
+          "自建超 3,000 ㎡、按 CNAS 标准管理且获 UL/TUV 目击测试（WTDP）授权的专业实验中心，对想走「安规/可靠性测试」或「FAE 应用支持」方向的电气本科生含金量极高",
+          "作息与生活保障透明：官网明示周一至周五五天制（08:00–17:00）、多线免费通勤班车、高级人才宿舍与自有餐厅"
+        ],
+        "watchouts": [
+          "官网「加入赛尔特」当前挂牌的 15 个岗位偏重 1–10 年社招工程师/经理，暂未单设面向 2028 届大三的 8 周暑期夏令营专页，须春季借本地高校双选会或直投试探助理/测试岗",
+          "产品属于电路保护元器件（而非整机配电柜或强电系统集成），硬件拓扑开发深度不如电力电子整机厂，核心强项在器件物理机理、安规标准与可靠性实验"
+        ]
+      },
+      "sources": [
+        {
+          "label": "赛尔特官网「加入赛尔特展现才华」招聘总览页（setsafe.cn，2026-12-30 实测 HTTP 200，列示 15 类在招职位）",
+          "date": "2026-12-30",
+          "sourceKind": "official-portal",
+          "url": "https://www.setsafe.cn/Career-Opportunities/Job-and-Requirements.html",
+          "lead": null
+        },
+        {
+          "label": "赛尔特官网「产品应用工程师」职位详情（明确电气工程与自动化本科为佳、新能源/电源客户应用与客诉支持，2026-12-30 HTTP 200）",
+          "date": "2026-12-30",
+          "sourceKind": "official-portal",
+          "url": "https://www.setsafe.cn/Career-Opportunities/Job-and-Requirements/Marketing/15.html",
+          "lead": null
+        },
+        {
+          "label": "赛尔特官网「品质工程师」职位详情（要求基础电工电子、ISO9001/5Why/8D 及英文标准读写，2026-12-30 HTTP 200）",
+          "date": "2026-12-30",
+          "sourceKind": "official-portal",
+          "url": "https://www.setsafe.cn/Career-Opportunities/Job-and-Requirements/Quality/7.html",
+          "lead": null
+        },
+        {
+          "label": "赛尔特官网「工作、生活、文化」（明确多线免费班车、高级人才宿舍、自有餐厅及内部选拔晋升机制，2026-12-30 HTTP 200）",
+          "date": "2026-12-30",
+          "sourceKind": "official-portal",
+          "url": "https://www.setsafe.cn/Career-Opportunities/Work-and-Life-and-Culture-at-SETsafe-and-SETfuse.html",
+          "lead": null
+        },
+        {
+          "label": "赛尔特官网「目击测试实验室（WTDP）」（ISO/IEC 17025、UL 永久授权及 TUV 有效期至 2027-11-21，2026-12-30 HTTP 200）",
+          "date": "2026-12-30",
+          "sourceKind": "official-portal",
+          "url": "https://www.setsafe.cn/Testing-and-Verification-Laboratory/Witnessed-Test-Data-Program-WTDP.html",
+          "lead": null
+        },
+        {
+          "label": "赛尔特官网「总部联系信息」（翔安西路 8067/8001 号、周一至周五 08:00–17:00 五天制及总机 0592-5718839，2026-12-30 HTTP 200）",
+          "date": "2026-12-30",
+          "sourceKind": "official-portal",
+          "url": "https://www.setsafe.cn/Contact/HEADQUARTERS.html",
+          "lead": null
+        },
+        {
+          "label": "猎聘 / 智联招聘 / 第三方招聘聚合关于赛尔特应届测试品质储干（4–6K）与 2027 春季校招/暑期日薪线索",
+          "date": "2026-12-30",
+          "sourceKind": "unverified-lead",
+          "url": null,
+          "lead": "liepin.com / zhaopin.com / finsight.work 载有厦门赛尔特电子大专/本科应届生测试/品质/生产储干（参考 4–6K/月）及 FAE 应用支持招聘线索；2027 春季进校排期与大三 8 周暑期实习日薪待核实"
+        }
+      ],
+      "cities": [
+        "厦门"
+      ]
     }
   ],
   "skillsCatalog": {
@@ -13674,6 +14081,28 @@ window.__RADAR_DATA__ = {
     ]
   },
   "dailyReports": [
+    {
+      "batchId": "day-24",
+      "day": 24,
+      "date": "2026-12-30",
+      "taskType": "mixed",
+      "file": "daily-2026-12-30-day-24.md",
+      "title": "Day 24 拓展与存量巡检战报：突破 40 企！转正「厦门赛尔特电子（#40 · CNAS/WTDP 电路保护小巨人）」× 巡检三重点（九牧 / 新能安 / 麦克奥迪）兼收口 12-29 四企互补巡检（2026-12-30）",
+      "headline": "破 40 企里程碑：转正「厦门赛尔特电子（#40 · 翔安电路保护小巨人）」× 巡检三重点（九牧 / 新能安 / 麦克奥迪）兼收口 12-29 晚四企互补巡检",
+      "addedCompanies": [
+        "setfuse-xm"
+      ],
+      "updatedCompanies": [
+        "jomoo",
+        "xiamen-ampace",
+        "motic-electric-xm",
+        "haiwell-xm",
+        "huadian-xm",
+        "xuji-xiamen",
+        "fourfaith-xm"
+      ],
+      "content": "# Day 24 拓展与存量巡检战报：突破 40 企！转正「厦门赛尔特电子（#40 · CNAS/WTDP 电路保护小巨人）」× 巡检三重点（九牧 / 新能安 / 麦克奥迪）兼收口 12-29 四企互补巡检（2026-12-30）\n\n> **今日执行模式**：`mixed`（1 家候选企业深挖转正 + 3 家存量 A 级重点企业二轮招聘动态追踪 + 收口 12-29 晚四企互补巡检 + 2 家厦门新候选补库）｜ 本轮从 `phase2Candidates` 转正并落盘 **#40 厦门赛尔特电子股份有限公司（`setfuse-xm`，SETsafe | SETfuse）**；同步二轮巡检清零全库最久遗留的 **九牧集团（`jomoo` · `2026-12-22`）**，并复查 `2026-12-24` 批次的 **厦门新能安（`xiamen-ampace`）** 与 **麦克奥迪（厦门）电气（`motic-electric-xm`）**；同时将 12-29 晚已落盘的 **海为科技 / 华电开关 / 许继厦门 / 四信** 4 企互补巡检纳入今日批次校验发布，并向候选池补充 **厦门大恒科技** 与 **厦门智联信通** 2 家实测 `https://` 直链企业。\n\n---\n\n## 一、今日存量重点企业二轮招聘动态追踪（清零 `12-22` 遗留 + 推进 `12-24` 批次）\n\n| 企业（城市 · 优先级） | 8 周适配 | 本轮状态 | 2026-12-30 实测联网核查结论 | 2027 暑期 / 日常实习动作建议 |\n| :--- | :---: | :---: | :--- | :--- |\n| **九牧集团（智能工厂）**（泉州南安 · A） | `long-or-senior` | `open-campus` | Playwright 实测 Moka 官方 2027 届校招门户（`app.mokahr.com/campus-recruitment/jomoo/142937#/jobs`）**实时在招 30 岗**，筛选「**实习**」条件返回 **0 结果**（全为全职百川生）。相比 12-22 仅见营销线索，本轮直接捕获 **11-18 更新** 五金事业部「**生产技术百川生**」（2 岗，含工业机器人安装示教、自动化设备电气装配与线路接线）与工艺/质量岗、**11-13 更新** 创新研发中心「**硬件研发百川生**」（明文招电子/电气/自动化本科，AD/Cadence/示波器/万用表/模数电）及「创新马桶研究测试分析百川生」、**12-01 更新**「售前技术支持百川生」（会 CAD 更佳）；同步标准 GET 复核 `ncss.cn`、`career.xujc.com` 两页及 `ejob.dhu.edu.cn` **全部 HTTP 200**，已将 Moka 官方门户补入 `sources`。 | 无独立大三 8 周暑期夏令营；泉州生源或目标 PLC/产线自动化的同学 **2027-03–04** 借春季百川生宣讲或校友内推沟通南安跟岗，秋招重点锁定「生产技术/硬件研发百川生」。 |\n| **厦门新能安（Ampace）**（厦门同安 · A） | `need-3m` | `open-campus` | Playwright 实测 Dayee 官网门户：`school.html`（27 届校招）**实时在招 43 岗**（较 12-24 的 41 岗净增 2 岗），且 **昨日（12-29）刚刷新「27届秋招 硬件开发工程师（厦门·硕士及以上）」**、**12-28 刷新「嵌入式软件工程师（BMS）」**，本科可投的「制程质量工程师」「IT系统开发工程师」「EHS工程师」等继续在线；`social.html`（社招）**373 岗**（12-25 更新同安电芯厂房「资深机电/项目工程师」）；`interns.html`（实习生专区）**仍为 0 岗**，暂未开启 2028 届暑期项目。 | 实习普遍希望 **每周 3–4 天、连续 3 个月+**；**2027-03–05** 重点盯紧 `interns.html` 放岗并提前对接说明「暑期 8 周全勤+秋季衔接」意愿。 |\n| **麦克奥迪（厦门）电气**（厦门翔安 · A） | `negotiable` | `watch` | 实测 `motic-electric.com/JobsInfo/`、`CandidatesGuide/`、`TalentConcept/` 均 **HTTP 200**，`JobsInfo/` 仍显示「暂无招聘」；同步联网核查第三方高校渠道确认 2027 届秋招曾赴福州大学开展“青蓝计划”宣讲并参与 **厦门理工学院电气与智能学院** 秋季专场招聘（电气/工艺/设备/质量），目前处于冬春交替空窗期，未见 2028 届暑期专项。 | **2027-03–04** 依托厦理校企联合培养基地/SST 创新联合体及官方直投邮箱 `recruit@motic-electric.com` 主动沟通翔安绝缘试验或电气设计 8 周暑期跟岗。 |\n\n> **同步校验并收口 2026-12-29 晚四企互补巡检结果（已在今日全量构建中通过校验）**：\n> - **厦门海为科技（`haiwell-xm` · 集美/翔安 A 级）**：维持 `watch`（官网 19 岗仍为 2020–2022 静态展位，无 2028 届暑期或校招公告）。\n> - **厦门华电开关（`huadian-xm` · 湖里火炬园 A 级）**：维持 `open-campus`（官网第 1–4 页共 27 岗，最新批次 2026-12-01，27 届校招 10 行在招，无暑期新岗）。\n> - **许继（厦门）智能电力设备（`xuji-xiamen` · 翔安火炬园 A 级）**：维持 `open-campus`（许继 2027 届校招站 `campus.51job.com/xjzp2027` 在线，厦门单位 10 条岗位在招，无 2028 届暑期专项）。\n> - **厦门四信（`fourfaith-xm` · 集美软三 A 级）**：维持 `watch`（官网 `joinus.html` 仍仅 4 个社招岗，无暑期实习或校招公告）。\n\n---\n\n## 二、候选转正新企档案（#40）：厦门赛尔特电子股份有限公司\n\n| 维度 | 核心画像与实测核验结论 |\n| :--- | :--- |\n| **企业定位与坐标** | **#40 `setfuse-xm`**｜优先级 **A**｜**国家级专精特新“小巨人” / 参编国标及国际标准**｜位于 **厦门火炬高新区（翔安）产业区翔安西路 8001 号 / 8067 号** |\n| **8 周适配与窗口** | `summerFit: negotiable` ｜ `windowGroup: spring-main` ｜ `evidenceStatus: campus-inferred` ｜ `recruitStatus2027: watch`（全库 `matchedRoles` 严格标注 `campus-ref`） |\n| **实测官网与实验室优势** | 实测 `setsafe.cn` 招聘总览、职位详情（`Marketing/15.html`、`Quality/7.html`、`Process/21.html`、`Technology/19.html`）、实验中心 `WTDP` 页及 `HEADQUARTERS.html` 均 **HTTP 200**。官网当前公开挂牌 15 类偏社招职位，其中「**产品应用工程师（FAE）**」明确写明 **本科含以上，电气工程与自动化、电子科学与技术为佳，英语水平良好**；实验中心超 3,000 ㎡、300+ 台套设备，按 **CNAS（ISO/IEC 17025）** 管理并具 **UL 永久授权** 及 **TÜV Rheinland（有效期至 2027-11-21）目击测试实验室（WTDP）** 资质，服务光伏逆变器、储能系统、EV 充电桩与数据中心 HVDC 电源客户。 |\n| **匹配岗位（3 类）** | ① **电气 / 硬件产品测试实习生**（参照 CNAS / UL WTDP / TUV 实验室测试规范与官网「品质工程师」，涵盖熔断器/MOV/SPD 电性能、浪涌/温升/安规实验及 5Why/8D）；② **电气技术支持 / FAE 实习生**（参照官网「产品应用工程师（明确电气工程与自动化本科优先）」，涵盖保护器件选型指南、新能源/数据中心应用标准与客诉沟通）；③ **产线设备 / 维护工程实习生**（参照官网「产品工艺工程师」，涵盖自动化装配工艺卡、测试工装治具调试与制程良率改善）。 |\n| **作息与福利保障** | 官网明文公示 **周一至周五标准五天制（08:00–12:15、13:15–17:00）**，配 **多线路免费通勤交通、高级人才宿舍、自有餐厅（南北口味几十种菜品）、公积金与保险及司龄补贴**。 |\n\n---\n\n## 三、候选池 `phase2Candidates` 增补与技能变化\n\n移除转正的 `setfuse-xm` 后，顺手补充 **2 家实测 `https://` HTTP 200 的厦门电工/电力物联网高匹配企业**，候选池扩展至 **12 家**：\n\n1. **厦门大恒科技有限公司（`taihang-xm` · 翔安火炬园同龙二路 573 号）**：主营防雷 SPD、大恒电器、大恒仪器与大恒电工，拥有 **CNAS 与 ILAC 互认实验室（雷电冲击 260kA / SPD 安全 / 电磁兼容 / 环境实验室）**；实测官网招聘页 `https://www.taihang.cc/Job/index/classid/74.html`（HTTP 200）在招 **储备干部（10 人·4–7K·应届毕业生也可·5天8小时制·五险一金·工作餐）**、**硬件工程师（电力参数测量/模拟电路/PCB/单片机）** 与 **技术支持（本科·售前方案）**。\n2. **厦门市智联信通物联网科技有限公司（`iotcomm-xm` · 同安同集北路 188 号智联信通科技园）**：国家级高新技术企业暨科技小巨人领军企业，专注智慧照明单灯控制器（漏电监测/自动断电）、5G 智慧灯杆与物联网网关（2026-11 落地海天码头及翔安新机场项目）；实测官网招贤纳士页 `https://www.iotcomm.com.cn/outlets`（HTTP 200）在线。\n\n**技能与 8 周适配变化**：今日转正 `setfuse-xm` 后，全库正式达到 **40 家企业**（其中 `fit-8w` 保持 5 家、`negotiable` 增至 20 家、`need-3m` 4 家、`short-4w` 1 家、`long-or-senior` 10 家），`ee-test` 赛道与 **`安规与 EMC 测试基础`**（升至 23/40 · 57%）、**`质量工具与 8D/RCA 分析`**（19/40 · 48%）、**`英语读写与技术交流`**（23/40 · 57%，阅读 UL/IEC 标准及英文 Datasheet）以及 **`低压配电与元器件选型`**（35/40 · 88%）的交叉权重进一步抬升；同时截至 2026-12-30，全库 40 家企业已实现 **100% 最近一周内完成动态巡检（12-24 至 12-30）**。\n\n---\n\n## 四、明日自主安排计划\n\n1. **执行模式建议（`mixed`）**：\n   - **新企转正**：从 `phase2Candidates` 优先转正今日新探明且实测公开在招应届岗位的翔安 CNAS 实验基地 **「厦门大恒科技（`taihang-xm`）」**，或同样位于翔安且 2026-10 公开在招研发/售前/工艺本科岗的 **「好利来（厦门）电路保护（`hollyfuse-xm` · 002729 子公司）」**。\n   - **存量巡检**：复查 `2026-12-24` 仅余的 **福建泉工股份（`quangong-qz` · 泉州台商区 A 级 `negotiable`）**，并开启 `2026-12-25` 批次高优标的 **鼎熔岩科技/原东亚机械（`eastasia-mach-xm` · 同安 A 级 `negotiable`）** 与 **恒安集团（`hengan-qz` · 晋江 A 级 `long-or-senior`）**（或 **中化泉州石化 / 厦钨新能**）二轮复查。\n2. **跨年节点提示**：明日为 **2026-12-31（元旦前夕）**，重点留意各企业官网校招/社招门户是否有年末收关下线或 2027 元旦后春招预热通知。"
+    },
     {
       "batchId": "day-23",
       "day": 23,
@@ -14074,10 +14503,10 @@ window.__RADAR_DATA__ = {
     {
       "name": "电气原理图识读",
       "category": "电气制图与选型",
-      "companyCount": 39,
+      "companyCount": 40,
       "companyPct": 100,
       "mustCompanyCount": 38,
-      "plusCompanyCount": 1,
+      "plusCompanyCount": 2,
       "roleCount": 5,
       "roleIds": [
         "ee-test",
@@ -14087,8 +14516,8 @@ window.__RADAR_DATA__ = {
         "fab-equip"
       ],
       "mustRoleCount": 93,
-      "plusRoleCount": 5,
-      "totalRoleMentions": 98,
+      "plusRoleCount": 6,
+      "totalRoleMentions": 99,
       "evidences": [
         {
           "companyId": "kehua-data",
@@ -14873,15 +15302,23 @@ window.__RADAR_DATA__ = {
           "level": "must",
           "jdSourceType": "campus-ref",
           "detail": "【官网 JD 折算底线】能读懂硬件单板、驱动电源与外设接口原理图并核对 BOM"
+        },
+        {
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【自动化产线加分】能看懂非标自动化装配与电测工装的控制回路接线图"
         }
       ]
     },
     {
       "name": "技术文档与测试报告编写",
       "category": "工程与软实力",
-      "companyCount": 39,
+      "companyCount": 40,
       "companyPct": 100,
-      "mustCompanyCount": 33,
+      "mustCompanyCount": 34,
       "plusCompanyCount": 6,
       "roleCount": 5,
       "roleIds": [
@@ -14891,9 +15328,9 @@ window.__RADAR_DATA__ = {
         "plc-debug",
         "tech-support"
       ],
-      "mustRoleCount": 50,
+      "mustRoleCount": 53,
       "plusRoleCount": 34,
-      "totalRoleMentions": 84,
+      "totalRoleMentions": 87,
       "evidences": [
         {
           "companyId": "kehua-data",
@@ -15566,15 +16003,39 @@ window.__RADAR_DATA__ = {
           "level": "must",
           "jdSourceType": "campus-ref",
           "detail": "【官网 JD 明确要求】编制工艺指导文件、操作规程及新品导入资料"
+        },
+        {
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "ee-test",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【CNAS 实验室底线】严格按 ISO/IEC 17025 规范记录原始试验数据并输出可追溯测试报告"
+        },
+        {
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "tech-support",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网应用岗明确职责】承担产品应用指南、选型手册及客户技术沟通文档的建立与管理"
+        },
+        {
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网工艺岗明确点名】具有良好的文字、规格书与产品工艺卡编制能力"
         }
       ]
     },
     {
       "name": "现场故障诊断与排故思维",
       "category": "工程与软实力",
-      "companyCount": 38,
-      "companyPct": 97,
-      "mustCompanyCount": 36,
+      "companyCount": 39,
+      "companyPct": 98,
+      "mustCompanyCount": 37,
       "plusCompanyCount": 2,
       "roleCount": 5,
       "roleIds": [
@@ -15584,9 +16045,9 @@ window.__RADAR_DATA__ = {
         "equip-elec",
         "ee-test"
       ],
-      "mustRoleCount": 56,
-      "plusRoleCount": 12,
-      "totalRoleMentions": 68,
+      "mustRoleCount": 57,
+      "plusRoleCount": 13,
+      "totalRoleMentions": 70,
       "evidences": [
         {
           "companyId": "kehua-data",
@@ -16131,15 +16592,31 @@ window.__RADAR_DATA__ = {
           "level": "must",
           "jdSourceType": "campus-ref",
           "detail": "【官网 JD 明确要求】具备较强逻辑思维、动手能力与量产异常问题分析解决能力"
+        },
+        {
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "tech-support",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【客诉支持加分】能协助定位客户端保护器件误动作或不动作的电路根因"
+        },
+        {
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网职责要求】汇总试产与量产初期流程/设备/工装问题并协助排查解决"
         }
       ]
     },
     {
       "name": "低压配电与元器件选型",
       "category": "电气制图与选型",
-      "companyCount": 34,
-      "companyPct": 87,
-      "mustCompanyCount": 31,
+      "companyCount": 35,
+      "companyPct": 88,
+      "mustCompanyCount": 32,
       "plusCompanyCount": 3,
       "roleCount": 4,
       "roleIds": [
@@ -16148,9 +16625,9 @@ window.__RADAR_DATA__ = {
         "tech-support",
         "fab-equip"
       ],
-      "mustRoleCount": 31,
+      "mustRoleCount": 32,
       "plusRoleCount": 13,
-      "totalRoleMentions": 44,
+      "totalRoleMentions": 45,
       "evidences": [
         {
           "companyId": "kehua-data",
@@ -16503,15 +16980,23 @@ window.__RADAR_DATA__ = {
           "level": "must",
           "jdSourceType": "campus-ref",
           "detail": "【成套选型底线】了解断路器、负荷开关、避雷器、互感器及二次微机保护装置选型依据"
+        },
+        {
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "tech-support",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【核心业务能力】熟悉直流/交流熔断器、SPD、TVS/MOV 等保护元器件额定电压、分断能力与选型匹配"
         }
       ]
     },
     {
       "name": "电路与模数电基础",
       "category": "基础理论",
-      "companyCount": 34,
-      "companyPct": 87,
-      "mustCompanyCount": 30,
+      "companyCount": 35,
+      "companyPct": 88,
+      "mustCompanyCount": 31,
       "plusCompanyCount": 4,
       "roleCount": 5,
       "roleIds": [
@@ -16521,9 +17006,9 @@ window.__RADAR_DATA__ = {
         "plc-debug",
         "tech-support"
       ],
-      "mustRoleCount": 53,
+      "mustRoleCount": 55,
       "plusRoleCount": 6,
-      "totalRoleMentions": 59,
+      "totalRoleMentions": 61,
       "evidences": [
         {
           "companyId": "kehua-data",
@@ -16996,6 +17481,22 @@ window.__RADAR_DATA__ = {
           "level": "must",
           "jdSourceType": "campus-ref",
           "detail": "【官网 JD 明确要求】具备模拟与数字电路设计知识，本科电子/自动化专业基础扎实"
+        },
+        {
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "ee-test",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网品质岗明确要求】了解基础电工原理与电子技术，能理解保护器件串联/并联回路电气特性"
+        },
+        {
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "tech-support",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网应用岗明确要求】本科含以上，电气工程与自动化为佳，理解电子元器件机理与电路应用"
         }
       ]
     },
@@ -17003,7 +17504,7 @@ window.__RADAR_DATA__ = {
       "name": "AutoCAD / EPLAN 电气制图",
       "category": "电气制图与选型",
       "companyCount": 34,
-      "companyPct": 87,
+      "companyPct": 85,
       "mustCompanyCount": 23,
       "plusCompanyCount": 11,
       "roleCount": 4,
@@ -17342,9 +17843,9 @@ window.__RADAR_DATA__ = {
     {
       "name": "示波器与万用表实操",
       "category": "仪器测试",
-      "companyCount": 30,
-      "companyPct": 77,
-      "mustCompanyCount": 23,
+      "companyCount": 31,
+      "companyPct": 78,
+      "mustCompanyCount": 24,
       "plusCompanyCount": 7,
       "roleCount": 4,
       "roleIds": [
@@ -17353,9 +17854,9 @@ window.__RADAR_DATA__ = {
         "tech-support",
         "plc-debug"
       ],
-      "mustRoleCount": 24,
+      "mustRoleCount": 25,
       "plusRoleCount": 12,
-      "totalRoleMentions": 36,
+      "totalRoleMentions": 37,
       "evidences": [
         {
           "companyId": "kehua-data",
@@ -17644,6 +18145,14 @@ window.__RADAR_DATA__ = {
           "level": "must",
           "jdSourceType": "campus-ref",
           "detail": "【官网 JD 明确点名】要求熟练使用电烙铁、万用表与示波器进行样机调试与验证"
+        },
+        {
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "ee-test",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【测试基础底线】熟练使用示波器与万用表抓测电压箝位、分断波形及器件参数漂移"
         }
       ]
     },
@@ -17651,7 +18160,7 @@ window.__RADAR_DATA__ = {
       "name": "主流 PLC 编程（西门子/三菱等）",
       "category": "PLC与自动化",
       "companyCount": 28,
-      "companyPct": 72,
+      "companyPct": 70,
       "mustCompanyCount": 17,
       "plusCompanyCount": 11,
       "roleCount": 4,
@@ -18047,7 +18556,7 @@ window.__RADAR_DATA__ = {
       "name": "Modbus / CAN / RS485 通信",
       "category": "通信协议",
       "companyCount": 25,
-      "companyPct": 64,
+      "companyPct": 63,
       "mustCompanyCount": 3,
       "plusCompanyCount": 22,
       "roleCount": 4,
@@ -18330,17 +18839,17 @@ window.__RADAR_DATA__ = {
     {
       "name": "客户沟通与现场抗压",
       "category": "工程与软实力",
-      "companyCount": 23,
-      "companyPct": 59,
-      "mustCompanyCount": 23,
+      "companyCount": 24,
+      "companyPct": 60,
+      "mustCompanyCount": 24,
       "plusCompanyCount": 0,
       "roleCount": 1,
       "roleIds": [
         "tech-support"
       ],
-      "mustRoleCount": 23,
+      "mustRoleCount": 24,
       "plusRoleCount": 0,
-      "totalRoleMentions": 23,
+      "totalRoleMentions": 24,
       "evidences": [
         {
           "companyId": "kehua-data",
@@ -18525,16 +19034,234 @@ window.__RADAR_DATA__ = {
           "level": "must",
           "jdSourceType": "campus-ref",
           "detail": "【支持岗位底线】沟通清楚、抗压稳重，能协助营销与技术总监团队响应项目节点"
+        },
+        {
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "tech-support",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网应用/销售岗底线】参与客户技术沟通与客诉协同，需逻辑清晰、沟通表达稳健"
+        }
+      ]
+    },
+    {
+      "name": "安规与 EMC 测试基础",
+      "category": "仪器测试",
+      "companyCount": 23,
+      "companyPct": 57,
+      "mustCompanyCount": 6,
+      "plusCompanyCount": 17,
+      "roleCount": 2,
+      "roleIds": [
+        "ee-test",
+        "equip-elec"
+      ],
+      "mustRoleCount": 6,
+      "plusRoleCount": 18,
+      "totalRoleMentions": 24,
+      "evidences": [
+        {
+          "companyId": "kehua-data",
+          "companyName": "科华数据",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习加分】了解安规爬电距离、浪涌/传导辐射 EMC 基本概念更受青睐"
+        },
+        {
+          "companyId": "abb-xiamen",
+          "companyName": "ABB（厦门工业中心）",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习加分】了解电气绝缘、耐压等基本安规测试概念"
+        },
+        {
+          "companyId": "hithium",
+          "companyName": "海辰储能",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习加分】了解 CNAS/TUV 实验室测试规范与电气安规概念"
+        },
+        {
+          "companyId": "hongfa",
+          "companyName": "宏发股份",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习加分】了解绝缘耐压、温升与安规试验标准概念更优"
+        },
+        {
+          "companyId": "fara-electronics",
+          "companyName": "法拉电子",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【实习加分】了解高压绝缘耐压、击穿测试与元件可靠性标准"
+        },
+        {
+          "companyId": "intretech",
+          "companyName": "盈趣科技",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【公开 JD 职责加分】配合产品进行安规、环境可靠性及国内外标准认证测试"
+        },
+        {
+          "companyId": "xiamen-ampace",
+          "companyName": "厦门新能安（Ampace）",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【认证体系方向加分】了解绝缘耐压、AS9100/储能安全认证与 EMC 测试基础优先"
+        },
+        {
+          "companyId": "kinglong",
+          "companyName": "金龙客车",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【新能源加分】了解高压绝缘监测、耐压测试与车载电磁兼容基础概念"
+        },
+        {
+          "companyId": "runner-xiamen",
+          "companyName": "建霖家居（智能制造）",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【厨卫涉水涉电核心加分】涉水智能卫浴/净水器高度重视漏电防护、耐压绝缘与 EMC 标准"
+        },
+        {
+          "companyId": "tpv-xiamen",
+          "companyName": "冠捷显示科技（厦门）",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【大厂测试核心加分】冠捷集团专设安规/EMC 方向，懂耐压、漏电流、EMI 整改流程非常吃香"
+        },
+        {
+          "companyId": "haiwell-xm",
+          "companyName": "厦门海为科技（Haiwell）",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网 JD 明确点名】官网硬件开发及资深硬件 JD 均明确强调 EMC 测试与整改经验优先"
+        },
+        {
+          "companyId": "huadian-xm",
+          "companyName": "厦门华电开关",
+          "roleId": "ee-test",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【高压绝缘与试验核心】开关柜出厂与型式试验高度关注工频耐压、绝缘击穿间隙及二次抗干扰保护"
+        },
+        {
+          "companyId": "hprt-xm",
+          "companyName": "厦门汉印实业",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【出口硬件加分】汉印产品远销 100+ 国家，J10093 要求熟悉电子产品测试标准及安规/EMC 可靠性认证"
+        },
+        {
+          "companyId": "dejishen-xm",
+          "companyName": "德基申（厦门）电气",
+          "roleId": "ee-test",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网产品指标】DG-D200 明确标注须满足 IEC61000-4-IV（最严酷等级）电磁兼容及户外绝缘耐压要求"
+        },
+        {
+          "companyId": "evada-xm",
+          "companyName": "厦门爱维达电子",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【加分项】了解 UPS/PCS 耐压、绝缘间距及 EMI 传导干扰基础概念"
+        },
+        {
+          "companyId": "motic-electric-xm",
+          "companyName": "麦克奥迪（厦门）电气",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【高压绝缘核心加分】理解电气间隙、爬电距离、工频耐压与雷电冲击绝缘配合概念"
+        },
+        {
+          "companyId": "motic-electric-xm",
+          "companyName": "麦克奥迪（厦门）电气",
+          "roleId": "ee-test",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【核心试验底线】熟悉耐压测试（Hi-pot）、局部放电、绝缘电阻与高压安全隔离操作规范"
+        },
+        {
+          "companyId": "fourfaith-xm",
+          "companyName": "厦门四信（四信数字科技）",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【电力/工业场景加分】工业级与配网终端对浪涌、静电（ESD）与宽温电磁兼容要求高"
+        },
+        {
+          "companyId": "wain-xm",
+          "companyName": "厦门唯恩电气（WAIN）",
+          "roleId": "ee-test",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【工业/新能源连接器核心】理解绝缘耐压、接触电阻、温升、IP 防护与电磁屏蔽测试基础概念"
+        },
+        {
+          "companyId": "xuji-xiamen",
+          "companyName": "许继（厦门）智能电力设备",
+          "roleId": "ee-test",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【出厂试验底线】掌握绝缘电阻、工频耐压试验安全距离、接地放电与电磁抗扰基础规范"
+        },
+        {
+          "companyId": "hualian-xm",
+          "companyName": "厦门华联电子",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【校招原文加分】熟悉智能产品与电源安规标准（耐压/爬电/可靠性）及器件失效机理者优先"
+        },
+        {
+          "companyId": "qixing-electric-qz",
+          "companyName": "七星电气",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【电力试验加分】了解工频耐压、爬电距离、电气间隙及局放/密封试验基本安全概念"
+        },
+        {
+          "companyId": "leedarson-xm",
+          "companyName": "立达信物联",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【送测与合规加分】理解国标/集团标准及实验室可靠性送测项目更易切入 QPL"
+        },
+        {
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "ee-test",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【实验中心核心】赛尔特实验室覆盖 UL 1449/1434 与 IEC 61643/62368-1 等标准，懂浪涌/耐压/隔离概念极其关键"
         }
       ]
     },
     {
       "name": "英语读写与技术交流",
       "category": "工程与软实力",
-      "companyCount": 22,
-      "companyPct": 56,
+      "companyCount": 23,
+      "companyPct": 57,
       "mustCompanyCount": 5,
-      "plusCompanyCount": 17,
+      "plusCompanyCount": 18,
       "roleCount": 5,
       "roleIds": [
         "tech-support",
@@ -18544,8 +19271,8 @@ window.__RADAR_DATA__ = {
         "plc-debug"
       ],
       "mustRoleCount": 12,
-      "plusRoleCount": 25,
-      "totalRoleMentions": 37,
+      "plusRoleCount": 27,
+      "totalRoleMentions": 39,
       "evidences": [
         {
           "companyId": "kehua-data",
@@ -18842,208 +19569,22 @@ window.__RADAR_DATA__ = {
           "level": "plus",
           "jdSourceType": "campus-ref",
           "detail": "【官网 JD 明确要求】助理电子岗要求英语四级，能熟练查阅英文芯片 Datasheet"
-        }
-      ]
-    },
-    {
-      "name": "安规与 EMC 测试基础",
-      "category": "仪器测试",
-      "companyCount": 22,
-      "companyPct": 56,
-      "mustCompanyCount": 5,
-      "plusCompanyCount": 17,
-      "roleCount": 2,
-      "roleIds": [
-        "ee-test",
-        "equip-elec"
-      ],
-      "mustRoleCount": 5,
-      "plusRoleCount": 18,
-      "totalRoleMentions": 23,
-      "evidences": [
-        {
-          "companyId": "kehua-data",
-          "companyName": "科华数据",
-          "roleId": "ee-test",
-          "level": "plus",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习加分】了解安规爬电距离、浪涌/传导辐射 EMC 基本概念更受青睐"
         },
         {
-          "companyId": "abb-xiamen",
-          "companyName": "ABB（厦门工业中心）",
-          "roleId": "ee-test",
-          "level": "plus",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习加分】了解电气绝缘、耐压等基本安规测试概念"
-        },
-        {
-          "companyId": "hithium",
-          "companyName": "海辰储能",
-          "roleId": "ee-test",
-          "level": "plus",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习加分】了解 CNAS/TUV 实验室测试规范与电气安规概念"
-        },
-        {
-          "companyId": "hongfa",
-          "companyName": "宏发股份",
-          "roleId": "ee-test",
-          "level": "plus",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习加分】了解绝缘耐压、温升与安规试验标准概念更优"
-        },
-        {
-          "companyId": "fara-electronics",
-          "companyName": "法拉电子",
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
           "roleId": "ee-test",
           "level": "plus",
           "jdSourceType": "campus-ref",
-          "detail": "【实习加分】了解高压绝缘耐压、击穿测试与元件可靠性标准"
+          "detail": "【官网明确优先】官网品质岗明确提出英文邮件处理及读写 UL/IEC 国际标准文献能力"
         },
         {
-          "companyId": "intretech",
-          "companyName": "盈趣科技",
-          "roleId": "ee-test",
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "tech-support",
           "level": "plus",
           "jdSourceType": "campus-ref",
-          "detail": "【公开 JD 职责加分】配合产品进行安规、环境可靠性及国内外标准认证测试"
-        },
-        {
-          "companyId": "xiamen-ampace",
-          "companyName": "厦门新能安（Ampace）",
-          "roleId": "ee-test",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【认证体系方向加分】了解绝缘耐压、AS9100/储能安全认证与 EMC 测试基础优先"
-        },
-        {
-          "companyId": "kinglong",
-          "companyName": "金龙客车",
-          "roleId": "ee-test",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【新能源加分】了解高压绝缘监测、耐压测试与车载电磁兼容基础概念"
-        },
-        {
-          "companyId": "runner-xiamen",
-          "companyName": "建霖家居（智能制造）",
-          "roleId": "ee-test",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【厨卫涉水涉电核心加分】涉水智能卫浴/净水器高度重视漏电防护、耐压绝缘与 EMC 标准"
-        },
-        {
-          "companyId": "tpv-xiamen",
-          "companyName": "冠捷显示科技（厦门）",
-          "roleId": "ee-test",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【大厂测试核心加分】冠捷集团专设安规/EMC 方向，懂耐压、漏电流、EMI 整改流程非常吃香"
-        },
-        {
-          "companyId": "haiwell-xm",
-          "companyName": "厦门海为科技（Haiwell）",
-          "roleId": "ee-test",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【官网 JD 明确点名】官网硬件开发及资深硬件 JD 均明确强调 EMC 测试与整改经验优先"
-        },
-        {
-          "companyId": "huadian-xm",
-          "companyName": "厦门华电开关",
-          "roleId": "ee-test",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【高压绝缘与试验核心】开关柜出厂与型式试验高度关注工频耐压、绝缘击穿间隙及二次抗干扰保护"
-        },
-        {
-          "companyId": "hprt-xm",
-          "companyName": "厦门汉印实业",
-          "roleId": "ee-test",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【出口硬件加分】汉印产品远销 100+ 国家，J10093 要求熟悉电子产品测试标准及安规/EMC 可靠性认证"
-        },
-        {
-          "companyId": "dejishen-xm",
-          "companyName": "德基申（厦门）电气",
-          "roleId": "ee-test",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【官网产品指标】DG-D200 明确标注须满足 IEC61000-4-IV（最严酷等级）电磁兼容及户外绝缘耐压要求"
-        },
-        {
-          "companyId": "evada-xm",
-          "companyName": "厦门爱维达电子",
-          "roleId": "ee-test",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【加分项】了解 UPS/PCS 耐压、绝缘间距及 EMI 传导干扰基础概念"
-        },
-        {
-          "companyId": "motic-electric-xm",
-          "companyName": "麦克奥迪（厦门）电气",
-          "roleId": "equip-elec",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【高压绝缘核心加分】理解电气间隙、爬电距离、工频耐压与雷电冲击绝缘配合概念"
-        },
-        {
-          "companyId": "motic-electric-xm",
-          "companyName": "麦克奥迪（厦门）电气",
-          "roleId": "ee-test",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【核心试验底线】熟悉耐压测试（Hi-pot）、局部放电、绝缘电阻与高压安全隔离操作规范"
-        },
-        {
-          "companyId": "fourfaith-xm",
-          "companyName": "厦门四信（四信数字科技）",
-          "roleId": "ee-test",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【电力/工业场景加分】工业级与配网终端对浪涌、静电（ESD）与宽温电磁兼容要求高"
-        },
-        {
-          "companyId": "wain-xm",
-          "companyName": "厦门唯恩电气（WAIN）",
-          "roleId": "ee-test",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【工业/新能源连接器核心】理解绝缘耐压、接触电阻、温升、IP 防护与电磁屏蔽测试基础概念"
-        },
-        {
-          "companyId": "xuji-xiamen",
-          "companyName": "许继（厦门）智能电力设备",
-          "roleId": "ee-test",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【出厂试验底线】掌握绝缘电阻、工频耐压试验安全距离、接地放电与电磁抗扰基础规范"
-        },
-        {
-          "companyId": "hualian-xm",
-          "companyName": "厦门华联电子",
-          "roleId": "ee-test",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【校招原文加分】熟悉智能产品与电源安规标准（耐压/爬电/可靠性）及器件失效机理者优先"
-        },
-        {
-          "companyId": "qixing-electric-qz",
-          "companyName": "七星电气",
-          "roleId": "ee-test",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【电力试验加分】了解工频耐压、爬电距离、电气间隙及局放/密封试验基本安全概念"
-        },
-        {
-          "companyId": "leedarson-xm",
-          "companyName": "立达信物联",
-          "roleId": "ee-test",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【送测与合规加分】理解国标/集团标准及实验室可靠性送测项目更易切入 QPL"
+          "detail": "【官网应用岗明确要求】英语水平良好、具备英语沟通及阅读国际标准（IEC/UL）文献能力"
         }
       ]
     },
@@ -19051,7 +19592,7 @@ window.__RADAR_DATA__ = {
       "name": "机械识图与气动液压基础",
       "category": "产线设备运维",
       "companyCount": 22,
-      "companyPct": 56,
+      "companyPct": 55,
       "mustCompanyCount": 2,
       "plusCompanyCount": 20,
       "roleCount": 3,
@@ -19261,17 +19802,17 @@ window.__RADAR_DATA__ = {
     {
       "name": "设备点检保养（PM）与 OEE 改善",
       "category": "产线设备运维",
-      "companyCount": 20,
-      "companyPct": 51,
-      "mustCompanyCount": 19,
+      "companyCount": 21,
+      "companyPct": 53,
+      "mustCompanyCount": 20,
       "plusCompanyCount": 1,
       "roleCount": 1,
       "roleIds": [
         "fab-equip"
       ],
-      "mustRoleCount": 19,
+      "mustRoleCount": 20,
       "plusRoleCount": 1,
-      "totalRoleMentions": 20,
+      "totalRoleMentions": 21,
       "evidences": [
         {
           "companyId": "abb-xiamen",
@@ -19432,15 +19973,23 @@ window.__RADAR_DATA__ = {
           "level": "must",
           "jdSourceType": "campus-ref",
           "detail": "【官网 JD 折算底线】跟踪材料/设备/人力状况保障产线运行，参与线平衡与车间效率管理"
+        },
+        {
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网工艺/品质岗折算】协助稳定成品率、跟进产线设备工装状态与标准工时/效率改善"
         }
       ]
     },
     {
       "name": "质量工具与 8D/RCA 分析",
       "category": "工程与软实力",
-      "companyCount": 18,
-      "companyPct": 46,
-      "mustCompanyCount": 6,
+      "companyCount": 19,
+      "companyPct": 48,
+      "mustCompanyCount": 7,
       "plusCompanyCount": 12,
       "roleCount": 4,
       "roleIds": [
@@ -19449,9 +19998,9 @@ window.__RADAR_DATA__ = {
         "fab-equip",
         "equip-elec"
       ],
-      "mustRoleCount": 6,
-      "plusRoleCount": 16,
-      "totalRoleMentions": 22,
+      "mustRoleCount": 7,
+      "plusRoleCount": 17,
+      "totalRoleMentions": 24,
       "evidences": [
         {
           "companyId": "schneider-xiamen",
@@ -19628,6 +20177,185 @@ window.__RADAR_DATA__ = {
           "level": "plus",
           "jdSourceType": "campus-ref",
           "detail": "【精益改善加分】熟悉异常单闭环与试产良率复盘方法"
+        },
+        {
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "ee-test",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网品质岗明确点名】掌握 ISO9001 体系思维及 QC 七大手法、5Why 与 8D 制程问题处理方法"
+        },
+        {
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【制程改善加分】熟悉 PFMEA、SPC、5Why/8D 等精益制造工具更契合赛尔特工艺体系"
+        }
+      ]
+    },
+    {
+      "name": "SolidWorks 机械识图基础",
+      "category": "电气制图与选型",
+      "companyCount": 18,
+      "companyPct": 45,
+      "mustCompanyCount": 1,
+      "plusCompanyCount": 17,
+      "roleCount": 3,
+      "roleIds": [
+        "equip-elec",
+        "tech-support",
+        "fab-equip"
+      ],
+      "mustRoleCount": 1,
+      "plusRoleCount": 17,
+      "totalRoleMentions": 18,
+      "evidences": [
+        {
+          "companyId": "nflg",
+          "companyName": "南方路机",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【实习加分】了解基础机械图纸便于配合电柜安装定位"
+        },
+        {
+          "companyId": "abb-xiamen",
+          "companyName": "ABB（厦门工业中心）",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习加分】了解 Creo / SolidWorks 三维看图方便与结构配合"
+        },
+        {
+          "companyId": "hongfa",
+          "companyName": "宏发股份",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习加分】会看 SolidWorks 装配图方便对接非标自动化机械团队"
+        },
+        {
+          "companyId": "ttm-quanzhou",
+          "companyName": "铁拓机械",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网 JD 明确加分/要求】研发三部 JD 明确提及 Inventor/SolidWorks 等三维软件配合电控柜布局"
+        },
+        {
+          "companyId": "intretech",
+          "companyName": "盈趣科技",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【自动化设备方向加分】能核对测试治具与设备电箱结构空间配合"
+        },
+        {
+          "companyId": "kinglong",
+          "companyName": "金龙客车",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【车企协同加分】能看懂整车三维布置图，核对线束走线与配电盒安装空间"
+        },
+        {
+          "companyId": "runner-xiamen",
+          "companyName": "建霖家居（智能制造）",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【机械协同加分】研发类校招机械/自动化混招，懂三维机械装配图便于协调安装空间"
+        },
+        {
+          "companyId": "quangong-qz",
+          "companyName": "福建泉工股份",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【协同加分】能读懂机械/液压三维装配图以便协调传感器、限位开关及电控柜安装位置"
+        },
+        {
+          "companyId": "huadian-xm",
+          "companyName": "厦门华电开关",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【跨部门协同加分】官网工艺/结构岗明确使用 SolidWorks，会看三维柜体装配图有助避免电气干涉"
+        },
+        {
+          "companyId": "siert-xm",
+          "companyName": "厦门航天思尔特",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【校招折算加分】能看懂电控柜钣金开孔与设备布局图便于与机械协作"
+        },
+        {
+          "companyId": "minghan-xm",
+          "companyName": "厦门明翰电气",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【跨专业协作加分】官网低压柜机械岗使用 SolidWorks，会看柜体/铜排结构图有助协同"
+        },
+        {
+          "companyId": "motic-electric-xm",
+          "companyName": "麦克奥迪（厦门）电气",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【极强加分】环氧浇注绝缘件与模具、装配尺寸紧密耦合，会看三维结构/公差图非常吃香"
+        },
+        {
+          "companyId": "eastasia-mach-xm",
+          "companyName": "鼎熔岩科技（原东亚机械 / 捷豹空压机）",
+          "roleId": "tech-support",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网 JD 要求】官网售前应用工程师要求熟悉工程制图与三维设计软件识图"
+        },
+        {
+          "companyId": "wain-xm",
+          "companyName": "厦门唯恩电气（WAIN）",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网 JD 明确要求】连接器与线束强依赖机电结构配合，要求了解 NX/Creo/SolidWorks 等三维图纸"
+        },
+        {
+          "companyId": "xuji-xiamen",
+          "companyName": "许继（厦门）智能电力设备",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【跨专业加分】高压 GIS 汇控柜与机构箱结构紧凑，能看懂三维机械配合与开孔图更佳"
+        },
+        {
+          "companyId": "qixing-electric-qz",
+          "companyName": "七星电气",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【协同加分】官网同步招募结构工程师，能看懂钣金/柜体装配图有助一次方案与结构避让"
+        },
+        {
+          "companyId": "leedarson-xm",
+          "companyName": "立达信物联",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网工艺岗明确点名】会使用 SolidWorks 辅助工装治具设计与装配识别优先"
+        },
+        {
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网工艺/开发岗明确要求】熟练使用 2D/3D 相关软件辅助识读工装治具与结构件图纸"
         }
       ]
     },
@@ -19635,7 +20363,7 @@ window.__RADAR_DATA__ = {
       "name": "HMI 触摸屏与组态软件",
       "category": "PLC与自动化",
       "companyCount": 17,
-      "companyPct": 44,
+      "companyPct": 43,
       "mustCompanyCount": 6,
       "plusCompanyCount": 11,
       "roleCount": 2,
@@ -19790,161 +20518,6 @@ window.__RADAR_DATA__ = {
           "level": "plus",
           "jdSourceType": "campus-ref",
           "detail": "【参数设置加分】对应 J14780「设备控制参数设置及优化」，熟悉 HMI 参数界面更好"
-        }
-      ]
-    },
-    {
-      "name": "SolidWorks 机械识图基础",
-      "category": "电气制图与选型",
-      "companyCount": 17,
-      "companyPct": 44,
-      "mustCompanyCount": 1,
-      "plusCompanyCount": 16,
-      "roleCount": 3,
-      "roleIds": [
-        "equip-elec",
-        "tech-support",
-        "fab-equip"
-      ],
-      "mustRoleCount": 1,
-      "plusRoleCount": 16,
-      "totalRoleMentions": 17,
-      "evidences": [
-        {
-          "companyId": "nflg",
-          "companyName": "南方路机",
-          "roleId": "equip-elec",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【实习加分】了解基础机械图纸便于配合电柜安装定位"
-        },
-        {
-          "companyId": "abb-xiamen",
-          "companyName": "ABB（厦门工业中心）",
-          "roleId": "equip-elec",
-          "level": "plus",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习加分】了解 Creo / SolidWorks 三维看图方便与结构配合"
-        },
-        {
-          "companyId": "hongfa",
-          "companyName": "宏发股份",
-          "roleId": "equip-elec",
-          "level": "plus",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习加分】会看 SolidWorks 装配图方便对接非标自动化机械团队"
-        },
-        {
-          "companyId": "ttm-quanzhou",
-          "companyName": "铁拓机械",
-          "roleId": "equip-elec",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【官网 JD 明确加分/要求】研发三部 JD 明确提及 Inventor/SolidWorks 等三维软件配合电控柜布局"
-        },
-        {
-          "companyId": "intretech",
-          "companyName": "盈趣科技",
-          "roleId": "equip-elec",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【自动化设备方向加分】能核对测试治具与设备电箱结构空间配合"
-        },
-        {
-          "companyId": "kinglong",
-          "companyName": "金龙客车",
-          "roleId": "equip-elec",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【车企协同加分】能看懂整车三维布置图，核对线束走线与配电盒安装空间"
-        },
-        {
-          "companyId": "runner-xiamen",
-          "companyName": "建霖家居（智能制造）",
-          "roleId": "equip-elec",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【机械协同加分】研发类校招机械/自动化混招，懂三维机械装配图便于协调安装空间"
-        },
-        {
-          "companyId": "quangong-qz",
-          "companyName": "福建泉工股份",
-          "roleId": "equip-elec",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【协同加分】能读懂机械/液压三维装配图以便协调传感器、限位开关及电控柜安装位置"
-        },
-        {
-          "companyId": "huadian-xm",
-          "companyName": "厦门华电开关",
-          "roleId": "equip-elec",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【跨部门协同加分】官网工艺/结构岗明确使用 SolidWorks，会看三维柜体装配图有助避免电气干涉"
-        },
-        {
-          "companyId": "siert-xm",
-          "companyName": "厦门航天思尔特",
-          "roleId": "equip-elec",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【校招折算加分】能看懂电控柜钣金开孔与设备布局图便于与机械协作"
-        },
-        {
-          "companyId": "minghan-xm",
-          "companyName": "厦门明翰电气",
-          "roleId": "equip-elec",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【跨专业协作加分】官网低压柜机械岗使用 SolidWorks，会看柜体/铜排结构图有助协同"
-        },
-        {
-          "companyId": "motic-electric-xm",
-          "companyName": "麦克奥迪（厦门）电气",
-          "roleId": "equip-elec",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【极强加分】环氧浇注绝缘件与模具、装配尺寸紧密耦合，会看三维结构/公差图非常吃香"
-        },
-        {
-          "companyId": "eastasia-mach-xm",
-          "companyName": "鼎熔岩科技（原东亚机械 / 捷豹空压机）",
-          "roleId": "tech-support",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【官网 JD 要求】官网售前应用工程师要求熟悉工程制图与三维设计软件识图"
-        },
-        {
-          "companyId": "wain-xm",
-          "companyName": "厦门唯恩电气（WAIN）",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【官网 JD 明确要求】连接器与线束强依赖机电结构配合，要求了解 NX/Creo/SolidWorks 等三维图纸"
-        },
-        {
-          "companyId": "xuji-xiamen",
-          "companyName": "许继（厦门）智能电力设备",
-          "roleId": "equip-elec",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【跨专业加分】高压 GIS 汇控柜与机构箱结构紧凑，能看懂三维机械配合与开孔图更佳"
-        },
-        {
-          "companyId": "qixing-electric-qz",
-          "companyName": "七星电气",
-          "roleId": "equip-elec",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【协同加分】官网同步招募结构工程师，能看懂钣金/柜体装配图有助一次方案与结构避让"
-        },
-        {
-          "companyId": "leedarson-xm",
-          "companyName": "立达信物联",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【官网工艺岗明确点名】会使用 SolidWorks 辅助工装治具设计与装配识别优先"
         }
       ]
     },
@@ -20351,7 +20924,7 @@ window.__RADAR_DATA__ = {
       "name": "变频器与电机调试",
       "category": "PLC与自动化",
       "companyCount": 14,
-      "companyPct": 36,
+      "companyPct": 35,
       "mustCompanyCount": 4,
       "plusCompanyCount": 10,
       "roleCount": 4,
@@ -20547,7 +21120,7 @@ window.__RADAR_DATA__ = {
       "name": "EPLAN 电气设计软件",
       "category": "电气制图与选型",
       "companyCount": 12,
-      "companyPct": 31,
+      "companyPct": 30,
       "mustCompanyCount": 1,
       "plusCompanyCount": 11,
       "roleCount": 1,
@@ -20660,7 +21233,7 @@ window.__RADAR_DATA__ = {
       "name": "电力电子拓扑（整流/斩波/逆变）",
       "category": "基础理论",
       "companyCount": 8,
-      "companyPct": 21,
+      "companyPct": 20,
       "mustCompanyCount": 3,
       "plusCompanyCount": 5,
       "roleCount": 3,
@@ -20947,10 +21520,10 @@ window.__RADAR_DATA__ = {
     {
       "name": "储能系统架构（BMS / PCS / EMS）",
       "category": "基础理论",
-      "companyCount": 5,
-      "companyPct": 13,
+      "companyCount": 6,
+      "companyPct": 15,
       "mustCompanyCount": 1,
-      "plusCompanyCount": 4,
+      "plusCompanyCount": 5,
       "roleCount": 4,
       "roleIds": [
         "tech-support",
@@ -20959,8 +21532,8 @@ window.__RADAR_DATA__ = {
         "ee-test"
       ],
       "mustRoleCount": 1,
-      "plusRoleCount": 6,
-      "totalRoleMentions": 7,
+      "plusRoleCount": 7,
+      "totalRoleMentions": 8,
       "evidences": [
         {
           "companyId": "hithium",
@@ -21017,6 +21590,14 @@ window.__RADAR_DATA__ = {
           "level": "plus",
           "jdSourceType": "campus-ref",
           "detail": "【方案拓展加分】了解光储一体机及数据中心备电整体架构"
+        },
+        {
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "tech-support",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网市场重点】官网明确要求熟悉 EV、风电、光伏、储能及电源客户行业应用习惯"
         }
       ]
     },
@@ -21078,6 +21659,55 @@ window.__RADAR_DATA__ = {
       ]
     },
     {
+      "name": "电池充放电与环境可靠性测试设备",
+      "category": "仪器测试",
+      "companyCount": 4,
+      "companyPct": 10,
+      "mustCompanyCount": 0,
+      "plusCompanyCount": 4,
+      "roleCount": 1,
+      "roleIds": [
+        "ee-test"
+      ],
+      "mustRoleCount": 0,
+      "plusRoleCount": 4,
+      "totalRoleMentions": 4,
+      "evidences": [
+        {
+          "companyId": "hithium",
+          "companyName": "海辰储能",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习加分】了解充放电测试机、温湿度箱或锂电测试流程优先（入职带教）"
+        },
+        {
+          "companyId": "xiamen-ampace",
+          "companyName": "厦门新能安（Ampace）",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【行业对口加分】了解锂电充放电测试柜、高低温箱及可靠性试验安全操作红线"
+        },
+        {
+          "companyId": "calb-xiamen",
+          "companyName": "中创新航（厦门）",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【锂电测试加分】了解电芯容量/内阻/电压一致性分选及产线测试工装更占优势"
+        },
+        {
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【可靠性方向加分】实验室含高低温与锂电过热/二次保护验证项目，懂环境箱与温升测试加分"
+        }
+      ]
+    },
+    {
       "name": "竞赛或电源实测项目经历",
       "category": "工程与软实力",
       "companyCount": 4,
@@ -21124,47 +21754,6 @@ window.__RADAR_DATA__ = {
           "level": "plus",
           "jdSourceType": "campus-ref",
           "detail": "【实习突围关键】有电源类电赛或 Multisim 正激/反激/DC-DC 完整仿真调参经历更容易获“优秀应届生”直通"
-        }
-      ]
-    },
-    {
-      "name": "电池充放电与环境可靠性测试设备",
-      "category": "仪器测试",
-      "companyCount": 3,
-      "companyPct": 8,
-      "mustCompanyCount": 0,
-      "plusCompanyCount": 3,
-      "roleCount": 1,
-      "roleIds": [
-        "ee-test"
-      ],
-      "mustRoleCount": 0,
-      "plusRoleCount": 3,
-      "totalRoleMentions": 3,
-      "evidences": [
-        {
-          "companyId": "hithium",
-          "companyName": "海辰储能",
-          "roleId": "ee-test",
-          "level": "plus",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习加分】了解充放电测试机、温湿度箱或锂电测试流程优先（入职带教）"
-        },
-        {
-          "companyId": "xiamen-ampace",
-          "companyName": "厦门新能安（Ampace）",
-          "roleId": "ee-test",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【行业对口加分】了解锂电充放电测试柜、高低温箱及可靠性试验安全操作红线"
-        },
-        {
-          "companyId": "calb-xiamen",
-          "companyName": "中创新航（厦门）",
-          "roleId": "ee-test",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【锂电测试加分】了解电芯容量/内阻/电压一致性分选及产线测试工装更占优势"
         }
       ]
     }
@@ -24598,7 +25187,7 @@ window.__RADAR_DATA__ = {
       "roleName": "产线设备 / 维护工程实习生",
       "shortName": "设备工程实习",
       "category": "产线运维与改善",
-      "companyCount": 20,
+      "companyCount": 21,
       "companies": [
         {
           "id": "abb-xiamen",
@@ -24819,15 +25408,26 @@ window.__RADAR_DATA__ = {
           ],
           "shiftWork": "工艺技术偏常白班（量产爬坡与生产管理轮岗阶段需配合工厂班次，官网明文设夜班津贴）",
           "travelLevel": "集中于制造基地驻厂（投递前须确认驻地为厦门还是漳州长泰）"
+        },
+        {
+          "id": "setfuse-xm",
+          "name": "厦门赛尔特电子",
+          "city": "厦门",
+          "officialTitles": [
+            "产品工艺工程师 / 生产储干（自动化装配与工装治具方向 · 参照折算）",
+            "元器件自动产线工艺与测试工装助理"
+          ],
+          "shiftWork": "工程工艺岗位原则五天常白班（量产爬坡或设备调试节点需配合现场跟进）",
+          "travelLevel": "极少出差（立足厦门翔安制造基地）"
         }
       ],
       "skills": [
         {
           "name": "现场故障诊断与排故思维",
           "category": "工程与软实力",
-          "count": 20,
+          "count": 21,
           "pct": 100,
-          "mustCount": 20,
+          "mustCount": 21,
           "plusCount": 0,
           "companyEntries": [
             {
@@ -24969,15 +25569,22 @@ window.__RADAR_DATA__ = {
               "level": "must",
               "jdSourceType": "campus-ref",
               "detail": "【官网 JD 明确要求】具备较强逻辑思维、动手能力与量产异常问题分析解决能力"
+            },
+            {
+              "companyId": "setfuse-xm",
+              "companyName": "厦门赛尔特电子",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【官网职责要求】汇总试产与量产初期流程/设备/工装问题并协助排查解决"
             }
           ]
         },
         {
           "name": "设备点检保养（PM）与 OEE 改善",
           "category": "产线设备运维",
-          "count": 20,
+          "count": 21,
           "pct": 100,
-          "mustCount": 19,
+          "mustCount": 20,
           "plusCount": 1,
           "companyEntries": [
             {
@@ -25119,16 +25726,23 @@ window.__RADAR_DATA__ = {
               "level": "must",
               "jdSourceType": "campus-ref",
               "detail": "【官网 JD 折算底线】跟踪材料/设备/人力状况保障产线运行，参与线平衡与车间效率管理"
+            },
+            {
+              "companyId": "setfuse-xm",
+              "companyName": "厦门赛尔特电子",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【官网工艺/品质岗折算】协助稳定成品率、跟进产线设备工装状态与标准工时/效率改善"
             }
           ]
         },
         {
           "name": "电气原理图识读",
           "category": "电气制图与选型",
-          "count": 19,
+          "count": 20,
           "pct": 95,
           "mustCount": 19,
-          "plusCount": 0,
+          "plusCount": 1,
           "companyEntries": [
             {
               "companyId": "abb-xiamen",
@@ -25262,6 +25876,13 @@ window.__RADAR_DATA__ = {
               "level": "must",
               "jdSourceType": "campus-ref",
               "detail": "【产线设备底线】能读懂非标锂电自动化装备的供电及控制回路图纸"
+            },
+            {
+              "companyId": "setfuse-xm",
+              "companyName": "厦门赛尔特电子",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【自动化产线加分】能看懂非标自动化装配与电测工装的控制回路接线图"
             }
           ]
         },
@@ -25269,7 +25890,7 @@ window.__RADAR_DATA__ = {
           "name": "机械识图与气动液压基础",
           "category": "产线设备运维",
           "count": 18,
-          "pct": 90,
+          "pct": 86,
           "mustCount": 1,
           "plusCount": 17,
           "companyEntries": [
@@ -25405,7 +26026,7 @@ window.__RADAR_DATA__ = {
           "name": "主流 PLC 编程（西门子/三菱等）",
           "category": "PLC与自动化",
           "count": 17,
-          "pct": 85,
+          "pct": 81,
           "mustCount": 0,
           "plusCount": 17,
           "companyEntries": [
@@ -25533,9 +26154,9 @@ window.__RADAR_DATA__ = {
         {
           "name": "技术文档与测试报告编写",
           "category": "工程与软实力",
-          "count": 13,
-          "pct": 65,
-          "mustCount": 4,
+          "count": 14,
+          "pct": 67,
+          "mustCount": 5,
           "plusCount": 9,
           "companyEntries": [
             {
@@ -25628,6 +26249,13 @@ window.__RADAR_DATA__ = {
               "level": "must",
               "jdSourceType": "campus-ref",
               "detail": "【官网 JD 明确要求】编制工艺指导文件、操作规程及新品导入资料"
+            },
+            {
+              "companyId": "setfuse-xm",
+              "companyName": "厦门赛尔特电子",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【官网工艺岗明确点名】具有良好的文字、规格书与产品工艺卡编制能力"
             }
           ]
         },
@@ -25635,7 +26263,7 @@ window.__RADAR_DATA__ = {
           "name": "电路与模数电基础",
           "category": "基础理论",
           "count": 6,
-          "pct": 30,
+          "pct": 29,
           "mustCount": 6,
           "plusCount": 0,
           "companyEntries": [
@@ -25687,7 +26315,7 @@ window.__RADAR_DATA__ = {
           "name": "低压配电与元器件选型",
           "category": "电气制图与选型",
           "count": 5,
-          "pct": 25,
+          "pct": 24,
           "mustCount": 2,
           "plusCount": 3,
           "companyEntries": [
@@ -25732,7 +26360,7 @@ window.__RADAR_DATA__ = {
           "name": "英语读写与技术交流",
           "category": "工程与软实力",
           "count": 4,
-          "pct": 20,
+          "pct": 19,
           "mustCount": 2,
           "plusCount": 2,
           "companyEntries": [
@@ -25767,10 +26395,48 @@ window.__RADAR_DATA__ = {
           ]
         },
         {
+          "name": "质量工具与 8D/RCA 分析",
+          "category": "工程与软实力",
+          "count": 4,
+          "pct": 19,
+          "mustCount": 0,
+          "plusCount": 4,
+          "companyEntries": [
+            {
+              "companyId": "tpv-xiamen",
+              "companyName": "冠捷显示科技（厦门）",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【制程/质量加分】厦门理工双选会明确招收质量工程师，懂 8D/FMEA 很加分"
+            },
+            {
+              "companyId": "xiamen-tungsten",
+              "companyName": "厦门钨业 / 厦钨新能",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【重复停机复盘加分】用 5Why/鱼骨图根治产线高频电气故障，契合精益制造要求"
+            },
+            {
+              "companyId": "leedarson-xm",
+              "companyName": "立达信物联",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【精益改善加分】熟悉异常单闭环与试产良率复盘方法"
+            },
+            {
+              "companyId": "setfuse-xm",
+              "companyName": "厦门赛尔特电子",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【制程改善加分】熟悉 PFMEA、SPC、5Why/8D 等精益制造工具更契合赛尔特工艺体系"
+            }
+          ]
+        },
+        {
           "name": "AutoCAD / EPLAN 电气制图",
           "category": "电气制图与选型",
           "count": 3,
-          "pct": 15,
+          "pct": 14,
           "mustCount": 1,
           "plusCount": 2,
           "companyEntries": [
@@ -25801,7 +26467,7 @@ window.__RADAR_DATA__ = {
           "name": "变频器与电机调试",
           "category": "PLC与自动化",
           "count": 3,
-          "pct": 15,
+          "pct": 14,
           "mustCount": 0,
           "plusCount": 3,
           "companyEntries": [
@@ -25829,33 +26495,26 @@ window.__RADAR_DATA__ = {
           ]
         },
         {
-          "name": "质量工具与 8D/RCA 分析",
-          "category": "工程与软实力",
-          "count": 3,
-          "pct": 15,
+          "name": "SolidWorks 机械识图基础",
+          "category": "电气制图与选型",
+          "count": 2,
+          "pct": 10,
           "mustCount": 0,
-          "plusCount": 3,
+          "plusCount": 2,
           "companyEntries": [
-            {
-              "companyId": "tpv-xiamen",
-              "companyName": "冠捷显示科技（厦门）",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【制程/质量加分】厦门理工双选会明确招收质量工程师，懂 8D/FMEA 很加分"
-            },
-            {
-              "companyId": "xiamen-tungsten",
-              "companyName": "厦门钨业 / 厦钨新能",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【重复停机复盘加分】用 5Why/鱼骨图根治产线高频电气故障，契合精益制造要求"
-            },
             {
               "companyId": "leedarson-xm",
               "companyName": "立达信物联",
               "level": "plus",
               "jdSourceType": "campus-ref",
-              "detail": "【精益改善加分】熟悉异常单闭环与试产良率复盘方法"
+              "detail": "【官网工艺岗明确点名】会使用 SolidWorks 辅助工装治具设计与装配识别优先"
+            },
+            {
+              "companyId": "setfuse-xm",
+              "companyName": "厦门赛尔特电子",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【官网工艺/开发岗明确要求】熟练使用 2D/3D 相关软件辅助识读工装治具与结构件图纸"
             }
           ]
         },
@@ -25892,23 +26551,6 @@ window.__RADAR_DATA__ = {
               "detail": "【官网明确优先项】了解上位机编程软件（如 C# 或 LabVIEW）者优先"
             }
           ]
-        },
-        {
-          "name": "SolidWorks 机械识图基础",
-          "category": "电气制图与选型",
-          "count": 1,
-          "pct": 5,
-          "mustCount": 0,
-          "plusCount": 1,
-          "companyEntries": [
-            {
-              "companyId": "leedarson-xm",
-              "companyName": "立达信物联",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【官网工艺岗明确点名】会使用 SolidWorks 辅助工装治具设计与装配识别优先"
-            }
-          ]
         }
       ],
       "travelCounts": {
@@ -25922,7 +26564,8 @@ window.__RADAR_DATA__ = {
         "往返于湖里总部与同安榕源路生产基地之间，基本无跨省出差": 1,
         "极少出差（立足厦门同安西柯与同翔高新城两座制造基地）": 1,
         "极少出差（驻扎翔安民安大道基地）": 1,
-        "集中于制造基地驻厂（投递前须确认驻地为厦门还是漳州长泰）": 1
+        "集中于制造基地驻厂（投递前须确认驻地为厦门还是漳州长泰）": 1,
+        "极少出差（立足厦门翔安制造基地）": 1
       },
       "shiftCounts": {
         "实习生一般跟随白班导师（具体排班以部门为准，待核实）": 1,
@@ -25944,7 +26587,8 @@ window.__RADAR_DATA__ = {
         "设备管理与 IE 部门常规白班为主（新基地搬迁与产线试车节点可能配合加班）": 1,
         "常规 5 天 8 小时为主，产线设备抢修或换型试机期需配合车间排班": 1,
         "常规白班为主，设备大修、二保或产线爬坡抢修期需配合现场排班": 1,
-        "工艺技术偏常白班（量产爬坡与生产管理轮岗阶段需配合工厂班次，官网明文设夜班津贴）": 1
+        "工艺技术偏常白班（量产爬坡与生产管理轮岗阶段需配合工厂班次，官网明文设夜班津贴）": 1,
+        "工程工艺岗位原则五天常白班（量产爬坡或设备调试节点需配合现场跟进）": 1
       }
     },
     {
@@ -25952,7 +26596,7 @@ window.__RADAR_DATA__ = {
       "roleName": "电气 / 硬件产品测试实习生",
       "shortName": "产品测试实习",
       "category": "研发验证与质量",
-      "companyCount": 27,
+      "companyCount": 28,
       "companies": [
         {
           "id": "kehua-data",
@@ -26250,15 +26894,26 @@ window.__RADAR_DATA__ = {
           ],
           "shiftWork": "研发 QPL 与测试治具开发常白班为主；PQE 下沉产线试产阶段需配合制造节奏",
           "travelLevel": "厦门湖里办公为主，部分品质与量产跟进需赴漳州长泰制造基地"
+        },
+        {
+          "id": "setfuse-xm",
+          "name": "厦门赛尔特电子",
+          "city": "厦门",
+          "officialTitles": [
+            "产品测试与可靠性验证助理实习生（实验中心方向 · 参照折算）",
+            "品质工程师 / 应届测试品质储干（参照官网与公开线索折算）"
+          ],
+          "shiftWork": "实验室与品保工程岗执行周一至周五五天常白班（08:00–17:00）",
+          "travelLevel": "极少出差（立足厦门翔安实验中心与园区）"
         }
       ],
       "skills": [
         {
           "name": "技术文档与测试报告编写",
           "category": "工程与软实力",
-          "count": 27,
+          "count": 28,
           "pct": 100,
-          "mustCount": 26,
+          "mustCount": 27,
           "plusCount": 1,
           "companyEntries": [
             {
@@ -26449,15 +27104,22 @@ window.__RADAR_DATA__ = {
               "level": "must",
               "jdSourceType": "campus-ref",
               "detail": "【官网 JD 明确要求】输出测试计划、检验标准、项目测试报告与治具维护文档"
+            },
+            {
+              "companyId": "setfuse-xm",
+              "companyName": "厦门赛尔特电子",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【CNAS 实验室底线】严格按 ISO/IEC 17025 规范记录原始试验数据并输出可追溯测试报告"
             }
           ]
         },
         {
           "name": "示波器与万用表实操",
           "category": "仪器测试",
-          "count": 27,
+          "count": 28,
           "pct": 100,
-          "mustCount": 23,
+          "mustCount": 24,
           "plusCount": 4,
           "companyEntries": [
             {
@@ -26648,15 +27310,22 @@ window.__RADAR_DATA__ = {
               "level": "must",
               "jdSourceType": "campus-ref",
               "detail": "【官网多岗明确要求】使用示波器、万用表、逻辑分析仪等仪器验证样机或校准测试治具电气性能"
+            },
+            {
+              "companyId": "setfuse-xm",
+              "companyName": "厦门赛尔特电子",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【测试基础底线】熟练使用示波器与万用表抓测电压箝位、分断波形及器件参数漂移"
             }
           ]
         },
         {
           "name": "电路与模数电基础",
           "category": "基础理论",
-          "count": 24,
+          "count": 25,
           "pct": 89,
-          "mustCount": 23,
+          "mustCount": 24,
           "plusCount": 1,
           "companyEntries": [
             {
@@ -26826,15 +27495,22 @@ window.__RADAR_DATA__ = {
               "level": "must",
               "jdSourceType": "campus-ref",
               "detail": "【官网 JD 明确要求】掌握数字、模拟电路基础知识，具备电子与通讯电路分析能力"
+            },
+            {
+              "companyId": "setfuse-xm",
+              "companyName": "厦门赛尔特电子",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【官网品质岗明确要求】了解基础电工原理与电子技术，能理解保护器件串联/并联回路电气特性"
             }
           ]
         },
         {
           "name": "安规与 EMC 测试基础",
           "category": "仪器测试",
-          "count": 22,
-          "pct": 81,
-          "mustCount": 5,
+          "count": 23,
+          "pct": 82,
+          "mustCount": 6,
           "plusCount": 17,
           "companyEntries": [
             {
@@ -26990,6 +27666,114 @@ window.__RADAR_DATA__ = {
               "level": "plus",
               "jdSourceType": "campus-ref",
               "detail": "【送测与合规加分】理解国标/集团标准及实验室可靠性送测项目更易切入 QPL"
+            },
+            {
+              "companyId": "setfuse-xm",
+              "companyName": "厦门赛尔特电子",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【实验中心核心】赛尔特实验室覆盖 UL 1449/1434 与 IEC 61643/62368-1 等标准，懂浪涌/耐压/隔离概念极其关键"
+            }
+          ]
+        },
+        {
+          "name": "质量工具与 8D/RCA 分析",
+          "category": "工程与软实力",
+          "count": 13,
+          "pct": 46,
+          "mustCount": 6,
+          "plusCount": 7,
+          "companyEntries": [
+            {
+              "companyId": "schneider-xiamen",
+              "companyName": "施耐德电气（厦门）",
+              "level": "plus",
+              "jdSourceType": "real-intern-jd",
+              "detail": "【实习加分】了解测试质量缺陷统计、8D/RCA 根因分析与 FMEA 基本概念更易通过外企质量面"
+            },
+            {
+              "companyId": "intretech",
+              "companyName": "盈趣科技",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【实习加分】配合 DQE/研发团队推动测试问题闭环解决"
+            },
+            {
+              "companyId": "xiamen-ampace",
+              "companyName": "厦门新能安（Ampace）",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【实验室/质量加分】了解 MSA（测量系统分析）或 8D 问题闭环方法更契合测试技术岗"
+            },
+            {
+              "companyId": "kinglong",
+              "companyName": "金龙客车",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【公开 JD 明确要求】质量工程师岗位点名考核质量管理体系与质量分析方法"
+            },
+            {
+              "companyId": "runner-xiamen",
+              "companyName": "建霖家居（智能制造）",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【QA 岗明确加分】熟悉 8D、FMEA 或实验设计（DOE）思维极契合厦门 QA 岗"
+            },
+            {
+              "companyId": "huadian-xm",
+              "companyName": "厦门华电开关",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【官网质量部核心】质量部岗位明确要求运用 QC7 大手法、8D、PFMEA、PCP 与根因分析推动问题闭环"
+            },
+            {
+              "companyId": "motic-electric-xm",
+              "companyName": "麦克奥迪（厦门）电气",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【DQE/客诉质量核心】熟练运用鱼骨图、5Why、8D 与 MSA 思维协助定位试产及客诉质量根因"
+            },
+            {
+              "companyId": "wain-xm",
+              "companyName": "厦门唯恩电气（WAIN）",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【官网 JD 明确要求】QE 校招明文要求了解 QC 七大手法、8D、5Why、SPC、FMEA 基础理论并落地跟学"
+            },
+            {
+              "companyId": "xuji-xiamen",
+              "companyName": "许继（厦门）智能电力设备",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【质量改善加分】能用 5Why/鱼骨图协助分析调试阶段重复出现的接线或器件不良"
+            },
+            {
+              "companyId": "calb-xiamen",
+              "companyName": "中创新航（厦门）",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【校招原文硬要求】J14782 明确要求学习推广 IATF16949/VDA6.3、五大工具、QC 工具、8D 与 FTA"
+            },
+            {
+              "companyId": "qixing-electric-qz",
+              "companyName": "七星电气",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【质量提升加分】具备 8D 闭环与人机料法环溯源意识，便于从质检员向 QE 质量工程师进阶"
+            },
+            {
+              "companyId": "leedarson-xm",
+              "companyName": "立达信物联",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【官网 QPL/PQE JD 明确点名】熟悉 8D、QC 七大手法、抽样检验并具备问题闭环意识"
+            },
+            {
+              "companyId": "setfuse-xm",
+              "companyName": "厦门赛尔特电子",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【官网品质岗明确点名】掌握 ISO9001 体系思维及 QC 七大手法、5Why 与 8D 制程问题处理方法"
             }
           ]
         },
@@ -26997,7 +27781,7 @@ window.__RADAR_DATA__ = {
           "name": "C 语言与自动化脚本基础",
           "category": "软件与脚本",
           "count": 13,
-          "pct": 48,
+          "pct": 46,
           "mustCount": 0,
           "plusCount": 13,
           "companyEntries": [
@@ -27098,7 +27882,7 @@ window.__RADAR_DATA__ = {
           "name": "电气原理图识读",
           "category": "电气制图与选型",
           "count": 12,
-          "pct": 44,
+          "pct": 43,
           "mustCount": 10,
           "plusCount": 2,
           "companyEntries": [
@@ -27189,104 +27973,10 @@ window.__RADAR_DATA__ = {
           ]
         },
         {
-          "name": "质量工具与 8D/RCA 分析",
-          "category": "工程与软实力",
-          "count": 12,
-          "pct": 44,
-          "mustCount": 5,
-          "plusCount": 7,
-          "companyEntries": [
-            {
-              "companyId": "schneider-xiamen",
-              "companyName": "施耐德电气（厦门）",
-              "level": "plus",
-              "jdSourceType": "real-intern-jd",
-              "detail": "【实习加分】了解测试质量缺陷统计、8D/RCA 根因分析与 FMEA 基本概念更易通过外企质量面"
-            },
-            {
-              "companyId": "intretech",
-              "companyName": "盈趣科技",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【实习加分】配合 DQE/研发团队推动测试问题闭环解决"
-            },
-            {
-              "companyId": "xiamen-ampace",
-              "companyName": "厦门新能安（Ampace）",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【实验室/质量加分】了解 MSA（测量系统分析）或 8D 问题闭环方法更契合测试技术岗"
-            },
-            {
-              "companyId": "kinglong",
-              "companyName": "金龙客车",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【公开 JD 明确要求】质量工程师岗位点名考核质量管理体系与质量分析方法"
-            },
-            {
-              "companyId": "runner-xiamen",
-              "companyName": "建霖家居（智能制造）",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【QA 岗明确加分】熟悉 8D、FMEA 或实验设计（DOE）思维极契合厦门 QA 岗"
-            },
-            {
-              "companyId": "huadian-xm",
-              "companyName": "厦门华电开关",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【官网质量部核心】质量部岗位明确要求运用 QC7 大手法、8D、PFMEA、PCP 与根因分析推动问题闭环"
-            },
-            {
-              "companyId": "motic-electric-xm",
-              "companyName": "麦克奥迪（厦门）电气",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【DQE/客诉质量核心】熟练运用鱼骨图、5Why、8D 与 MSA 思维协助定位试产及客诉质量根因"
-            },
-            {
-              "companyId": "wain-xm",
-              "companyName": "厦门唯恩电气（WAIN）",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【官网 JD 明确要求】QE 校招明文要求了解 QC 七大手法、8D、5Why、SPC、FMEA 基础理论并落地跟学"
-            },
-            {
-              "companyId": "xuji-xiamen",
-              "companyName": "许继（厦门）智能电力设备",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【质量改善加分】能用 5Why/鱼骨图协助分析调试阶段重复出现的接线或器件不良"
-            },
-            {
-              "companyId": "calb-xiamen",
-              "companyName": "中创新航（厦门）",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【校招原文硬要求】J14782 明确要求学习推广 IATF16949/VDA6.3、五大工具、QC 工具、8D 与 FTA"
-            },
-            {
-              "companyId": "qixing-electric-qz",
-              "companyName": "七星电气",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【质量提升加分】具备 8D 闭环与人机料法环溯源意识，便于从质检员向 QE 质量工程师进阶"
-            },
-            {
-              "companyId": "leedarson-xm",
-              "companyName": "立达信物联",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【官网 QPL/PQE JD 明确点名】熟悉 8D、QC 七大手法、抽样检验并具备问题闭环意识"
-            }
-          ]
-        },
-        {
           "name": "现场故障诊断与排故思维",
           "category": "工程与软实力",
           "count": 11,
-          "pct": 41,
+          "pct": 39,
           "mustCount": 6,
           "plusCount": 5,
           "companyEntries": [
@@ -27372,10 +28062,10 @@ window.__RADAR_DATA__ = {
         {
           "name": "英语读写与技术交流",
           "category": "工程与软实力",
-          "count": 8,
-          "pct": 30,
+          "count": 9,
+          "pct": 32,
           "mustCount": 3,
-          "plusCount": 5,
+          "plusCount": 6,
           "companyEntries": [
             {
               "companyId": "abb-xiamen",
@@ -27432,6 +28122,13 @@ window.__RADAR_DATA__ = {
               "level": "plus",
               "jdSourceType": "campus-ref",
               "detail": "【研发/质量加分】能读懂英文标准规格书与芯片手册，协助对接海外品牌客户品质数据"
+            },
+            {
+              "companyId": "setfuse-xm",
+              "companyName": "厦门赛尔特电子",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【官网明确优先】官网品质岗明确提出英文邮件处理及读写 UL/IEC 国际标准文献能力"
             }
           ]
         },
@@ -27439,7 +28136,7 @@ window.__RADAR_DATA__ = {
           "name": "中低压开关柜一次/二次回路与继保",
           "category": "基础理论",
           "count": 6,
-          "pct": 22,
+          "pct": 21,
           "mustCount": 4,
           "plusCount": 2,
           "companyEntries": [
@@ -27491,7 +28188,7 @@ window.__RADAR_DATA__ = {
           "name": "电力电子拓扑（整流/斩波/逆变）",
           "category": "基础理论",
           "count": 5,
-          "pct": 19,
+          "pct": 18,
           "mustCount": 3,
           "plusCount": 2,
           "companyEntries": [
@@ -27536,7 +28233,7 @@ window.__RADAR_DATA__ = {
           "name": "功率分析仪与电子负载",
           "category": "仪器测试",
           "count": 5,
-          "pct": 19,
+          "pct": 18,
           "mustCount": 1,
           "plusCount": 4,
           "companyEntries": [
@@ -27581,7 +28278,7 @@ window.__RADAR_DATA__ = {
           "name": "Modbus / CAN / RS485 通信",
           "category": "通信协议",
           "count": 5,
-          "pct": 19,
+          "pct": 18,
           "mustCount": 1,
           "plusCount": 4,
           "companyEntries": [
@@ -27626,7 +28323,7 @@ window.__RADAR_DATA__ = {
           "name": "测试上位机基础（LabVIEW / C#）",
           "category": "软件与脚本",
           "count": 4,
-          "pct": 15,
+          "pct": 14,
           "mustCount": 0,
           "plusCount": 4,
           "companyEntries": [
@@ -27661,6 +28358,44 @@ window.__RADAR_DATA__ = {
           ]
         },
         {
+          "name": "电池充放电与环境可靠性测试设备",
+          "category": "仪器测试",
+          "count": 4,
+          "pct": 14,
+          "mustCount": 0,
+          "plusCount": 4,
+          "companyEntries": [
+            {
+              "companyId": "hithium",
+              "companyName": "海辰储能",
+              "level": "plus",
+              "jdSourceType": "real-intern-jd",
+              "detail": "【实习加分】了解充放电测试机、温湿度箱或锂电测试流程优先（入职带教）"
+            },
+            {
+              "companyId": "xiamen-ampace",
+              "companyName": "厦门新能安（Ampace）",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【行业对口加分】了解锂电充放电测试柜、高低温箱及可靠性试验安全操作红线"
+            },
+            {
+              "companyId": "calb-xiamen",
+              "companyName": "中创新航（厦门）",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【锂电测试加分】了解电芯容量/内阻/电压一致性分选及产线测试工装更占优势"
+            },
+            {
+              "companyId": "setfuse-xm",
+              "companyName": "厦门赛尔特电子",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【可靠性方向加分】实验室含高低温与锂电过热/二次保护验证项目，懂环境箱与温升测试加分"
+            }
+          ]
+        },
+        {
           "name": "Altium Designer 硬件/PCB 基础",
           "category": "电气制图与选型",
           "count": 3,
@@ -27688,37 +28423,6 @@ window.__RADAR_DATA__ = {
               "level": "must",
               "jdSourceType": "campus-ref",
               "detail": "【校招原文明确】熟练使用 Altium Designer 读懂原理图与 PCB Layout，快速定位测试点与走线问题"
-            }
-          ]
-        },
-        {
-          "name": "电池充放电与环境可靠性测试设备",
-          "category": "仪器测试",
-          "count": 3,
-          "pct": 11,
-          "mustCount": 0,
-          "plusCount": 3,
-          "companyEntries": [
-            {
-              "companyId": "hithium",
-              "companyName": "海辰储能",
-              "level": "plus",
-              "jdSourceType": "real-intern-jd",
-              "detail": "【实习加分】了解充放电测试机、温湿度箱或锂电测试流程优先（入职带教）"
-            },
-            {
-              "companyId": "xiamen-ampace",
-              "companyName": "厦门新能安（Ampace）",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【行业对口加分】了解锂电充放电测试柜、高低温箱及可靠性试验安全操作红线"
-            },
-            {
-              "companyId": "calb-xiamen",
-              "companyName": "中创新航（厦门）",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【锂电测试加分】了解电芯容量/内阻/电压一致性分选及产线测试工装更占优势"
             }
           ]
         },
@@ -27789,7 +28493,8 @@ window.__RADAR_DATA__ = {
         "主要集中在翔安许继工业园试验车间与装配区，极少出差": 1,
         "极少出差（立足同翔高新城实验室）": 1,
         "极少出差（驻扎泉州鲤城工业园）": 1,
-        "厦门湖里办公为主，部分品质与量产跟进需赴漳州长泰制造基地": 1
+        "厦门湖里办公为主，部分品质与量产跟进需赴漳州长泰制造基地": 1,
+        "极少出差（立足厦门翔安实验中心与园区）": 1
       },
       "shiftCounts": {
         "无倒班": 4,
@@ -27815,7 +28520,8 @@ window.__RADAR_DATA__ = {
         "无倒班（官网明文实行 5 天 8 小时双休制）": 1,
         "常规白班为主，新产品试产或异常围堵期可能需配合产线轮值": 1,
         "常规白班为主，旺季交付期可能配合车间检验排班": 1,
-        "研发 QPL 与测试治具开发常白班为主；PQE 下沉产线试产阶段需配合制造节奏": 1
+        "研发 QPL 与测试治具开发常白班为主；PQE 下沉产线试产阶段需配合制造节奏": 1,
+        "实验室与品保工程岗执行周一至周五五天常白班（08:00–17:00）": 1
       }
     },
     {
@@ -27823,7 +28529,7 @@ window.__RADAR_DATA__ = {
       "roleName": "电气技术支持 / FAE 实习生",
       "shortName": "技术支持实习",
       "category": "客户与现场交付",
-      "companyCount": 23,
+      "companyCount": 24,
       "companies": [
         {
           "id": "kehua-data",
@@ -28074,15 +28780,26 @@ window.__RADAR_DATA__ = {
           ],
           "shiftWork": "常白班为主",
           "travelLevel": "厂内技术支持为主，项目交付/售后可能需赴省内外变配电现场"
+        },
+        {
+          "id": "setfuse-xm",
+          "name": "厦门赛尔特电子",
+          "city": "厦门",
+          "officialTitles": [
+            "产品应用工程师（FAE / 技术支持 · 官网明确电气工程与自动化本科为佳）",
+            "应用技术支持与产品资料助理实习生（参照折算）"
+          ],
+          "shiftWork": "周一至周五五天常白班",
+          "travelLevel": "实习期以厦门翔安总部支持为主；正式 FAE 需配合拜访重点客户与参加行业展会"
         }
       ],
       "skills": [
         {
           "name": "客户沟通与现场抗压",
           "category": "工程与软实力",
-          "count": 23,
+          "count": 24,
           "pct": 100,
-          "mustCount": 23,
+          "mustCount": 24,
           "plusCount": 0,
           "companyEntries": [
             {
@@ -28245,6 +28962,163 @@ window.__RADAR_DATA__ = {
               "level": "must",
               "jdSourceType": "campus-ref",
               "detail": "【支持岗位底线】沟通清楚、抗压稳重，能协助营销与技术总监团队响应项目节点"
+            },
+            {
+              "companyId": "setfuse-xm",
+              "companyName": "厦门赛尔特电子",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【官网应用/销售岗底线】参与客户技术沟通与客诉协同，需逻辑清晰、沟通表达稳健"
+            }
+          ]
+        },
+        {
+          "name": "现场故障诊断与排故思维",
+          "category": "工程与软实力",
+          "count": 20,
+          "pct": 83,
+          "mustCount": 14,
+          "plusCount": 6,
+          "companyEntries": [
+            {
+              "companyId": "kehua-data",
+              "companyName": "科华数据",
+              "level": "must",
+              "jdSourceType": "real-intern-jd",
+              "detail": "【实习底线】具备分步骤排查思维（电源输入→保护报警→负载侧隔离）"
+            },
+            {
+              "companyId": "nflg",
+              "companyName": "南方路机",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【实习底线】动手能力强，敢查线、会用万用表测通断电压"
+            },
+            {
+              "companyId": "hithium",
+              "companyName": "海辰储能",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【实习加分】具备系统级故障定位思维"
+            },
+            {
+              "companyId": "ttm-quanzhou",
+              "companyName": "铁拓机械",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【官网 JD 折算底线】售后需在一线快速诊断设备电气/运行异常并给出安全排查办法"
+            },
+            {
+              "companyId": "kinglong",
+              "companyName": "金龙客车",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【公开 JD 职责底线】能从电源、熔断器、CAN 通信到控制器逐步定位整车电气故障"
+            },
+            {
+              "companyId": "tpv-xiamen",
+              "companyName": "冠捷显示科技（厦门）",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【售后/CQE 底线】能从供电、背光、主板逻辑定位显示终端常见电气不良"
+            },
+            {
+              "companyId": "quangong-qz",
+              "companyName": "福建泉工股份",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【售后核心底线】能在复杂工地条件下用万用表与排故树快速隔离强弱电与执行器故障"
+            },
+            {
+              "companyId": "haiwell-xm",
+              "companyName": "厦门海为科技（Haiwell）",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【远程诊断底线】能在无实物现场的情况下通过工程文件、抓包与参数核对精准定位问题根因"
+            },
+            {
+              "companyId": "huadian-xm",
+              "companyName": "厦门华电开关",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【现场服务加分】协助排查配电设备投运或调试现场的分合闸、信号及保护异常"
+            },
+            {
+              "companyId": "hprt-xm",
+              "companyName": "厦门汉印实业",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【售后支持核心】快速区分打印异常是由驱动配置、供电波动、传感器脏污还是硬件损坏引起"
+            },
+            {
+              "companyId": "dejishen-xm",
+              "companyName": "德基申（厦门）电气",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【官网 JD 明确要求】明确要求“对客户反馈的设备故障问题进行预判分析并跟踪处理，解决客户投诉”"
+            },
+            {
+              "companyId": "siert-xm",
+              "companyName": "厦门航天思尔特",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【校招折算底线】有条理拆解传感器、气路、驱动与 PLC 报警原因"
+            },
+            {
+              "companyId": "evada-xm",
+              "companyName": "厦门爱维达电子",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【官网售后岗要求】能配合分析产品交付和运行过程中的质量与接线异常"
+            },
+            {
+              "companyId": "motic-electric-xm",
+              "companyName": "麦克奥迪（厦门）电气",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【售后支持加分】能协助梳理客户端装配间隙、密封或绝缘异常初步排查清单"
+            },
+            {
+              "companyId": "eastasia-mach-xm",
+              "companyName": "鼎熔岩科技（原东亚机械 / 捷豹空压机）",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【售后支持加分】能协助快速区分机械排气问题还是电气控制/变频器保护触发"
+            },
+            {
+              "companyId": "fourfaith-xm",
+              "companyName": "厦门四信（四信数字科技）",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【排障核心】能区分供电故障、接线/串口参数错误、无线信号弱还是主站规约配置异常"
+            },
+            {
+              "companyId": "qunfeng-qz",
+              "companyName": "福建群峰机械",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【售后核心】快速定位现场传感器损坏、变频器报错或液压电磁阀未得电等常见异常"
+            },
+            {
+              "companyId": "xuji-xiamen",
+              "companyName": "许继（厦门）智能电力设备",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【现场服务加分】能在远程或现场协助判断安装接线、闭锁或辅助触点引发的投运异常"
+            },
+            {
+              "companyId": "qixing-electric-qz",
+              "companyName": "七星电气",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【联调排故底线】能按信号链路逐级排查控制装置、航空插头与终端通信异常"
+            },
+            {
+              "companyId": "setfuse-xm",
+              "companyName": "厦门赛尔特电子",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【客诉支持加分】能协助定位客户端保护器件误动作或不动作的电路根因"
             }
           ]
         },
@@ -28252,7 +29126,7 @@ window.__RADAR_DATA__ = {
           "name": "电气原理图识读",
           "category": "电气制图与选型",
           "count": 19,
-          "pct": 83,
+          "pct": 79,
           "mustCount": 16,
           "plusCount": 3,
           "companyEntries": [
@@ -28392,154 +29266,11 @@ window.__RADAR_DATA__ = {
           ]
         },
         {
-          "name": "现场故障诊断与排故思维",
-          "category": "工程与软实力",
-          "count": 19,
-          "pct": 83,
-          "mustCount": 14,
-          "plusCount": 5,
-          "companyEntries": [
-            {
-              "companyId": "kehua-data",
-              "companyName": "科华数据",
-              "level": "must",
-              "jdSourceType": "real-intern-jd",
-              "detail": "【实习底线】具备分步骤排查思维（电源输入→保护报警→负载侧隔离）"
-            },
-            {
-              "companyId": "nflg",
-              "companyName": "南方路机",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【实习底线】动手能力强，敢查线、会用万用表测通断电压"
-            },
-            {
-              "companyId": "hithium",
-              "companyName": "海辰储能",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【实习加分】具备系统级故障定位思维"
-            },
-            {
-              "companyId": "ttm-quanzhou",
-              "companyName": "铁拓机械",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【官网 JD 折算底线】售后需在一线快速诊断设备电气/运行异常并给出安全排查办法"
-            },
-            {
-              "companyId": "kinglong",
-              "companyName": "金龙客车",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【公开 JD 职责底线】能从电源、熔断器、CAN 通信到控制器逐步定位整车电气故障"
-            },
-            {
-              "companyId": "tpv-xiamen",
-              "companyName": "冠捷显示科技（厦门）",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【售后/CQE 底线】能从供电、背光、主板逻辑定位显示终端常见电气不良"
-            },
-            {
-              "companyId": "quangong-qz",
-              "companyName": "福建泉工股份",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【售后核心底线】能在复杂工地条件下用万用表与排故树快速隔离强弱电与执行器故障"
-            },
-            {
-              "companyId": "haiwell-xm",
-              "companyName": "厦门海为科技（Haiwell）",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【远程诊断底线】能在无实物现场的情况下通过工程文件、抓包与参数核对精准定位问题根因"
-            },
-            {
-              "companyId": "huadian-xm",
-              "companyName": "厦门华电开关",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【现场服务加分】协助排查配电设备投运或调试现场的分合闸、信号及保护异常"
-            },
-            {
-              "companyId": "hprt-xm",
-              "companyName": "厦门汉印实业",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【售后支持核心】快速区分打印异常是由驱动配置、供电波动、传感器脏污还是硬件损坏引起"
-            },
-            {
-              "companyId": "dejishen-xm",
-              "companyName": "德基申（厦门）电气",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【官网 JD 明确要求】明确要求“对客户反馈的设备故障问题进行预判分析并跟踪处理，解决客户投诉”"
-            },
-            {
-              "companyId": "siert-xm",
-              "companyName": "厦门航天思尔特",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【校招折算底线】有条理拆解传感器、气路、驱动与 PLC 报警原因"
-            },
-            {
-              "companyId": "evada-xm",
-              "companyName": "厦门爱维达电子",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【官网售后岗要求】能配合分析产品交付和运行过程中的质量与接线异常"
-            },
-            {
-              "companyId": "motic-electric-xm",
-              "companyName": "麦克奥迪（厦门）电气",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【售后支持加分】能协助梳理客户端装配间隙、密封或绝缘异常初步排查清单"
-            },
-            {
-              "companyId": "eastasia-mach-xm",
-              "companyName": "鼎熔岩科技（原东亚机械 / 捷豹空压机）",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【售后支持加分】能协助快速区分机械排气问题还是电气控制/变频器保护触发"
-            },
-            {
-              "companyId": "fourfaith-xm",
-              "companyName": "厦门四信（四信数字科技）",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【排障核心】能区分供电故障、接线/串口参数错误、无线信号弱还是主站规约配置异常"
-            },
-            {
-              "companyId": "qunfeng-qz",
-              "companyName": "福建群峰机械",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【售后核心】快速定位现场传感器损坏、变频器报错或液压电磁阀未得电等常见异常"
-            },
-            {
-              "companyId": "xuji-xiamen",
-              "companyName": "许继（厦门）智能电力设备",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【现场服务加分】能在远程或现场协助判断安装接线、闭锁或辅助触点引发的投运异常"
-            },
-            {
-              "companyId": "qixing-electric-qz",
-              "companyName": "七星电气",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【联调排故底线】能按信号链路逐级排查控制装置、航空插头与终端通信异常"
-            }
-          ]
-        },
-        {
           "name": "技术文档与测试报告编写",
           "category": "工程与软实力",
-          "count": 17,
-          "pct": 74,
-          "mustCount": 14,
+          "count": 18,
+          "pct": 75,
+          "mustCount": 15,
           "plusCount": 3,
           "companyEntries": [
             {
@@ -28660,16 +29391,23 @@ window.__RADAR_DATA__ = {
               "level": "must",
               "jdSourceType": "campus-ref",
               "detail": "【投标与支持核心】熟练编制标书技术响应表、产品选型方案与现场问题总结报告"
+            },
+            {
+              "companyId": "setfuse-xm",
+              "companyName": "厦门赛尔特电子",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【官网应用岗明确职责】承担产品应用指南、选型手册及客户技术沟通文档的建立与管理"
             }
           ]
         },
         {
           "name": "英语读写与技术交流",
           "category": "工程与软实力",
-          "count": 15,
-          "pct": 65,
+          "count": 16,
+          "pct": 67,
           "mustCount": 3,
-          "plusCount": 12,
+          "plusCount": 13,
           "companyEntries": [
             {
               "companyId": "kehua-data",
@@ -28775,6 +29513,13 @@ window.__RADAR_DATA__ = {
               "level": "plus",
               "jdSourceType": "campus-ref",
               "detail": "【国际业务加分】许继集团同步招收国际营销与国际商务支持，英文技术读写有助拓宽机会"
+            },
+            {
+              "companyId": "setfuse-xm",
+              "companyName": "厦门赛尔特电子",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【官网应用岗明确要求】英语水平良好、具备英语沟通及阅读国际标准（IEC/UL）文献能力"
             }
           ]
         },
@@ -28782,7 +29527,7 @@ window.__RADAR_DATA__ = {
           "name": "Modbus / CAN / RS485 通信",
           "category": "通信协议",
           "count": 10,
-          "pct": 43,
+          "pct": 42,
           "mustCount": 1,
           "plusCount": 9,
           "companyEntries": [
@@ -28862,7 +29607,7 @@ window.__RADAR_DATA__ = {
           "name": "中低压开关柜一次/二次回路与继保",
           "category": "基础理论",
           "count": 9,
-          "pct": 39,
+          "pct": 38,
           "mustCount": 6,
           "plusCount": 3,
           "companyEntries": [
@@ -28934,9 +29679,9 @@ window.__RADAR_DATA__ = {
         {
           "name": "低压配电与元器件选型",
           "category": "电气制图与选型",
-          "count": 7,
-          "pct": 30,
-          "mustCount": 3,
+          "count": 8,
+          "pct": 33,
+          "mustCount": 4,
           "plusCount": 4,
           "companyEntries": [
             {
@@ -28987,6 +29732,13 @@ window.__RADAR_DATA__ = {
               "level": "plus",
               "jdSourceType": "campus-ref",
               "detail": "【报价选型加分】熟悉开关柜及配套综保、互感器、避雷器等选型配套逻辑"
+            },
+            {
+              "companyId": "setfuse-xm",
+              "companyName": "厦门赛尔特电子",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【核心业务能力】熟悉直流/交流熔断器、SPD、TVS/MOV 等保护元器件额定电压、分断能力与选型匹配"
             }
           ]
         },
@@ -28994,7 +29746,7 @@ window.__RADAR_DATA__ = {
           "name": "质量工具与 8D/RCA 分析",
           "category": "工程与软实力",
           "count": 5,
-          "pct": 22,
+          "pct": 21,
           "mustCount": 1,
           "plusCount": 4,
           "companyEntries": [
@@ -29039,7 +29791,7 @@ window.__RADAR_DATA__ = {
           "name": "主流 PLC 编程（西门子/三菱等）",
           "category": "PLC与自动化",
           "count": 5,
-          "pct": 22,
+          "pct": 21,
           "mustCount": 1,
           "plusCount": 4,
           "companyEntries": [
@@ -29084,7 +29836,7 @@ window.__RADAR_DATA__ = {
           "name": "示波器与万用表实操",
           "category": "仪器测试",
           "count": 5,
-          "pct": 22,
+          "pct": 21,
           "mustCount": 0,
           "plusCount": 5,
           "companyEntries": [
@@ -29122,6 +29874,44 @@ window.__RADAR_DATA__ = {
               "level": "plus",
               "jdSourceType": "campus-ref",
               "detail": "【硬件初查加分】实验室复现客户退返终端供电/接口问题时需用万用表与示波器辅助查验"
+            }
+          ]
+        },
+        {
+          "name": "电路与模数电基础",
+          "category": "基础理论",
+          "count": 4,
+          "pct": 17,
+          "mustCount": 3,
+          "plusCount": 1,
+          "companyEntries": [
+            {
+              "companyId": "hprt-xm",
+              "companyName": "厦门汉印实业",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【工科底座】具备基础电路知识有助于理解硬件工程师给出的根因定位结论"
+            },
+            {
+              "companyId": "minghan-xm",
+              "companyName": "厦门明翰电气",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【电力系统底线】掌握三相交流电路、功率因数与保护整定基本计算逻辑"
+            },
+            {
+              "companyId": "evada-xm",
+              "companyName": "厦门爱维达电子",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【官网校招明确要求】本科电气/电子专业，熟悉模拟与数字电路基础原理"
+            },
+            {
+              "companyId": "setfuse-xm",
+              "companyName": "厦门赛尔特电子",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【官网应用岗明确要求】本科含以上，电气工程与自动化为佳，理解电子元器件机理与电路应用"
             }
           ]
         },
@@ -29164,43 +29954,12 @@ window.__RADAR_DATA__ = {
           ]
         },
         {
-          "name": "电路与模数电基础",
+          "name": "储能系统架构（BMS / PCS / EMS）",
           "category": "基础理论",
           "count": 3,
           "pct": 13,
-          "mustCount": 2,
-          "plusCount": 1,
-          "companyEntries": [
-            {
-              "companyId": "hprt-xm",
-              "companyName": "厦门汉印实业",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【工科底座】具备基础电路知识有助于理解硬件工程师给出的根因定位结论"
-            },
-            {
-              "companyId": "minghan-xm",
-              "companyName": "厦门明翰电气",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【电力系统底线】掌握三相交流电路、功率因数与保护整定基本计算逻辑"
-            },
-            {
-              "companyId": "evada-xm",
-              "companyName": "厦门爱维达电子",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【官网校招明确要求】本科电气/电子专业，熟悉模拟与数字电路基础原理"
-            }
-          ]
-        },
-        {
-          "name": "储能系统架构（BMS / PCS / EMS）",
-          "category": "基础理论",
-          "count": 2,
-          "pct": 9,
           "mustCount": 1,
-          "plusCount": 1,
+          "plusCount": 2,
           "companyEntries": [
             {
               "companyId": "hithium",
@@ -29215,6 +29974,13 @@ window.__RADAR_DATA__ = {
               "level": "plus",
               "jdSourceType": "campus-ref",
               "detail": "【方案拓展加分】了解光储一体机及数据中心备电整体架构"
+            },
+            {
+              "companyId": "setfuse-xm",
+              "companyName": "厦门赛尔特电子",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【官网市场重点】官网明确要求熟悉 EV、风电、光伏、储能及电源客户行业应用习惯"
             }
           ]
         },
@@ -29222,7 +29988,7 @@ window.__RADAR_DATA__ = {
           "name": "电力电子拓扑（整流/斩波/逆变）",
           "category": "基础理论",
           "count": 2,
-          "pct": 9,
+          "pct": 8,
           "mustCount": 1,
           "plusCount": 1,
           "companyEntries": [
@@ -29246,7 +30012,7 @@ window.__RADAR_DATA__ = {
           "name": "AutoCAD / EPLAN 电气制图",
           "category": "电气制图与选型",
           "count": 2,
-          "pct": 9,
+          "pct": 8,
           "mustCount": 1,
           "plusCount": 1,
           "companyEntries": [
@@ -29270,7 +30036,7 @@ window.__RADAR_DATA__ = {
           "name": "机械识图与气动液压基础",
           "category": "产线设备运维",
           "count": 2,
-          "pct": 9,
+          "pct": 8,
           "mustCount": 0,
           "plusCount": 2,
           "companyEntries": [
@@ -29348,7 +30114,8 @@ window.__RADAR_DATA__ = {
         "低至中等（实习期以翔安总部支持为主；正式销售工程师岗需适应区域出差）": 1,
         "正式售后/海外调试岗出差极多（含东南亚、中东、非洲等）；暑期实习须明确限定厂内": 1,
         "厂内投标与技术文件整理阶段立足厦门；工程技术支持与售后服务正式阶段需适应全国变电站/项目现场出差": 1,
-        "厂内技术支持为主，项目交付/售后可能需赴省内外变配电现场": 1
+        "厂内技术支持为主，项目交付/售后可能需赴省内外变配电现场": 1,
+        "实习期以厦门翔安总部支持为主；正式 FAE 需配合拜访重点客户与参加行业展会": 1
       },
       "shiftCounts": {
         "无倒班": 5,
@@ -29369,7 +30136,8 @@ window.__RADAR_DATA__ = {
         "常规白班双休（配合客户拜访或展会节点弹性调整）": 1,
         "总部白班为主；客户现场交付与抢修期作息不规律": 1,
         "常规常白班（现场抢修或投运关键期需配合工程工期）": 1,
-        "常白班为主": 1
+        "常白班为主": 1,
+        "周一至周五五天常白班": 1
       }
     }
   ]

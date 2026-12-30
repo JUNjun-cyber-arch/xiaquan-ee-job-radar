@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "dailyTargetCount": 2,
   "items": [
     {
@@ -144,7 +144,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-25",
-      "lastTrackedAt": "2026-12-22",
+      "lastTrackedAt": "2026-12-30",
       "focusHint": "（已前置优先补齐泉州与 PLC 样本）南安 5G 智能工厂标杆，重点核实设施运维/产线电气与 PLC 编程岗"
     },
     {
@@ -180,7 +180,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-27",
-      "lastTrackedAt": "2026-12-24",
+      "lastTrackedAt": "2026-12-30",
       "focusHint": "宁德时代与ATL合资储能/小动力电池企业，扒测试/设备/自动化岗"
     },
     {
@@ -264,7 +264,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-12-14",
-      "lastTrackedAt": "2026-12-24",
+      "lastTrackedAt": "2026-12-29",
       "focusHint": "二期启动：集美软件园三期/翔安火炬国产 PLC/HMI/SCADA 专精特新小巨人，重点扒工控调试、技术支持与产品测试"
     },
     {
@@ -288,7 +288,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-12-15",
-      "lastTrackedAt": "2026-12-25",
+      "lastTrackedAt": "2026-12-29",
       "focusHint": "二期储备：厦门本地中高压配电开关柜核心企业，横向对比 ABB/施耐德看电气设计、质量测试与技术支持"
     },
     {
@@ -360,7 +360,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-12-24",
-      "lastTrackedAt": "2026-12-24",
+      "lastTrackedAt": "2026-12-30",
       "focusHint": "候选转正：翔安火炬园国资控股上市电气龙头（300341）暨厦理联合培养基地/SST 创新联合体牵头单位，重点扒中高压绝缘试验、仿真研发与技术支持"
     },
     {
@@ -384,7 +384,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-12-25",
-      "lastTrackedAt": "2026-12-25",
+      "lastTrackedAt": "2026-12-29",
       "focusHint": "候选转正（P1）：集美软件园三期紧邻厦理国家级“小巨人”，旗下四信智慧电力专攻配网 DTU/FTU 通信与工业网关，重点扒技术支持与终端测试"
     },
     {
@@ -420,7 +420,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-12-25",
-      "lastTrackedAt": "2026-12-25",
+      "lastTrackedAt": "2026-12-29",
       "focusHint": "自主拓展：中国电气装备/许继集团旗下翔安火炬园央企中高压开关底座，重点扒工程设计、出厂调试测试与技术支持"
     },
     {
@@ -470,6 +470,18 @@
       "researchedAt": "2026-12-29",
       "lastTrackedAt": "2026-12-29",
       "focusHint": "候选转正：厦门湖里总部 A 股主板上市龙头（605365），北森门户实时 78 岗在招含 27 届助理电子/QPL/PQE/下位机测试治具/制造储备工艺岗（明文招电气工程及其自动化本科），补强硬件单板测试与智能制造工艺样本"
+    },
+    {
+      "order": 40,
+      "id": "setfuse-xm",
+      "name": "厦门赛尔特电子",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "priority": "A",
+      "status": "done",
+      "researchedAt": "2026-12-30",
+      "lastTrackedAt": "2026-12-30",
+      "focusHint": "候选转正：翔安火炬二期国家级电路保护“小巨人”（SETsafe | SETfuse），建有 CNAS / UL WTDP / TUV 授权测试中心，产品应用工程师明确电气工程与自动化本科为佳且官网明文五天制+多线班车+人才宿舍，补强安规可靠性测试与 FAE 支持样本"
     }
   ],
   "phase2Candidates": [
@@ -490,15 +502,6 @@
       "roles": ["equip-elec", "plc-debug", "fab-equip"],
       "reason": "【2026-12-25 深挖+实测｜暂列 P2-/P3 有条件观察池】泉州晋江五里园泉源路 17 号（另鲤城金上路 88 号），HJT/HBC 光伏整线小巨人，技术偏好 EPLAN+西门子/倍福+Profinet/EtherCAT；实测官网 join-us.html 与 /join-us 均 HTTP 200 但仅静态页无岗位单，contact-us.html 仅业务邮箱 sales@/services@ 及 400 6060 635。因未见 2028 届暑期与 2027 校招岗单、社招多限 3–10 年且现场交付出差强度极高，暂置观察池，待 2027 年 3–5 月晋江引才/直联确认厂内不外派再转正。",
       "clueUrl": "https://www.g-solar.com/join-us.html"
-    },
-    {
-      "id": "setfuse-xm",
-      "name": "厦门赛尔特电子股份有限公司（SETsafe | SETfuse）",
-      "city": "厦门",
-      "track": "电力电子/储能与配电",
-      "roles": ["ee-test", "tech-support"],
-      "reason": "【2026-12-25 联网发掘+实测】总部位于厦门翔安，专注光伏逆变器、储能系统、EV 充电与数据中心用电路安全保护元器件与模组，自建 CNAS/WTDP/CTF 实验中心并参编国标；实测官网 Job-and-Requirements.html（HTTP 200），配多线免费班车与人才宿舍，适合补强安规可靠性测试与 FAE 支持样本。",
-      "clueUrl": "https://www.setsafe.cn/Career-Opportunities/Job-and-Requirements.html"
     },
     {
       "id": "jiadeli-qz",
@@ -571,6 +574,24 @@
       "roles": ["equip-elec", "ee-test", "fab-equip"],
       "reason": "【2026-12-29 联网发掘+实测】A 股创业板上市（300632），位于厦门翔安区民安大道光莆产业园；业务涵盖光电传感器封测、LED 照明及「储充项目中心」光储充/充电桩/能碳管理；实测官网 Jo_index_gci_32.html（HTTP 200）列有研发中心「电源工程师」「嵌入式硬件工程师 IOT」、传感器封测事业部「设备工程师（ME）」「QE 工程师」及储充项目中心架构，后续须复核 2027 刷新批次。",
       "clueUrl": "https://www.goproled.com/Jo_index_gci_32.html"
+    },
+    {
+      "id": "taihang-xm",
+      "name": "厦门大恒科技有限公司",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "roles": ["ee-test", "equip-elec", "tech-support"],
+      "reason": "【2026-12-30 联网发掘+实测】位于厦门市火炬高新区（翔安）产业区同龙二路 573 号，主营大恒防雷（SPD 浪涌保护器）、大恒电器、大恒仪器与大恒电工，自建 CNAS 及 ILAC 互认实验室（雷电冲击 260kA / SPD 安全 / 电磁兼容 / 环境实验室）；实测官网招聘页（HTTP 200）挂牌厦门「储备干部（10人·4–7K·应届毕业生也可·5天8小时制·五险一金·工作餐）」「硬件工程师（电力参数测量/模拟电路/PCB/单片机）」「技术支持（本科·售前方案）」，适合补强防雷电工仪器与 EMC 实验样本。",
+      "clueUrl": "https://www.taihang.cc/Job/index/classid/74.html"
+    },
+    {
+      "id": "iotcomm-xm",
+      "name": "厦门市智联信通物联网科技有限公司",
+      "city": "厦门",
+      "track": "高端装备与智能制造",
+      "roles": ["equip-elec", "ee-test", "tech-support"],
+      "reason": "【2026-12-30 联网发掘+实测】位于厦门市同安区同集北路 188 号智联信通科技园，国家级高新技术企业暨科技小巨人领军企业，主营智慧照明单灯控制器（漏电监测/调光/自动断电）、5G 智慧路灯杆、物联网网关与照明云平台，2026-11 落地厦门海天码头及翔安新机场照明项目；实测官网招贤纳士页 /outlets（HTTP 200）在线，适合作为同安区电力物联网智能控制终端延伸标的。",
+      "clueUrl": "https://www.iotcomm.com.cn/outlets"
     }
   ]
 }

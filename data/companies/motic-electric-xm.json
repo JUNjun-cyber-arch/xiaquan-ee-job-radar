@@ -14,14 +14,19 @@
     "固态变压器（SST）高频高压绝缘关键技术研发（厦门市 SST 创新联合体牵头单位）"
   ],
   "researchedAt": "2026-12-24",
-  "lastTrackedAt": "2026-12-24",
+  "lastTrackedAt": "2026-12-30",
   "recruitStatus2027": "watch",
-  "trackingNote": "2026-12-24 首次建档巡检：官网招聘信息页 JobsInfo/ 当前显示“暂无招聘”，CandidatesGuide/ 明确投递邮箱 recruit@motic-electric.com 与三路班车/免费工作餐；暂未见面向 2028 届的 2027 暑期专项公告，2027 春季可依托厦理联合培养基地/SST 创新联合体线索及直投邮箱沟通。",
+  "trackingNote": "2026-12-30 二轮巡检：实测官网 JobsInfo/、CandidatesGuide/、TalentConcept/ 均 HTTP 200，JobsInfo/ 仍显示「暂无招聘」；联网核查第三方高校线索显示 2027 届秋招曾赴福州大学办“青蓝计划”宣讲及参与厦理电气与智能学院秋季专场，当前处于冬春交替空窗期，维持 watch / negotiable / spring-main，2027 年 3–4 月借厦理联合培养基地/SST 联合体线索直投 recruit@motic-electric.com。",
   "trackingLogs": [
     {
       "date": "2026-12-24",
       "status": "watch",
       "summary": "候选池转正入库 #30。实测 motic-electric.com/About/、TalentConcept/、JobsInfo/、CandidatesGuide/、Contact/ 均 HTTP 200；JobsInfo/ 当前显示暂无公开在招职位，后续盯紧 2027 春招宣讲与猎聘/BOSS 直聘岗位释放。"
+    },
+    {
+      "date": "2026-12-30",
+      "status": "watch",
+      "summary": "二轮巡检实测 motic-electric.com/JobsInfo/、CandidatesGuide/ 与 TalentConcept/ 均 HTTP 200，JobsInfo/ 仍显示「暂无招聘」；联网核查确认 2027 届秋招曾赴福州大学宣讲及参与厦理电气与智能学院秋季专场（电气/工艺/设备/质量），目前未见 2028 届 8 周暑期专项公告，状态维持 watch，待 2027 年 3–4 月春招复查。"
     }
   ],
   "internshipProfile": {
@@ -282,22 +287,22 @@
       "lead": null
     },
     {
-      "label": "麦克奥迪（厦门）电气官网人才理念（motic-electric.com/TalentConcept，含三通道发展、免费工作餐/通勤车/宿舍、双薪与落户）",
-      "date": "2026-12-24",
+      "label": "麦克奥迪（厦门）电气官网人才理念（motic-electric.com/TalentConcept，2026-12-30 HTTP 200，含三通道发展与免费餐车）",
+      "date": "2026-12-30",
       "sourceKind": "official-portal",
       "url": "https://www.motic-electric.com/TalentConcept/",
       "lead": null
     },
     {
-      "label": "麦克奥迪（厦门）电气官网招聘信息页（motic-electric.com/JobsInfo，2026-12-24 实测 HTTP 200，当前显示“暂无招聘”）",
-      "date": "2026-12-24",
+      "label": "麦克奥迪（厦门）电气官网招聘信息页（motic-electric.com/JobsInfo，2026-12-30 实测 HTTP 200，当前仍显示“暂无招聘”）",
+      "date": "2026-12-30",
       "sourceKind": "official-portal",
       "url": "https://www.motic-electric.com/JobsInfo/",
       "lead": null
     },
     {
-      "label": "麦克奥迪（厦门）电气官网应聘指南（motic-electric.com/CandidatesGuide，含 recruit@motic-electric.com 与三路班车/加班车信息）",
-      "date": "2026-12-24",
+      "label": "麦克奥迪（厦门）电气官网应聘指南（motic-electric.com/CandidatesGuide，2026-12-30 HTTP 200，含 recruit@motic-electric.com 与三路班车）",
+      "date": "2026-12-30",
       "sourceKind": "official-portal",
       "url": "https://www.motic-electric.com/CandidatesGuide/",
       "lead": null

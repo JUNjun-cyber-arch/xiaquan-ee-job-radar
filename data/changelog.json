@@ -225,5 +225,16 @@
     "updatedCompanies": ["intretech", "minghan-xm", "ttm-quanzhou", "fara-electronics", "tianma-xiamen", "uscxm", "evada-xm"],
     "headline": "转正「立达信物联（#39 · 厦门主板 IoT 与智造龙头）」× 巡检三重点（盈趣 / 明翰 / 铁拓）兼落地法拉等四企互补巡检",
     "keyTakeaway": "全库推进至 39 企并补充 2 家厦门 A 股候选（思泰克智能 301568 / 光莆电子 300632，候选池共 11 家）：① 转正 #39 立达信物联（605365，厦门湖里总部），实测北森接口实时 78 岗在招，含 2027 届助理电子（2岗）/助理QPL（2岗）/助理PQE/助理下位机（测试治具 C#/C）/制造储备工艺（明确招电气工程及其自动化本科），标 negotiable + spring-main + open-campus；② 今日桌面二轮巡检盈趣科技（UHRM 接口实测校招 type=2 为 0 岗、社招 type=1 在招 91 岗含攸信电控调试/助理）、明翰电气（维持 2025-06-10 批次 6 岗）、铁拓机械（HTTP 页在招 2026-07-13 研发三部电气工程师与客服售后，https 仍报 SSL EOF 故保留 unverified-lead），三企高校来源均实测 HTTP 200；③ 同步落地 12-28 互补巡检 4 企（法拉电子/天马微电子/联芯维持 open-campus，爱维达调为 watch），全库除九牧外已全面推进至 12-28/29 最新巡检。"
+  },
+  {
+    "day": 24,
+    "date": "2026-12-30",
+    "batchId": "day-24",
+    "taskType": "mixed",
+    "reportFile": "daily-2026-12-30-day-24.md",
+    "addedCompanies": ["setfuse-xm"],
+    "updatedCompanies": ["jomoo", "xiamen-ampace", "motic-electric-xm", "haiwell-xm", "huadian-xm", "xuji-xiamen", "fourfaith-xm"],
+    "headline": "破 40 企里程碑：转正「厦门赛尔特电子（#40 · 翔安电路保护小巨人）」× 巡检三重点（九牧 / 新能安 / 麦克奥迪）兼收口 12-29 晚四企互补巡检",
+    "keyTakeaway": "全库正式突破 40 企（40/40）并补充 2 家厦门实测 https:// 候选（大恒科技 / 智联信通，候选池共 12 家）：① 候选转正 #40 厦门赛尔特电子（SETsafe | SETfuse，翔安火炬二期国家级小巨人），自建 CNAS / UL WTDP / TUV 授权实验中心，官网产品应用工程师明确电气工程与自动化本科为佳且明文周一至周五五天制+多线班车+人才宿舍，标 negotiable + spring-main + watch；② 清零历史最久未巡检遗留九牧集团（Playwright 实测 Moka 2027 校招站 30 岗在线、实习筛选 0 结果，新捕获 11-13「硬件研发百川生（电子/电气/自动化本科）」、11-18「生产技术百川生（工业机器人联调与设备电气接线）」及 12-01「售前技术支持百川生」，原 4 条高校来源 GET 均 HTTP 200）；③ 复查厦门新能安（Dayee 校招增至 43 岗且昨日刚刷新硬件开发工程师，实习专区仍 0 岗）与麦克奥迪电气（官网仍显示暂无招聘，确认 2027 秋招曾赴福大与厦理电气学院专场）；④ 同步校验并收口 12-29 晚四企互补巡检（海为科技 / 华电开关 / 许继厦门 / 四信），全库 40 企最新巡检全部收口至最近一周内。"
   }
 ]

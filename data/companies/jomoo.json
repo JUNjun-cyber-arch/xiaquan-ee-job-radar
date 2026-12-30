@@ -15,14 +15,19 @@
     "智牧机器人与智能硬件电控平台"
   ],
   "researchedAt": "2026-11-25",
-  "lastTrackedAt": "2026-12-22",
+  "lastTrackedAt": "2026-12-30",
   "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-22 巡检：2027 届「百川生」校招在招，公开线索以销售/区域管培为主，未见南安电气设计/生产技术方向 2027 届新公告及面向 2028 届的 2027 暑期独立 JD；long-or-senior / autumn-watch 维持，2027 年 3–4 月春招季复查制造类岗位。",
+  "trackingNote": "2026-12-30 二轮巡检：实测 Moka 2027 届校招官方门户（142937）当前实时在招 30 岗（均属全职百川生，筛选「实习」为 0 结果），已明确覆盖「生产技术百川生」（11-18，含工业机器人产线联调与设备电气装配接线）、「硬件研发百川生」（11-13，明确招电子/电气/自动化本科，AD/示波器/模数电）及「售前技术支持百川生」（12-01，会 CAD 更佳）；原 4 条高校来源标准 GET 均 HTTP 200，暂未见 2028 届 8 周暑期专项，维持 long-or-senior / autumn-watch。",
   "trackingLogs": [
     {
       "date": "2026-12-22",
       "status": "open-campus",
       "summary": "2027 届百川生校招在招（公开线索以销售管培为主，培训地厦门总部）；来源 HEAD 检查 NCSS 电气设计百川生页 200，厦大嘉庚两页 403、东华大学 2027 届全球校招页超时，均待浏览器复查，未直接标失效。"
+    },
+    {
+      "date": "2026-12-30",
+      "status": "open-campus",
+      "summary": "二轮巡检 Playwright 实测 Moka 官方 2027 校招站（142937）实时在招 30 岗（「实习」筛选 0 结果）：新增捕获 11-18「生产技术百川生」（五金事业部，机器人联调与设备电气接线）、11-13「硬件研发百川生」（创新研发中心，电子/电气/自动化本科）及 12-01「售前技术支持百川生」；同步标准 GET 复核 NCSS、厦大嘉庚两页及东华大学页全部 HTTP 200，已将 Moka 门户正式写入 sources。"
     }
   ],
   "internshipProfile": {
@@ -258,29 +263,36 @@
   },
   "sources": [
     {
-      "label": "国家大学生就业服务平台（NCSS）：九牧厨卫「电气设计百川生」南安校招岗位职责与薪资要求（ncss.cn）",
-      "date": "2026-11-25",
+      "label": "九牧集团官方 Moka 2027 届校园招聘门户（app.mokahr.com/campus-recruitment/jomoo/142937，2026-12-30 实测 30 岗全职在招，实习筛选 0 岗）",
+      "date": "2026-12-30",
+      "sourceKind": "official-portal",
+      "url": "https://app.mokahr.com/campus-recruitment/jomoo/142937#/jobs",
+      "lead": null
+    },
+    {
+      "label": "国家大学生就业服务平台（NCSS）：九牧厨卫「电气设计百川生」南安校招岗位职责与薪资要求（ncss.cn，2026-12-30 GET HTTP 200）",
+      "date": "2026-12-30",
       "sourceKind": "campus-notice",
       "url": "https://www.ncss.cn/student/jobs/9GJTZH8W5mrCr4J7qu83Uo/detail.html",
       "lead": null
     },
     {
-      "label": "厦大嘉庚学院就业网：九牧集团 2026 校招岗位、南安公寓与厦泉南安周末班车说明（career.xujc.com）",
-      "date": "2026-11-25",
+      "label": "厦大嘉庚学院就业网：九牧集团 2026 校招岗位、南安公寓与厦泉南安周末班车说明（career.xujc.com，2026-12-30 GET HTTP 200）",
+      "date": "2026-12-30",
       "sourceKind": "campus-notice",
       "url": "https://career.xujc.com/2025/0905/c3959a161608/page.htm",
       "lead": null
     },
     {
-      "label": "厦大嘉庚学院就业网：九牧集团春招制造类「生产技术（电子/电气/机械/工艺）」岗位目录（career.xujc.com）",
-      "date": "2026-11-25",
+      "label": "厦大嘉庚学院就业网：九牧集团春招制造类「生产技术（电子/电气/机械/工艺）」岗位目录（career.xujc.com，2026-12-30 GET HTTP 200）",
+      "date": "2026-12-30",
       "sourceKind": "campus-notice",
       "url": "https://career.xujc.com/2025/0314/c3959a158688/page.htm",
       "lead": null
     },
     {
-      "label": "东华大学就业网：九牧集团 2027 届全球校园招聘公告及 Moka 网申入口（ejob.dhu.edu.cn）",
-      "date": "2026-11-25",
+      "label": "东华大学就业网：九牧集团 2027 届全球校园招聘公告及 Moka 网申入口（ejob.dhu.edu.cn，2026-12-30 GET HTTP 200）",
+      "date": "2026-12-30",
       "sourceKind": "campus-notice",
       "url": "https://ejob.dhu.edu.cn/pros_wjdc/s/cms/DongHua/single/2026/09/29/26092916002192136603",
       "lead": null

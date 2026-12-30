@@ -15,14 +15,19 @@
     "高压 GIS 预制舱、配网自动化及 iEDS 智能专家诊断系统（服务电网、储能、风电、算力中心等场景）"
   ],
   "researchedAt": "2026-12-15",
-  "lastTrackedAt": "2026-12-25",
+  "lastTrackedAt": "2026-12-29",
   "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-25 首次巡检：官网招聘页（job.html 第 1–4 页共 27 岗，最新 2026-12-01）与新闻页（11-27）均无更新，仍为 27 届 9 类校招（含技术储备工程师 20 人）及社招；暂未见 2028 届 2027 暑期/日常实习独立岗位，2027 年 4–5 月可直投 recruitment@huadianswg.cn 协商。",
+  "trackingNote": "2026-12-29 二轮巡检：官网招聘页 /cn/talent/recruitment/job.html 第 1–4 页仍共 27 岗、最新发布 2026-12-01，其中 10 行为 27 届应届生校招（技术储备工程师 20 人等，上轮记 9 类、口径待核），无 2028 届 2027 暑期/日常实习岗，维持 open-campus，2027 年 4–5 月可直投 recruitment@huadianswg.cn 协商。",
   "trackingLogs": [
     {
       "date": "2026-12-25",
       "status": "open-campus",
       "summary": "完成首轮动态巡检，补齐此前未巡检空缺。实测 huadianswg.com/cn/talent/recruitment/job.html（p1–p4）、news/923.html 与 job/105.html 均 HTTP 200；在招列表仍维持 2026-12-01 批次（9 个 27 届校招岗 + 18 个社招岗），未见 2028 届暑期或日常实习专批，建议 2027-04 上旬再查官网及 Boss 直聘/实习僧。"
+    },
+    {
+      "date": "2026-12-29",
+      "status": "open-campus",
+      "summary": "二轮复查 huadianswg.com/cn/talent/recruitment/job.html 第 1–4 页均 HTTP 200，共 27 岗且最新仍为 2026-12-01，27 届校招 10 行在招，未见暑期实习新岗；厦理工就业网未见华电专场（仅查列表第 1 页），第三方线索保持 unverified-lead，维持 open-campus。"
     }
   ],
   "internshipProfile": {
@@ -289,42 +294,42 @@
   "sources": [
     {
       "label": "厦门华电开关官网 2027 届校园招聘启动公告（huadianswg.com/cn/news/923.html，2026-09-08 发布，含四大职类、六险一金/人才公寓/免费工作餐与 0592-5798635）",
-      "date": "2026-12-15",
+      "date": "2026-12-29",
       "sourceKind": "campus-notice",
       "url": "https://www.huadianswg.com/cn/news/923.html",
       "lead": null
     },
     {
       "label": "厦门华电开关官网招聘信息汇总页（huadianswg.com/cn/talent/recruitment/job.html，2026-12-01 更新，含校招与社招全部在招列表）",
-      "date": "2026-12-15",
+      "date": "2026-12-29",
       "sourceKind": "official-portal",
       "url": "https://www.huadianswg.com/cn/talent/recruitment/job.html",
       "lead": null
     },
     {
       "label": "厦门华电开关官网「校招 | 技术储备工程师（27届应届生）」JD（job/105.html，总经办直属 20 人、6–12 月跨部门轮岗与 CAD/CAE/样机测试职责）",
-      "date": "2026-12-15",
+      "date": "2026-12-29",
       "sourceKind": "campus-notice",
       "url": "https://www.huadianswg.com/cn/talent/recruitment/job/105.html",
       "lead": null
     },
     {
       "label": "厦门华电开关官网「校招 | 过程质量工程师（27届应届生）」JD（job/113.html，含海外项目 FAT 跟踪与 S9 漏气/绝缘击穿/拒分控制）",
-      "date": "2026-12-15",
+      "date": "2026-12-29",
       "sourceKind": "campus-notice",
       "url": "https://www.huadianswg.com/cn/talent/recruitment/job/113.html",
       "lead": null
     },
     {
       "label": "厦门华电开关官网「校招 | 海外支持工程师（27届应届生）」JD（job/110.html，含 PLM 问题跟踪、指导书制作与国内外现场指导）",
-      "date": "2026-12-15",
+      "date": "2026-12-29",
       "sourceKind": "campus-notice",
       "url": "https://www.huadianswg.com/cn/talent/recruitment/job/110.html",
       "lead": null
     },
     {
       "label": "厦门华电开关官网公司介绍（huadianswg.com/cn/aboutus.html，含国家级专精特新“小巨人”、三大基地、405 件专利与 5%+ 研发投入）",
-      "date": "2026-12-15",
+      "date": "2026-12-29",
       "sourceKind": "official-portal",
       "url": "https://www.huadianswg.com/cn/aboutus.html",
       "lead": null

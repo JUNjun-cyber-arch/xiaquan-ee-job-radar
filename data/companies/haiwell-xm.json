@@ -15,14 +15,19 @@
     "Haiwell Cloud SCADA 免费云组态软件、海为云平台与工业物联网整体解决方案"
   ],
   "researchedAt": "2026-12-14",
-  "lastTrackedAt": "2026-12-24",
+  "lastTrackedAt": "2026-12-29",
   "recruitStatus2027": "watch",
-  "trackingNote": "2026-12-24 巡检：官网招贤纳士第 1–2 页 HTTP 200，页内 19 个岗位发布时间仍为 2020-10 至 2022-03（属静态常年展位，含测试工程师、硬件开发、区域技术、STM32、生产储备干部），未见 2027 暑期独立简章；negotiable / rolling 维持，2027 年 3–5 月携海为 PLC/SCADA 仿真作品直联集美总部。",
+  "trackingNote": "2026-12-29 二轮巡检：官网 haiwell.com/job/ 第 1–2 页仍共 19 岗（发布时间 2020-10-21 至 2022-03-30 静态常年展位，含测试/硬件/区域技术/STM32/生产储备干部），无 2027 暑期/2028 届实习或校招字样，维持 watch / negotiable / rolling，2027 年 3–5 月携海为 PLC/SCADA 仿真作品直联集美总部。",
   "trackingLogs": [
     {
       "date": "2026-12-24",
       "status": "watch",
       "summary": "核查 haiwell.com/job/ 第 1–2 页、about 及企业简介页均 HTTP 200；官网招聘列表未见 2026/2027 年新批次公告。翔安/海沧/集美人才网根站可达，原搜索查询路径返回 404，故第三方线索保持 unverified-lead 不伪造链接。"
+    },
+    {
+      "date": "2026-12-29",
+      "status": "watch",
+      "summary": "二轮复查 haiwell.com/job/ 第 1–2 页均 HTTP 200，19 岗与发布日期同 12-24 无变化，未见 2028 届暑期实习或校招新公告；厦理工就业网校招列表第 1 页未见海为专场，第三方线索保持 unverified-lead，状态维持 watch。"
     }
   ],
   "internshipProfile": {
@@ -289,28 +294,28 @@
   "sources": [
     {
       "label": "厦门海为科技官网招贤纳士第 1 页（haiwell.com/job/，2026-12-24 实测 HTTP 200，含测试/硬件/区域技术岗及专线 0592-2230312 转 830）",
-      "date": "2026-12-24",
+      "date": "2026-12-29",
       "sourceKind": "official-portal",
       "url": "https://haiwell.com/job/",
       "lead": null
     },
     {
       "label": "厦门海为科技官网招贤纳士第 2 页（haiwell.com/job/index.php?class1=36&page=2，含 EMC/开关电源要求、5 天 8 小时 8:30–17:15 公示及岛内免费班车）",
-      "date": "2026-12-14",
+      "date": "2026-12-29",
       "sourceKind": "official-portal",
       "url": "https://haiwell.com/job/index.php?class1=36&page=2",
       "lead": null
     },
     {
       "label": "厦门海为科技官网关于海为（haiwell.com/haiwell1/show.php?id=610，含 2026 国家级专精特新“小巨人”、2025 厦门市未来产业骨干企业与 50%+ 研发占比）",
-      "date": "2026-12-14",
+      "date": "2026-12-29",
       "sourceKind": "official-portal",
       "url": "https://haiwell.com/haiwell1/show.php?id=610",
       "lead": null
     },
     {
       "label": "厦门海为科技官网联系我们（haiwell.com/about/show.php?id=1，含集美软件园三期 C03 栋总部、翔安火炬产业区制造中心及周六技术值班公示）",
-      "date": "2026-12-14",
+      "date": "2026-12-29",
       "sourceKind": "official-portal",
       "url": "https://haiwell.com/about/show.php?id=1",
       "lead": null

@@ -14,14 +14,19 @@
     "智慧水利、智慧消防、智慧水务及工业物联网一站式通信与数据采集解决方案"
   ],
   "researchedAt": "2026-12-25",
-  "lastTrackedAt": "2026-12-25",
+  "lastTrackedAt": "2026-12-29",
   "recruitStatus2027": "watch",
-  "trackingNote": "2026-12-25 候选转正入库 #32（P1 高优）：实测官网 fourfaith.cn、/about.html 与 /joinus.html 均 HTTP 200；/joinus.html 当前仅挂牌社招（Java/招投标/渠道/售前专家，邮箱 sxsz@four-faith.com），未见 2028 届 2027 暑期专项及明确的 2027 届官方校招公告（Hotjob 未核验为官方 2027 入口）。因紧邻厦理（集美软三零搬迁通勤）且“四信智慧电力”贴合技术支持与终端测试，建议 2027 年 3–5 月定向直联“四信智慧电力/四信通信”HR 摸底。",
+  "trackingNote": "2026-12-29 二轮巡检：官网 fourfaith.cn/joinus.html 仍仅 4 个社招岗（java 中级工程师/招投标专员/渠道经理/售前解决方案专家），无 2028 届暑期实习及 2027 届校招字样，维持 watch，建议 2027 年 3–5 月定向直联四信智慧电力/四信通信 HR 摸底。",
   "trackingLogs": [
     {
       "date": "2026-12-25",
       "status": "watch",
       "summary": "候选深挖转正入库 #32（P1）：实测 fourfaith.cn/about.html 与 /joinus.html 均 HTTP 200（当前挂牌社招，公开邮箱 sxsz@four-faith.com）；厘清集团母公司、四信通信与四信智慧电力三主体边界，未见 2028 届暑期公告，排除 Hotjob 未核验线索。"
+    },
+    {
+      "date": "2026-12-29",
+      "status": "watch",
+      "summary": "二轮复查 fourfaith.cn 与 /joinus.html 均 HTTP 200，仍仅 4 个社招岗，未见暑期实习或校招公告；厦理工/厦大就业网未找到四信专场直达页，历史线索保持 unverified-lead，状态维持 watch。"
     }
   ],
   "internshipProfile": {
@@ -257,21 +262,21 @@
   "sources": [
     {
       "label": "四信集团官方网站首页（fourfaith.cn，2026-12-25 实测 HTTP 200，含通信/电力/工业产品线与事业集群架构）",
-      "date": "2026-12-25",
+      "date": "2026-12-29",
       "sourceKind": "official-portal",
       "url": "https://www.fourfaith.cn/",
       "lead": null
     },
     {
       "label": "四信集团官网集团介绍（fourfaith.cn/about.html，2026-12-25 实测 HTTP 200，含 2008 年成立、国家级专精特新小巨人、单项冠军、60% 研发与技术工程人员占比及 700+ 项专利）",
-      "date": "2026-12-25",
+      "date": "2026-12-29",
       "sourceKind": "official-portal",
       "url": "https://www.fourfaith.cn/about.html",
       "lead": null
     },
     {
       "label": "四信集团官网加入我们（fourfaith.cn/joinus.html，2026-12-25 实测 HTTP 200，含在招社招岗示例及官方招聘邮箱 sxsz@four-faith.com）",
-      "date": "2026-12-25",
+      "date": "2026-12-29",
       "sourceKind": "official-portal",
       "url": "https://www.fourfaith.cn/joinus.html",
       "lead": null
