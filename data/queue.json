@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "dailyTargetCount": 2,
   "items": [
     {
@@ -192,7 +192,7 @@
       "priority": "B",
       "status": "done",
       "researchedAt": "2026-11-27",
-      "lastTrackedAt": "2026-12-25",
+      "lastTrackedAt": "2026-12-30",
       "focusHint": "集美新能源整车，扒三电测试/整车电气与售后技术支持"
     },
     {
@@ -204,7 +204,7 @@
       "priority": "B",
       "status": "done",
       "researchedAt": "2026-11-28",
-      "lastTrackedAt": "2026-12-25",
+      "lastTrackedAt": "2026-12-30",
       "focusHint": "集美上市制造企业，扒自动化设备电气与测试工程岗"
     },
     {
@@ -216,7 +216,7 @@
       "priority": "B",
       "status": "done",
       "researchedAt": "2026-11-28",
-      "lastTrackedAt": "2026-12-25",
+      "lastTrackedAt": "2026-12-30",
       "focusHint": "翔安大型电子制造厂，扒测试工程与产线自动化设备岗"
     },
     {
@@ -252,7 +252,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-12-14",
-      "lastTrackedAt": "2026-12-24",
+      "lastTrackedAt": "2026-12-31",
       "focusHint": "二期启动：泉州台商区成套智能装备单项冠军，重点扒 EPLAN/西门子博途电气设计、PLC 厂内联调与售后技术支持"
     },
     {
@@ -276,7 +276,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-12-15",
-      "lastTrackedAt": "2026-12-25",
+      "lastTrackedAt": "2026-12-31",
       "focusHint": "二期储备：晋江/泉州连续高速自动化产线规模大，重点查产线设备维护与 PLC 电气控制及高校实训合作"
     },
     {
@@ -300,7 +300,7 @@
       "priority": "B",
       "status": "done",
       "researchedAt": "2026-12-16",
-      "lastTrackedAt": "2026-12-25",
+      "lastTrackedAt": "2026-12-30",
       "focusHint": "二期储备：厦门理工电气与智能制造专场合作硬件企业，重点查电气测试与技术支持实习入口"
     },
     {
@@ -372,7 +372,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-12-25",
-      "lastTrackedAt": "2026-12-25",
+      "lastTrackedAt": "2026-12-31",
       "focusHint": "候选转正（P1）：同安 A 股上市装备龙头（301028，2026-01 更名鼎熔岩），同翔新基地 2026 年中竣工验收，重点扒设备工程、永磁变频电控与售前应用"
     },
     {
@@ -482,6 +482,18 @@
       "researchedAt": "2026-12-30",
       "lastTrackedAt": "2026-12-30",
       "focusHint": "候选转正：翔安火炬二期国家级电路保护“小巨人”（SETsafe | SETfuse），建有 CNAS / UL WTDP / TUV 授权测试中心，产品应用工程师明确电气工程与自动化本科为佳且官网明文五天制+多线班车+人才宿舍，补强安规可靠性测试与 FAE 支持样本"
+    },
+    {
+      "order": 41,
+      "id": "taihang-xm",
+      "name": "厦门大恒科技",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "priority": "A",
+      "status": "done",
+      "researchedAt": "2026-12-31",
+      "lastTrackedAt": "2026-12-31",
+      "focusHint": "候选转正：翔安火炬园防雷与低压电器小巨人（CNAS/ILAC 1000+㎡ 雷电冲击 260kA / SPD 安全 / EMC 实验室，教育部卓越工程师实施企业及福大电气基地），官网在招储备干部（10人·5天8小时·应届生也可）、硬件工程师与技术支持"
     }
   ],
   "phase2Candidates": [
@@ -576,15 +588,6 @@
       "clueUrl": "https://www.goproled.com/Jo_index_gci_32.html"
     },
     {
-      "id": "taihang-xm",
-      "name": "厦门大恒科技有限公司",
-      "city": "厦门",
-      "track": "电力电子/储能与配电",
-      "roles": ["ee-test", "equip-elec", "tech-support"],
-      "reason": "【2026-12-30 联网发掘+实测】位于厦门市火炬高新区（翔安）产业区同龙二路 573 号，主营大恒防雷（SPD 浪涌保护器）、大恒电器、大恒仪器与大恒电工，自建 CNAS 及 ILAC 互认实验室（雷电冲击 260kA / SPD 安全 / 电磁兼容 / 环境实验室）；实测官网招聘页（HTTP 200）挂牌厦门「储备干部（10人·4–7K·应届毕业生也可·5天8小时制·五险一金·工作餐）」「硬件工程师（电力参数测量/模拟电路/PCB/单片机）」「技术支持（本科·售前方案）」，适合补强防雷电工仪器与 EMC 实验样本。",
-      "clueUrl": "https://www.taihang.cc/Job/index/classid/74.html"
-    },
-    {
       "id": "iotcomm-xm",
       "name": "厦门市智联信通物联网科技有限公司",
       "city": "厦门",
@@ -592,6 +595,33 @@
       "roles": ["equip-elec", "ee-test", "tech-support"],
       "reason": "【2026-12-30 联网发掘+实测】位于厦门市同安区同集北路 188 号智联信通科技园，国家级高新技术企业暨科技小巨人领军企业，主营智慧照明单灯控制器（漏电监测/调光/自动断电）、5G 智慧路灯杆、物联网网关与照明云平台，2026-11 落地厦门海天码头及翔安新机场照明项目；实测官网招贤纳士页 /outlets（HTTP 200）在线，适合作为同安区电力物联网智能控制终端延伸标的。",
       "clueUrl": "https://www.iotcomm.com.cn/outlets"
+    },
+    {
+      "id": "leelen-xm",
+      "name": "厦门立林科技有限公司（立林智能）",
+      "city": "厦门",
+      "track": "高端装备与智能制造",
+      "roles": ["ee-test", "equip-elec", "tech-support"],
+      "reason": "【2026-12-31 联网发掘+实测】位于厦门市集美区铁山路立林大厦（紧邻厦门理工学院），员工约 2000 人/研发超 500 人，主营楼寓对讲、智慧家庭与智能电控面板/智能配电控制；实测官网 join、join/talents 与 join/welfare 均 HTTP 200（明文提供免费自助工作餐、酒店式员工公寓、三高企业人才住房、自有班车及年底双薪），且设面向应届本科的“星计划”研究院招聘通道。",
+      "clueUrl": "https://www.leelen.com/join"
+    },
+    {
+      "id": "qlled-xm",
+      "name": "厦门强力巨彩光电科技有限公司",
+      "city": "厦门",
+      "track": "半导体/光电与精密制造",
+      "roles": ["ee-test", "equip-elec", "fab-equip"],
+      "reason": "【2026-12-31 联网发掘+实测】位于厦门火炬高新区（翔安）产业区，全球知名 LED 显示屏制造龙头；实测官网 join/ 页（HTTP 200）直接跳转 Moka 官方招聘门户（qljc/146374），公开资料显示其研发与智造体系常年招收电子/电气本科“产品研发管培生（硬件驱动/电源电路方向）”与“检测管培生”，适合作为翔安区光电显示硬件测试与电源驱动扩展样本。",
+      "clueUrl": "https://www.qlled.com/join/"
+    },
+    {
+      "id": "sincetech-qz",
+      "name": "信泰（福建）科技有限公司",
+      "city": "泉州",
+      "track": "高端装备与智能制造",
+      "roles": ["fab-equip", "plc-debug", "equip-elec"],
+      "reason": "【2026-12-31 联网发掘+实测】位于泉州市晋江市裕源路 10 号五里总部，推进工业 4.0 智能制造、物联网与自动化装备研发；实测官网 join-us（HTTP 200）列明社会招聘、校园招聘及内推通道（hr.zhaopin@sincetech.com.cn），常年招募设备自动化与电气自动化维护技术人才，适合补充泉州晋江智能产线电气运维样本。",
+      "clueUrl": "https://www.sincetech.com/join-us"
     }
   ]
 }

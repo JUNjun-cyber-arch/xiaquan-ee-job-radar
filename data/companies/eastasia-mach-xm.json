@@ -15,14 +15,19 @@
     "空压机永磁同步电机驱动、变频控制柜与新基地高自动化加工/装配/台架测试产线"
   ],
   "researchedAt": "2026-12-25",
-  "lastTrackedAt": "2026-12-25",
+  "lastTrackedAt": "2026-12-31",
   "recruitStatus2027": "watch",
-  "trackingNote": "2026-12-25 候选转正入库 #31（P1 优先）：实测官网 jaguar-compressor.com 及 /recruit、/recruit/41、/contact 均 HTTP 200。当前 /recruit/41 校园招聘页暂空，/recruit 社会招聘挂牌设备主管（本科机电/电气 9–15K）、IE 工程师（7–12K）、真空研发、售前应用（8–15K）等且多岗明文“优秀应届毕业生亦可”；未见 2028 届 2027 暑期专项，建议 2027 年 3–5 月结合新基地投产窗口在厦理春招双选会及 BOSS/猎聘主动直联（同时搜“鼎熔岩/东亚机械/捷豹空压机”）。",
+  "trackingNote": "2026-12-31 年末二轮巡检：实测官网 /recruit 与 /recruit/41 均 HTTP 200。社招页仍持续在招设备主管（本科机电/电气 9–15K）、IE 工程师（7–12K，优秀应届亦可）、真空方向/售前应用/螺杆机结构等 7 类岗位（多岗明文欢迎优秀应届毕业生），校园招聘页 /recruit/41 仍为空表，暂未释放 2028 届暑期专项；2027 年 3 月初复查春招与同翔新基地放岗。",
   "trackingLogs": [
     {
       "date": "2026-12-25",
       "status": "watch",
       "summary": "候选深挖转正入库 #31（P1）：实测 jaguar-compressor.com/recruit（社招在招设备主管/IE/研发/售前，多岗欢迎优秀应届生）与 /recruit/41（校招页空表）均 HTTP 200；核实 2026-01-26 更名为厦门鼎熔岩科技股份有限公司且同翔高新城新基地 2026 年中竣工验收，暂未见 2028 届暑期公告。"
+    },
+    {
+      "date": "2026-12-31",
+      "status": "watch",
+      "summary": "跨年二轮巡检：实测 jaguar-compressor.com/recruit 与 /recruit/41 均 HTTP 200，年末未下线且维持 7 类在招岗位（设备主管 2 人/IE 3 人/真空研发 3 人/售前应用 3 人等，多岗仍标明“优秀应届毕业生亦可”），校园招聘页仍暂无挂牌条目，2028 届暑期专批待 2027 年 3–5 月结合同翔新基地投产节奏跟进。"
     }
   ],
   "internshipProfile": {
@@ -271,15 +276,15 @@
       "lead": null
     },
     {
-      "label": "鼎熔岩科技官网社会招聘页（jaguar-compressor.com/recruit，2026-12-25 实测 HTTP 200，在招设备主管 9–15K、IE 工程师 7–12K、真空研发、售前应用 8–15K 等且多岗明文欢迎优秀应届毕业生）",
-      "date": "2026-12-25",
+      "label": "鼎熔岩科技官网社会招聘页（jaguar-compressor.com/recruit，2026-12-31 二轮复查 HTTP 200，在招设备主管 9–15K、IE 工程师 7–12K、真空研发、售前应用 8–15K 等且多岗明文欢迎优秀应届毕业生）",
+      "date": "2026-12-31",
       "sourceKind": "official-portal",
       "url": "https://www.jaguar-compressor.com/recruit",
       "lead": null
     },
     {
-      "label": "鼎熔岩科技官网校园招聘页（jaguar-compressor.com/recruit/41，2026-12-25 实测 HTTP 200，当前页面无在招校招条目）",
-      "date": "2026-12-25",
+      "label": "鼎熔岩科技官网校园招聘页（jaguar-compressor.com/recruit/41，2026-12-31 二轮复查 HTTP 200，当前页面仍无在招校招条目）",
+      "date": "2026-12-31",
       "sourceKind": "official-portal",
       "url": "https://www.jaguar-compressor.com/recruit/41",
       "lead": null

@@ -15,14 +15,19 @@
     "SMT 表面贴装、自动光学检测（AOI）及智能组装自动化产线"
   ],
   "researchedAt": "2026-11-28",
-  "lastTrackedAt": "2026-12-25",
+  "lastTrackedAt": "2026-12-30",
   "recruitStatus2027": "watch",
-  "trackingNote": "2026-12-25 巡检：实测集团官网 tpv-tech.com、join.html 及招聘门户 hr.tpv-tech.com 均 HTTP 200 可达。未见面向 2028 届的 2027 暑期专项、2027 届补录及本科工程类日常直招（仅见外校高职 SMT/产线储干类实习线索），官方 2027 届厦门电气/测试具体岗名与截止状态未核验，务必区分工程师常白班与产线技能岗，建议 2027-02-25 复查。",
+  "trackingNote": "2026-12-30 二轮巡检：官方招聘网 hr.tpv-tech.com 校招职位页实测「暂无数据」，官网 join.html 无校招/实习公告，无实习栏目，未见 2028 届暑期专批与本科工程师在招岗；来源中 xmht.com 实习走访页本轮失效（https 断开、http 404），已标注。维持 watch，2027-02-25 复查春季校招与暑期预热。",
   "trackingLogs": [
     {
       "date": "2026-12-25",
       "status": "watch",
       "summary": "互补巡检 + URL 实测：确认 hr.tpv-tech.com 与 tpv-tech.com/join.html HTTP 200；未见 2028 届暑期实习与 2027 届补录公告，本科工程岗与高职产线 SMT 实习须严格区分，下次复查建议 2027-02-25。"
+    },
+    {
+      "date": "2026-12-30",
+      "status": "watch",
+      "summary": "二轮巡检（Muse 互补轮）：本地链接实测 6 条带 URL 来源 5 条 HTTP 200，xmht.com intern-notice 失效（https 断开/http 404）已在来源标签标注；浏览器实测官方招聘网校招页「暂无数据」、无实习栏目。厦理就业网校招列表首页未见冠捷专场。维持 watch。"
     }
   ],
   "internshipProfile": {
@@ -357,7 +362,7 @@
       "lead": null
     },
     {
-      "label": "厦门华天涉外职业技术学院：智能制造产业学院企业岗位实习走访动态（www.xmht.com，2026-11-18 发布，含冠捷显示科技（厦门）显示产品检测与智能制造岗位实习实录）",
+      "label": "厦门华天涉外职业技术学院：智能制造产业学院企业岗位实习走访动态（www.xmht.com，2026-11-18 发布，含冠捷显示科技（厦门）显示产品检测与智能制造岗位实习实录）【2026-12-30 复查失效：https 断开、http 404，保留作历史线索】",
       "date": "2026-11-28",
       "sourceKind": "intern-notice",
       "url": "https://www.xmht.com/more.asp?id=10017",

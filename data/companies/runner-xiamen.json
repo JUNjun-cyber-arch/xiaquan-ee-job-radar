@@ -16,14 +16,19 @@
     "集团内部智能装备与产线自动化系统（阿匹斯智能制造、AMR 移动机器人与 MES 产线集成）"
   ],
   "researchedAt": "2026-11-28",
-  "lastTrackedAt": "2026-12-25",
+  "lastTrackedAt": "2026-12-30",
   "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-25 巡检：实测集团官网 runner-corp.com 与官方北森门户 runner.zhiye.com（含 /Campus）均 HTTP 200；检索另现的 jinlin.zhiye.com 实测跳转 /404 已排除。2028 届暑期专项与厦门电气日常实习均未见明确在招公告，2027 届「未来引擎」简章见录但当期网申截止态未逐页核验且存在地域错位（自动化 PLC 电控设计在漳州、厦门偏机器人储干/QA），建议 2027-02-20 前后复查。",
+  "trackingNote": "2026-12-30 二轮巡检：北森校招门户实测仅 1 岗在招（制造类岗位 2027 届—厦门，2026-08-17 发布；漳州 0 岗），专业为机械/材料/化学/工业工程/机器人工程，未见自动化/PLC/电控岗，无实习栏目与 2028 届暑期专批；上轮「PLC 电控在漳州」说法本轮无在招岗可证。维持 open-campus 但电气相关性弱，2027-02-20 前后复查春招是否补电气岗。",
   "trackingLogs": [
     {
       "date": "2026-12-25",
       "status": "open-campus",
       "summary": "互补巡检 + URL 实测：确认 runner-corp.com 与 runner.zhiye.com HTTP 200 可达，核实 jinlin.zhiye.com 为 404 无效入口；未见 2028 届暑期实习及 2027 届春招补录，重点防厦门 vs 漳州岗位地点错位，下次复查建议 2027-02-20。"
+    },
+    {
+      "date": "2026-12-30",
+      "status": "open-campus",
+      "summary": "二轮巡检（Muse 互补轮）：本地链接实测 4 条来源全 HTTP 200；浏览器实测北森校招仅厦门 1 岗（制造类 2027 届，2026-08-17）、漳州 0 岗，无 PLC/电控岗与实习栏目。厦理就业网校招列表首页未见建霖专场。维持 open-campus（电气相关性弱，待春招复查）。"
     }
   ],
   "internshipProfile": {

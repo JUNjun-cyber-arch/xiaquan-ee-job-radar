@@ -15,14 +15,19 @@
     "iDPRT 智能物联条码打印、扫描枪、PDA、RFID、AI 视觉商用衡器与称重包装自动化设备（同安/湖里含 25 条整机线、7 条 SMT 线）"
   ],
   "researchedAt": "2026-12-16",
-  "lastTrackedAt": "2026-12-25",
-  "recruitStatus2027": "watch",
-  "trackingNote": "2026-12-25 巡检：实测 haningroup.com、hprt.com.cn/QiYeJieShao.html 及北森门户 hprt1.zhiye.com/Campus、/Social 与 job.xmut.edu.cn 均 HTTP 200。未见 2028 届暑期专项与官方日常测试/技术支持实习公告，北森校招岗届别及 2027 届补录态未核验；核实与厦门理工确有产学研与活动互动，但网传「汉航班」说法存疑（无官方证据），建议 2027-03 上旬通过校内渠道与双选会人工复核。",
+  "lastTrackedAt": "2026-12-30",
+  "recruitStatus2027": "open-campus",
+  "trackingNote": "2026-12-30 二轮巡检：北森校招门户实测在招 8 岗（均厦门，含硬件工程师/测试工程师/嵌入式工程师校招岗，最新更新 2026-10-30 嵌入式工程师，其余岗日期跨 2024–2026 为存量挂牌），无实习栏目，未见 2028 届暑期专批；上轮「校招岗届别未核验」本轮已实测门户在招，状态由 watch 上调 open-campus，2027-03 上旬复查春招与厦理双选会。",
   "trackingLogs": [
     {
       "date": "2026-12-25",
       "status": "watch",
       "summary": "互补巡检 + URL 实测：确认 haningroup.com、hprt.com.cn 与 hprt1.zhiye.com/Campus、/Social 均 HTTP 200；未见 2028 届暑期及明确在招日常实习，澄清「汉航班」线索存疑并标注未核实，建议 2027-03 上旬复查厦理春季双选会。"
+    },
+    {
+      "date": "2026-12-30",
+      "status": "open-campus",
+      "summary": "二轮巡检（Muse 互补轮）：本地链接实测 5 条来源全 HTTP 200；浏览器实测北森校招在招 8 岗（厦门，硬件/测试/嵌入式工程师，最新 2026-10-30），无实习栏目与 2028 届暑期专批。厦理就业网校招列表首页未见汉印专场。状态 watch→open-campus。"
     }
   ],
   "internshipProfile": {

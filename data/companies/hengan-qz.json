@@ -15,14 +15,19 @@
     "ABB 码垛机械手、AGV 自动导引车与 MES + SCADA 数字化智能工厂中控系统"
   ],
   "researchedAt": "2026-12-15",
-  "lastTrackedAt": "2026-12-25",
+  "lastTrackedAt": "2026-12-31",
   "recruitStatus2027": "watch",
-  "trackingNote": "2026-12-25 首次巡检：实测 hengan.com/column/62/ 与 hengan1.zhiye.com（/Campus、/Intern）均 HTTP 200，但北森门户接口当前返回 0 个在招岗位；2027 届「千帆计划」主要随秋招双选/高校就业网推进，未见 2028 届 2027 暑期 8 周专项，2027 年 3 月初复查春招补录。",
+  "trackingNote": "2026-12-31 年末二轮巡检：实测 hengan.com/column/62/ 与北森门户 hengan1.zhiye.com 均 HTTP 200，GetJobAdPageList 接口 PortalType=1..4 仍返回 Total=0；高校端检索确认 2027 届「千帆计划」生产管培生（覆盖电气自动化本科）继续沿宣讲与邮箱通道推进，暂未见 2028 届 2027 暑期 8 周专项，2027 年 3 月初复查春季补录。",
   "trackingLogs": [
     {
       "date": "2026-12-25",
       "status": "watch",
       "summary": "完成首轮动态巡检，补齐此前未巡检空缺。实测官网招聘页 hengan.com/column/62/ 与北森 hengan1.zhiye.com 均 HTTP 200，查询 GetJobAdPageList 接口各门户类型均返回 Total=0；高校端仍以 2027 届「千帆计划」生产管培生（参考 5–7K/月，部分口径 6–10K/月）宣讲为主，暂未开启 2028 届 2027 暑期 8 周专项，建议 2027-03 初复查春招及邮件直联。"
+    },
+    {
+      "date": "2026-12-31",
+      "status": "watch",
+      "summary": "跨年二轮巡检：实测 hengan.com/column/62/ 与 hengan1.zhiye.com 均 HTTP 200，POST 查询北森 GetJobAdPageList（PortalType=1..4）仍均返回 Total=0；检索高校就业网确认 2027 届「千帆计划」生产/质量管培生仍沿线下宣讲与 zhaopin@hengan.com 直投推进，暂未放开 2028 届暑期专批，待 2027-03 初复查春季补录。"
     }
   ],
   "internshipProfile": {
@@ -224,8 +229,8 @@
       "lead": null
     },
     {
-      "label": "恒安集团官网加入我们（hengan.com/column/62/，含官方招聘邮箱 zhaopin@hengan.com 及投递格式要求）",
-      "date": "2026-12-15",
+      "label": "恒安集团官网加入我们（hengan.com/column/62/，2026-12-31 二轮复查 HTTP 200，含官方招聘邮箱 zhaopin@hengan.com 及投递格式要求）",
+      "date": "2026-12-31",
       "sourceKind": "official-portal",
       "url": "https://www.hengan.com/column/62/",
       "lead": null
@@ -245,8 +250,8 @@
       "lead": null
     },
     {
-      "label": "恒安集团官方招聘门户（hengan1.zhiye.com，北森官方校招/社招网申主入口）",
-      "date": "2026-12-15",
+      "label": "恒安集团官方招聘门户（hengan1.zhiye.com，北森官方校招/社招网申主入口，2026-12-31 实测接口 PortalType=1..4 返回 0 岗）",
+      "date": "2026-12-31",
       "sourceKind": "official-portal",
       "url": "https://hengan1.zhiye.com/",
       "lead": null

@@ -15,14 +15,19 @@
     "成套制砖装备电控系统（EPLAN/Pro Panel 电柜集成、西门子 S7-1200/1500 TIA Portal PLC 控制与智能装备云服务平台）"
   ],
   "researchedAt": "2026-12-14",
-  "lastTrackedAt": "2026-12-24",
+  "lastTrackedAt": "2026-12-31",
   "recruitStatus2027": "watch",
-  "trackingNote": "2026-12-24 巡检：官网人才中心（talent.html）HTTP 200，页面 15 个职位仍维持 2023-03 常年挂牌批次（含经验不限「售后管培生」6–8K/月、3 年以上「电气工程师」10–15K/月），未见面向 2028 届的 2027 暑期专项公告；negotiable / rolling 维持，2027 年 3–4 月带作品直联协商。",
+  "trackingNote": "2026-12-31 年末二轮巡检：实测官网人才中心（talent.html）HTTP 200，页面 15 个职位仍维持 2023-03-17/20 常年展位（含经验不限「售后管培生」6–8K/月、3 年以上「电气工程师」10–15K/月），未见 2028 届 2027 暑期或春季新简章；同步核实 qzrc.com 与 iguopin.com 根域 HTTP 200 可达，negotiable / rolling 维持，2027 年 3 月初带作品致联 HR 协商。",
   "trackingLogs": [
     {
       "date": "2026-12-24",
       "status": "watch",
       "summary": "核查 qzmachine.com/about/talent.html、about.html 与 contact.html 均 HTTP 200；人才中心 15 个在招条目均为“有效日期：不限”常年展示岗（发布日期 2023-03-17/20），未见 2027 暑期实习专项公告。大泉州人才网 qzrc.com 与华侨大学/泉州师院官网根域可达，第三方具体招聘检索线索仍保留 unverified-lead。"
+    },
+    {
+      "date": "2026-12-31",
+      "status": "watch",
+      "summary": "跨年二轮巡检：实测 qzmachine.com/about/talent.html HTTP 200，15 个职位仍维持 2023-03-17/20 常年展示口径（无新增 2027 春季或 2028 届暑期公告）；同步复查大泉州人才网（qzrc.com）与国聘（iguopin.com）根域 HTTP 200 可达，春季 3–4 月携带 EPLAN/博途作品致电 19959869512 直联协商厂内电控跟岗。"
     }
   ],
   "internshipProfile": {
@@ -288,8 +293,8 @@
   },
   "sources": [
     {
-      "label": "福建泉工股份有限公司官网人才中心（www.qzmachine.com/about/talent.html，2026-12-24 实测 HTTP 200，含常年 15 岗及招聘电话）",
-      "date": "2026-12-24",
+      "label": "福建泉工股份有限公司官网人才中心（www.qzmachine.com/about/talent.html，2026-12-31 二轮复查 HTTP 200，含常年 15 岗及招聘电话）",
+      "date": "2026-12-31",
       "sourceKind": "official-portal",
       "url": "https://www.qzmachine.com/about/talent.html",
       "lead": null
