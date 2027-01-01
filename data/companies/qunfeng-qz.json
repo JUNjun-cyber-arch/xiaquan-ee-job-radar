@@ -15,14 +15,19 @@
     "机电液一体化整线电气控制系统（PLC/HMI/变频与伺服驱动/AI 视觉与激光在线质检集成）"
   ],
   "researchedAt": "2026-12-25",
-  "lastTrackedAt": "2026-12-25",
+  "lastTrackedAt": "2027-01-01",
   "recruitStatus2027": "watch",
-  "trackingNote": "2026-12-25 候选转正入库 #34（P2 中等 · 补强泉州装备 PLC 样本）：实测官网 qunfeng.com、/xiaoyuanzhaopin.html、/shehuizhaopin.html、/yingpinxuzhi.html 及集团站 qunfenggroup.com 均 HTTP 200；校社招页面当前未列具体岗单，实测公开官方 HR 邮箱 hr@qunfeng.com / qfjob@163.com 及招聘电话 0595-22356798 / 22356796 / 18859790111（微信同号）。未见 2028 届暑期专批，南安基地须当地住宿且售后岗出差强，建议 2027 年 3–5 月直接致电或加 HR 微信询问厂内电气装配/测试助理跟岗。",
+  "trackingNote": "2027-01-01 元旦二轮巡检（重大版面变化）：原 /xiaoyuanzhaopin.html、/shehuizhaopin.html、/yingpinxuzhi.html 均已重定向至新版人才招聘门户 https://www.qunfeng.com/zh/talent-recruitment（HTTP 200），页面新上线「职业机会」16 岗清单（含售服技术员3人、机械工程师3人、液压工程师1人、主管工艺1人、工业工程师等）及华侨大学/泉州信息工程学院培训合作与员工福利清单；但当前 16 岗中暂未挂出独立电气/PLC 调试或 2028 届暑期实习岗位，维持 watch，2027 年 3–5 月直联 HR 18859790111 / 0595-22356798 试探厂内跟岗。",
   "trackingLogs": [
     {
       "date": "2026-12-25",
       "status": "watch",
       "summary": "候选深挖转正入库 #34（P2）：实测 qunfeng.com 校招/社招/应聘须知页均 HTTP 200，拿到一手官方 HR 邮箱 hr@qunfeng.com、qfjob@163.com 及招聘微信同号 18859790111；页面未列实时岗单且未见 2028 届暑期公告，须避开销售邮箱 salecn@qunfeng.com 并重点争取厂内联调/测试助理。"
+    },
+    {
+      "date": "2027-01-01",
+      "status": "watch",
+      "summary": "元旦二轮巡检：捕获官网改版——原校招/社招/须知旧链接已全部跳转至新版 https://www.qunfeng.com/zh/talent-recruitment（HTTP 200），新页已挂牌 16 个实时招聘职位（机械/液压/工艺/售服技术员等）并公开与华侨大学/泉州信息工程学院培训体系，但暂未挂出电气工程师、PLC 调试或 2028 届暑期专批，维持 watch。"
     }
   ],
   "internshipProfile": {
@@ -257,24 +262,17 @@
       "lead": null
     },
     {
-      "label": "福建群峰机械官网校园招聘页（qunfeng.com/xiaoyuanzhaopin.html，2026-12-25 实测 HTTP 200，含招聘电话 0595-22356798/22356796、微信同号 18859790111 及 hr@qunfeng.com，无实时岗单）",
-      "date": "2026-12-25",
+      "label": "福建群峰机械官网新版人才招聘门户（qunfeng.com/zh/talent-recruitment，2027-01-01 实测 HTTP 200；原校招/社招/须知页均重定向至此，挂牌 16 岗含机械/液压/售服/工艺及校企培训与员工福利清单）",
+      "date": "2027-01-01",
+      "sourceKind": "official-portal",
+      "url": "https://www.qunfeng.com/zh/talent-recruitment",
+      "lead": null
+    },
+    {
+      "label": "福建群峰机械官网原校园招聘入口（qunfeng.com/xiaoyuanzhaopin.html，2027-01-01 实测重定向至新版 /zh/talent-recruitment；历史归档 HR 邮箱 hr@qunfeng.com 与微信同号 18859790111）",
+      "date": "2027-01-01",
       "sourceKind": "official-portal",
       "url": "https://qunfeng.com/xiaoyuanzhaopin.html",
-      "lead": null
-    },
-    {
-      "label": "福建群峰机械官网社会招聘页（qunfeng.com/shehuizhaopin.html，2026-12-25 实测 HTTP 200）",
-      "date": "2026-12-25",
-      "sourceKind": "official-portal",
-      "url": "https://qunfeng.com/shehuizhaopin.html",
-      "lead": null
-    },
-    {
-      "label": "福建群峰机械官网应聘须知（qunfeng.com/yingpinxuzhi.html，2026-12-25 实测 HTTP 200，含 hr@qunfeng.com、qfjob@163.com、简历命名格式及南安滨江/清蒙双厂区乘车路线）",
-      "date": "2026-12-25",
-      "sourceKind": "official-portal",
-      "url": "https://qunfeng.com/yingpinxuzhi.html",
       "lead": null
     },
     {

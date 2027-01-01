@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "dailyTargetCount": 2,
   "items": [
     {
@@ -60,7 +60,7 @@
       "priority": "S",
       "status": "done",
       "researchedAt": "2026-11-22",
-      "lastTrackedAt": "2026-12-27",
+      "lastTrackedAt": "2026-12-31",
       "focusHint": "全球继电器龙头，重点扒设备电气/自动化装备开发/产品测试岗"
     },
     {
@@ -228,7 +228,7 @@
       "priority": "B",
       "status": "done",
       "researchedAt": "2026-11-29",
-      "lastTrackedAt": "2026-12-25",
+      "lastTrackedAt": "2026-12-31",
       "focusHint": "泉州惠安大型流程工业，扒电气运行维护/继电保护与仪表自动化（区分正式用工与基地）"
     },
     {
@@ -240,7 +240,7 @@
       "priority": "B",
       "status": "done",
       "researchedAt": "2026-11-29",
-      "lastTrackedAt": "2026-12-25",
+      "lastTrackedAt": "2026-12-31",
       "focusHint": "厦门新能源电池正极材料龙头，扒工厂设备电气与自动化控制岗（区分不同实体基地）"
     },
     {
@@ -312,7 +312,7 @@
       "priority": "B",
       "status": "done",
       "researchedAt": "2026-12-16",
-      "lastTrackedAt": "2026-12-25",
+      "lastTrackedAt": "2027-01-01",
       "focusHint": "二期储备：厦门理工电气专场配网技术储干企业，重点查配电图纸设计与样品测试对比样本"
     },
     {
@@ -396,7 +396,7 @@
       "priority": "B",
       "status": "done",
       "researchedAt": "2026-12-25",
-      "lastTrackedAt": "2026-12-25",
+      "lastTrackedAt": "2027-01-01",
       "focusHint": "候选转正（P2）：翔安千人级重载连接器与新能源高压线束小巨人，官网 2026-09 校招在招 QE/新能源研发/线束研发且明文周末双休"
     },
     {
@@ -408,7 +408,7 @@
       "priority": "B",
       "status": "done",
       "researchedAt": "2026-12-25",
-      "lastTrackedAt": "2026-12-25",
+      "lastTrackedAt": "2027-01-01",
       "focusHint": "候选转正（P2）：泉州南安国家级机电液成套装备小巨人，补强泉州装备 PLC 四强样本，重点直联探测厂内电气联调/测试助理"
     },
     {
@@ -432,7 +432,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-12-26",
-      "lastTrackedAt": "2026-12-26",
+      "lastTrackedAt": "2026-12-31",
       "focusHint": "候选转正：同翔高新城国家级企业技术中心（872122），官网校招明确招电力电子/电气自动化本科电源硬件方向且明文 5 天 8 小时+免费宿舍+班车"
     },
     {
@@ -494,6 +494,18 @@
       "researchedAt": "2026-12-31",
       "lastTrackedAt": "2026-12-31",
       "focusHint": "候选转正：翔安火炬园防雷与低压电器小巨人（CNAS/ILAC 1000+㎡ 雷电冲击 260kA / SPD 安全 / EMC 实验室，教育部卓越工程师实施企业及福大电气基地），官网在招储备干部（10人·5天8小时·应届生也可）、硬件工程师与技术支持"
+    },
+    {
+      "order": 42,
+      "id": "hollyfuse-xm",
+      "name": "好利来（厦门）电路保护",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "priority": "A",
+      "status": "done",
+      "researchedAt": "2027-01-01",
+      "lastTrackedAt": "2027-01-01",
+      "focusHint": "候选转正：翔安区 A 股上市好利科技（002729）全资子公司暨国家级专精特新“小巨人”，2026-12 刚获 CNAS L26976 检测中心认可，官网在招产品开发/售前技术支持/工艺开发专员（电气/自动化本科），与赛尔特/大恒组成翔安电路保护三强对照"
     }
   ],
   "phase2Candidates": [
@@ -523,15 +535,6 @@
       "roles": ["fab-equip", "plc-debug"],
       "reason": "【2026-12-26 联网发掘+实测】泉州台商投资区杏秀路 790 号，2026 年上交所主板上市暨国家级专精特新“小巨人”与制造业单项冠军；引进 8 条德国布鲁克纳双向拉伸电容器用 BOPP 薄膜产线及整套实验室检测设备，产品供光伏/储能/工控/新能源汽车电容器；实测官网 jdlxcl.com（HTTP 200），适合作为泉州台商区产线电气/DCS-PLC 自控运维对比标的。",
       "clueUrl": "https://www.jdlxcl.com/"
-    },
-    {
-      "id": "hollyfuse-xm",
-      "name": "好利来（厦门）电路保护科技有限公司",
-      "city": "厦门",
-      "track": "电力电子/储能与配电",
-      "roles": ["ee-test", "tech-support"],
-      "reason": "【2026-12-26 联网发掘+实测】厦门市翔安区舫山东二路 829 号，A 股上市好利科技（002729）全资子公司，主营光伏/储能/风电/EV/数据中心用电路保护器与电力熔断器；实测官网 join.html（HTTP 200）于 2026-10-14 公开在招厦门翔安「产品开发工程师」「售前技术支持」「工艺开发专员」（本科机械/电气/自动化，简历直投 lmhay.lin@hollyfuse.com）。",
-      "clueUrl": "https://www.hollyfuse.com/join.html"
     },
     {
       "id": "clenergy-xm",
@@ -622,6 +625,33 @@
       "roles": ["fab-equip", "plc-debug", "equip-elec"],
       "reason": "【2026-12-31 联网发掘+实测】位于泉州市晋江市裕源路 10 号五里总部，推进工业 4.0 智能制造、物联网与自动化装备研发；实测官网 join-us（HTTP 200）列明社会招聘、校园招聘及内推通道（hr.zhaopin@sincetech.com.cn），常年招募设备自动化与电气自动化维护技术人才，适合补充泉州晋江智能产线电气运维样本。",
       "clueUrl": "https://www.sincetech.com/join-us"
+    },
+    {
+      "id": "yealink-xm",
+      "name": "厦门亿联网络技术股份有限公司",
+      "city": "厦门",
+      "track": "高端装备与智能制造",
+      "roles": ["ee-test", "tech-support", "equip-elec"],
+      "reason": "【2027-01-01 联网发掘+实测】总部位于厦门湖里区，A 股创业板上市龙头（300628）；实测北森校招门户 yealink.zhiye.com/campus（HTTP 200）及 API 在招 123 岗，含「DQE 助理（27届校招）」「MQE/PQE/SQE 助理」「工艺工程师助理」「射频工程师」「国内售前技术工程师（厦门）」，适合补充厦门上市科技企业硬件 DQE 测试与售前支持样本。",
+      "clueUrl": "https://yealink.zhiye.com/campus"
+    },
+    {
+      "id": "yaxon-xm",
+      "name": "厦门雅迅智联科技股份有限公司",
+      "city": "厦门",
+      "track": "高端装备与智能制造",
+      "roles": ["ee-test", "equip-elec", "tech-support"],
+      "reason": "【2027-01-01 联网发掘+实测】位于厦门火炬高新区软件园，国内车联网终端与汽车电子前装龙头；实测北森校招门户 yaxon.zhiye.com/campus（HTTP 200）及接口共 21 岗在招（含「硬件开发工程师」），适合作为厦门汽车电子与车载控制器硬件测试延伸标的。",
+      "clueUrl": "https://yaxon.zhiye.com/campus"
+    },
+    {
+      "id": "changelight-xm",
+      "name": "厦门乾照光电股份有限公司",
+      "city": "厦门",
+      "track": "半导体/光电与精密制造",
+      "roles": ["fab-equip", "ee-test", "equip-elec"],
+      "reason": "【2027-01-01 联网发掘+实测】总部位于厦门翔安火炬园，A 股创业板上市企业（300102），主营 LED 外延片、芯片与砷化镓光伏芯片制造；实测官网 changelight.com.cn（HTTP 200），其厦门基地常年通过校企双选招募设备工程师、电气/机电维护与动力技术本科人才（注：官网挂接的 Moka 历史站点 68134 当前显示已关停，待春季核实新批次入口）。",
+      "clueUrl": "https://www.changelight.com.cn/"
     }
   ]
 }

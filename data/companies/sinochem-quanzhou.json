@@ -15,14 +15,19 @@
     "全厂高低压供配电网络、大型总变电站、自备热电站及全厂 DCS/ESD 安全仪表自动化系统"
   ],
   "researchedAt": "2026-11-29",
-  "lastTrackedAt": "2026-12-25",
+  "lastTrackedAt": "2026-12-31",
   "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-25 巡检：实测 sinochem.hotjob.cn（及 hotjob.cn/wt/Sinochem/web/index 跳转）HTTP 200；job.sinochem.com（HTTPS 自签证书失败/HTTP 403）与 qpcc.com.cn（证书链缺失）均不可直连验证。2027 届秋招已于 2026-11 启动（本科生产运行岗含电气/自动化/测控、新苗计划限硕士，当期是否截止未逐页核验）；未见 2028 届暑期实习与公开个人日常实习，定位 2028 届秋招核心目标（2027-03-01 复查补录、2027-09-15 紧盯秋招）。",
+  "trackingNote": "2026-12-31 二轮巡检：浏览器实测 sinochem.hotjob.cn 校招搜索「中化泉州石化」得 3 岗（生产操作岗、生产运行岗、技术储备岗—新苗计划，均为 2027 秋季校招，泉州惠安，更新 2026-09-09），未见单独电气/自动化命名岗；实习生招聘栏共 24 岗，搜「泉州」「暑期」均为 0，未见 2028 届 2027 暑期专批。维持 open-campus，定位 2028 届秋招核心目标，2027-03-01 复查补录。",
   "trackingLogs": [
     {
       "date": "2026-12-25",
       "status": "open-campus",
       "summary": "互补巡检 + URL 实测：确认 sinochem.hotjob.cn HTTP 200，核实 job.sinochem.com（自签/403）与 qpcc.com.cn（缺证书链）不可作 HTTPS 直链；2027 届秋招已于 2026-11 启动，未见 2028 届暑期与公开日常实习，严防混淆央企直签、外包检维修与高校教学实践基地。"
+    },
+    {
+      "date": "2026-12-31",
+      "status": "open-campus",
+      "summary": "二轮巡检（Muse 互补轮）：本地链接实测 5 条带 URL 来源 4 条 HTTP 200，蚌埠学院 2026 届简章页复查 404 已标注；浏览器实测中化 hotjob 校招「中化泉州石化」3 岗（生产操作/生产运行/新苗计划，更新 2026-09-09），实习栏 24 岗但泉州/暑期搜索均为 0。厦理就业网首页未见专场。维持 open-campus。"
     }
   ],
   "internshipProfile": {
@@ -289,8 +294,8 @@
   },
   "sources": [
     {
-      "label": "中国中化官方统一招聘平台（sinochem.hotjob.cn，含中化泉州石化校招与实习专栏入口）",
-      "date": "2026-11-29",
+      "label": "中国中化官方统一招聘平台（sinochem.hotjob.cn，2026-12-31 浏览器实测校招「中化泉州石化」3 岗、实习栏 24 岗且泉州/暑期为 0）",
+      "date": "2026-12-31",
       "sourceKind": "official-portal",
       "url": "https://sinochem.hotjob.cn/",
       "lead": null
@@ -303,8 +308,8 @@
       "lead": null
     },
     {
-      "label": "蚌埠学院就业网：中化泉州石化有限公司 2026 届校园招聘简章（environment.bbc.edu.cn，2025-10-14 发布，含生产运行岗/技术储备岗专业、CET-4、倒班要求及七险二金/年底双薪/免费班车）",
-      "date": "2026-11-29",
+      "label": "蚌埠学院就业网：中化泉州石化有限公司 2026 届校园招聘简章（environment.bbc.edu.cn，2025-10-14 发布；2026-12-31 复查 HTTP 404）",
+      "date": "2026-12-31",
       "sourceKind": "campus-notice",
       "url": "https://environment.bbc.edu.cn/_t553/2025/1014/c3979a120245/pagem.htm",
       "lead": null

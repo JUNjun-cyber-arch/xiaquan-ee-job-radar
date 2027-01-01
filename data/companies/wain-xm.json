@@ -14,14 +14,19 @@
     "覆盖注塑、五金、压铸、电镀、模具装配车间与环境/电性能综合可靠性检测实验室（38,000+ 料号）"
   ],
   "researchedAt": "2026-12-25",
-  "lastTrackedAt": "2026-12-25",
+  "lastTrackedAt": "2027-01-01",
   "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-25 候选转正入库 #33（P2 二梯队）：实测官网 wainconnector.com、/job、/contact 及校招岗位详情页（id=81 QE 工程师、id=82 新能源研发、id=83 采购、id=91 线束研发）均 HTTP 200；/job 共挂牌 12 岗（含 2026-09 发布的 6 个校园招聘全职岗，明文周末双休、公寓自助餐班车及 hr@wainconnector.com / 0592-7196106）。未见 2028 届暑期专批，核心边界为连接器/线束制造而非成套配电柜或 PLC 集成商，建议 2027 年 3–5 月借厦理春季双选会及邮件直投探测实验室/QE 助理位。",
+  "trackingNote": "2027-01-01 元旦二轮巡检：实测官网 wainconnector.com/job 与校招详情页（id=81 QE、id=82 新能源研发）仍 HTTP 200，维持 12 岗（2026-09 批次 6 个校园招聘全职岗 + 6 个社招岗），未见元旦新发或 2028 届暑期专批。维持 open-campus，2027 年 3–5 月盯厦理春季双选会与 hr@wainconnector.com 邮件探测实验室/QE 8 周跟岗。",
   "trackingLogs": [
     {
       "date": "2026-12-25",
       "status": "open-campus",
       "summary": "候选深挖转正入库 #33（P2）：实测 wainconnector.com/job（HTTP 200，2026-09 批次 12 岗含 6 个校招全职岗）及详情页 /job/show?id=81/82/83/91，核实周末双休、hr@wainconnector.com、0592-7196106 与山亭路 600/602 号；未见 2028 届暑期专批，明确区分机电连接器制造与强电 PLC 集成。"
+    },
+    {
+      "date": "2027-01-01",
+      "status": "open-campus",
+      "summary": "元旦二轮巡检：复查 wainconnector.com/job（HTTP 200）及 id=81/82 详情页（HTTP 200），全站在招仍维持 12 岗（2026-09 批次 6 个校园招聘全职岗+6 个社招岗），暂无 2027 年新增或 2028 届暑期实习专项；维持 open-campus，下次于 2027 年 3 月春季双选会节点复查。"
     }
   ],
   "internshipProfile": {
@@ -251,22 +256,22 @@
       "lead": null
     },
     {
-      "label": "厦门唯恩电气官网人才招聘列表（wainconnector.com/job，2026-12-25 实测 HTTP 200，2026-09 批次在招 12 岗含 6 个校园招聘全职岗）",
-      "date": "2026-12-25",
+      "label": "厦门唯恩电气官网人才招聘列表（wainconnector.com/job，2027-01-01 复查 HTTP 200，维持 2026-09 批次 12 岗含 6 个校园招聘全职岗）",
+      "date": "2027-01-01",
       "sourceKind": "campus-notice",
       "url": "https://www.wainconnector.com/job",
       "lead": null
     },
     {
-      "label": "厦门唯恩电气校招详情：QE 工程师（wainconnector.com/job/show?id=81，2026-12-25 实测 HTTP 200，含电气专业零基础培养、8D/FMEA、周末双休、公寓自助餐班车及 hr@wainconnector.com）",
-      "date": "2026-12-25",
+      "label": "厦门唯恩电气校招详情：QE 工程师（wainconnector.com/job/show?id=81，2027-01-01 复查 HTTP 200，含电气专业零基础培养、8D/FMEA、周末双休、公寓自助餐班车及 hr@wainconnector.com）",
+      "date": "2027-01-01",
       "sourceKind": "campus-notice",
       "url": "https://www.wainconnector.com/job/show?id=81",
       "lead": null
     },
     {
-      "label": "厦门唯恩电气校招详情：研发工程师（新能源）（wainconnector.com/job/show?id=82，2026-12-25 实测 HTTP 200，含 DFMEA/FEA/2D&3D 绘图及 hr@wainconnector.com / 0592-7196106）",
-      "date": "2026-12-25",
+      "label": "厦门唯恩电气校招详情：研发工程师（新能源）（wainconnector.com/job/show?id=82，2027-01-01 复查 HTTP 200，含 DFMEA/FEA/2D&3D 绘图及 hr@wainconnector.com / 0592-7196106）",
+      "date": "2027-01-01",
       "sourceKind": "campus-notice",
       "url": "https://www.wainconnector.com/job/show?id=82",
       "lead": null
