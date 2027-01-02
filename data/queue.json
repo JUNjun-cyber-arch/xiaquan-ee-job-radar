@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "dailyTargetCount": 2,
   "items": [
     {
@@ -12,7 +12,7 @@
       "priority": "S",
       "status": "done",
       "researchedAt": "2026-11-22",
-      "lastTrackedAt": "2026-12-26",
+      "lastTrackedAt": "2027-01-02",
       "focusHint": "UPS/储能PCS/光伏逆变器，重点扒硬件测试与技术支持岗"
     },
     {
@@ -24,7 +24,7 @@
       "priority": "S",
       "status": "done",
       "researchedAt": "2026-11-22",
-      "lastTrackedAt": "2026-12-28",
+      "lastTrackedAt": "2027-01-01",
       "focusHint": "泉州洛江上市装备龙头，重点扒设备电气设计与PLC调试/售后"
     },
     {
@@ -36,7 +36,7 @@
       "priority": "S",
       "status": "done",
       "researchedAt": "2026-11-22",
-      "lastTrackedAt": "2026-12-26",
+      "lastTrackedAt": "2027-01-02",
       "focusHint": "中低压开关柜与配电外企标杆，扒电气工程/设备维护/技术支持与英语门槛"
     },
     {
@@ -48,7 +48,7 @@
       "priority": "S",
       "status": "done",
       "researchedAt": "2026-11-22",
-      "lastTrackedAt": "2026-12-26",
+      "lastTrackedAt": "2027-01-02",
       "focusHint": "厦门同安储能独角兽，扒设备工程/电气测试/储能系统技术支持"
     },
     {
@@ -72,7 +72,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-22",
-      "lastTrackedAt": "2026-12-28",
+      "lastTrackedAt": "2027-01-01",
       "focusHint": "外企中低压配电与工业自动化，对比ABB看实习门槛与岗位差异"
     },
     {
@@ -84,7 +84,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-23",
-      "lastTrackedAt": "2026-12-28",
+      "lastTrackedAt": "2027-01-01",
       "focusHint": "薄膜电容全球龙头，扒设备电气/测试与产线自动化岗"
     },
     {
@@ -96,7 +96,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-23",
-      "lastTrackedAt": "2026-12-28",
+      "lastTrackedAt": "2027-01-01",
       "focusHint": "翔安显示面板大厂，扒设备工程师/厂务电气真实倒班与培养情况"
     },
     {
@@ -108,7 +108,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-24",
-      "lastTrackedAt": "2026-12-27",
+      "lastTrackedAt": "2027-01-01",
       "focusHint": "跨厦泉双基地，对比光电芯片设备工程与厂务动力电气岗"
     },
     {
@@ -120,7 +120,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-24",
-      "lastTrackedAt": "2026-12-28",
+      "lastTrackedAt": "2027-01-01",
       "focusHint": "翔安晶圆厂，扒设备工程师/厂务电力系统要求与暑期项目详情"
     },
     {
@@ -132,7 +132,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-11-25",
-      "lastTrackedAt": "2026-12-28",
+      "lastTrackedAt": "2027-01-01",
       "focusHint": "海沧功率半导体晶圆制造，扒设备工程与测试岗"
     },
     {
@@ -324,7 +324,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-12-21",
-      "lastTrackedAt": "2026-12-27",
+      "lastTrackedAt": "2027-01-01",
       "focusHint": "自主拓展：中国航天科工旗下集美灌口机器人系统集成“小巨人”，重点扒 PLC 调试、电气设计与售后调试实习"
     },
     {
@@ -348,7 +348,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-12-23",
-      "lastTrackedAt": "2026-12-28",
+      "lastTrackedAt": "2027-01-01",
       "focusHint": "候选转正：海沧国家级专精特新重点“小巨人”暨厦理横向合作企业，专注 UPS/储能 PCS/逆变器，重点扒电源硬件应力测试、功率硬件与技术支持"
     },
     {
@@ -444,7 +444,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-12-27",
-      "lastTrackedAt": "2026-12-27",
+      "lastTrackedAt": "2027-01-01",
       "focusHint": "候选转正：翔安民安大道 6666 号港股上市大型动力及储能电池基地（HK 03931），补齐海辰/新能安/中创新航厦门储能电池三强对照，官网在招 27 届厦门设备/质量（电气优先）/工艺工程师"
     },
     {
@@ -456,7 +456,7 @@
       "priority": "A",
       "status": "done",
       "researchedAt": "2026-12-28",
-      "lastTrackedAt": "2026-12-28",
+      "lastTrackedAt": "2027-01-01",
       "focusHint": "候选转正：泉州鲤城江南高新区国家级专精特新“小巨人”暨省级环网柜单项冠军，官网在招泉州本科电气工程师（2人）与质检员（7人），补齐泉州中压配电开关柜对比样本"
     },
     {
@@ -506,6 +506,18 @@
       "researchedAt": "2027-01-01",
       "lastTrackedAt": "2027-01-01",
       "focusHint": "候选转正：翔安区 A 股上市好利科技（002729）全资子公司暨国家级专精特新“小巨人”，2026-12 刚获 CNAS L26976 检测中心认可，官网在招产品开发/售前技术支持/工艺开发专员（电气/自动化本科），与赛尔特/大恒组成翔安电路保护三强对照"
+    },
+    {
+      "order": 43,
+      "id": "leelen-xm",
+      "name": "厦门立林科技（立林智能）",
+      "city": "厦门",
+      "track": "高端装备与智能制造",
+      "priority": "A",
+      "status": "done",
+      "researchedAt": "2027-01-02",
+      "lastTrackedAt": "2027-01-02",
+      "focusHint": "候选转正：紧邻厦门理工的集美区铁山路智造龙头（员工 2000+/研发 500+，福建省制造业单项冠军），官网明文提供免费自助餐/酒店公寓/三高人才房/班车，集团下设“智能电气”板块（同城立林电气控制专注断路器控制器/ATSC），重点扒总部硬件测试、电源电控与系统技术支持"
     }
   ],
   "phase2Candidates": [
@@ -600,15 +612,6 @@
       "clueUrl": "https://www.iotcomm.com.cn/outlets"
     },
     {
-      "id": "leelen-xm",
-      "name": "厦门立林科技有限公司（立林智能）",
-      "city": "厦门",
-      "track": "高端装备与智能制造",
-      "roles": ["ee-test", "equip-elec", "tech-support"],
-      "reason": "【2026-12-31 联网发掘+实测】位于厦门市集美区铁山路立林大厦（紧邻厦门理工学院），员工约 2000 人/研发超 500 人，主营楼寓对讲、智慧家庭与智能电控面板/智能配电控制；实测官网 join、join/talents 与 join/welfare 均 HTTP 200（明文提供免费自助工作餐、酒店式员工公寓、三高企业人才住房、自有班车及年底双薪），且设面向应届本科的“星计划”研究院招聘通道。",
-      "clueUrl": "https://www.leelen.com/join"
-    },
-    {
       "id": "qlled-xm",
       "name": "厦门强力巨彩光电科技有限公司",
       "city": "厦门",
@@ -652,6 +655,33 @@
       "roles": ["fab-equip", "ee-test", "equip-elec"],
       "reason": "【2027-01-01 联网发掘+实测】总部位于厦门翔安火炬园，A 股创业板上市企业（300102），主营 LED 外延片、芯片与砷化镓光伏芯片制造；实测官网 changelight.com.cn（HTTP 200），其厦门基地常年通过校企双选招募设备工程师、电气/机电维护与动力技术本科人才（注：官网挂接的 Moka 历史站点 68134 当前显示已关停，待春季核实新批次入口）。",
       "clueUrl": "https://www.changelight.com.cn/"
+    },
+    {
+      "id": "lealyn-xm",
+      "name": "厦门立林电气控制技术有限公司",
+      "city": "厦门",
+      "track": "电力电子/储能与配电",
+      "roles": ["ee-test", "equip-elec", "tech-support"],
+      "reason": "【2027-01-02 联网发掘+实测】位于厦门市集美区灌口镇松林路 6 号（立林集团旗下智能电气骨干企业，自建 33,000㎡ 电子厂房），专注中低压断路器智能控制器/脱扣器、ATSC/BTSC 双电源自动转换控制器与马达保护器，服务 ABB、施耐德、海格、罗格朗、德力西等全球头部客户；实测官网招聘页 lealyn.com/job.aspx（HTTP 200）实时在招电子工程师（含测试设备开发）、质量主管（8D/老化/型式试验）与工艺工程师，明文 5 天 8 小时双休、免费午餐、单身公寓及途经诚毅学院/华大/集美软件园班车，强电/电气本科对口度极高。",
+      "clueUrl": "https://www.lealyn.com/job.aspx?FId=t11:1:6&TypeId=1"
+    },
+    {
+      "id": "milesight-xm",
+      "name": "厦门星纵物联科技有限公司（Milesight）",
+      "city": "厦门",
+      "track": "高端装备与智能制造",
+      "roles": ["ee-test", "equip-elec", "tech-support"],
+      "reason": "【2027-01-02 联网发掘+实测】总部位于厦门集美软件园三期，国家级专精特新“小巨人”AIoT 智能感知与工业边缘网关企业；实测北森校招门户 milesight.zhiye.com/campus（HTTP 200）在招 16 个 2027 届校招岗（研发序列 7 岗含 2026-12-14 新发「初级硬件开发工程师(J12365)」「初级硬件测试工程师(J12364)」及单片机/应用/软件测试岗），且校招 FAQ 明文设有提前实习与转正通道，社招另有 8 岗在招。",
+      "clueUrl": "https://milesight.zhiye.com/campus"
+    },
+    {
+      "id": "savch-qz",
+      "name": "泉州市桑川电气设备有限公司（三碁电气 SAVCH）",
+      "city": "泉州",
+      "track": "电力电子/储能与配电",
+      "roles": ["ee-test", "equip-elec", "tech-support"],
+      "reason": "【2027-01-02 联网发掘+实测】位于泉州市鲤城区江南高新园区紫新路 3 号（2001 年落地泉州，国际品牌电机驱动器代工厂背景），专注工业变频器、交流伺服驱动器、光伏水泵变频及新型储能工控设备研发制造；实测官网 savch.net/about.html 与 contact.html（HTTP 200）在线，适合作为泉州“电机驱动与电力电子变频”赛道关键补充样本。",
+      "clueUrl": "https://www.savch.net/about.html"
     }
   ]
 }

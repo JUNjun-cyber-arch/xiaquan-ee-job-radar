@@ -15,10 +15,15 @@
     "数字化智慧配电解决方案"
   ],
   "researchedAt": "2026-11-22",
-  "lastTrackedAt": "2026-12-26",
+  "lastTrackedAt": "2027-01-02",
   "recruitStatus2027": "open-daily",
-  "trackingNote": "2026-12-26 巡检【重要新岗】：实测 ABB 官网厦门共 38 岗在招，含 2026-12-25 新发布的强电对口日常实习「Intern（Associate Project Engineer-Solutions）」（JR00057626，ELDS 解决方案，要求电气/自动化本科、中低压开关柜与继保基础、AutoCAD 与良好英语）；2027 暑期专项预计明年 3–5 月启动。",
+  "trackingNote": "2027-01-02 三轮巡检：ABB 官网厦门在招总数由 38 岗收敛至 31 岗（新增 12-31 Quality Control Technician；原 12-09 采购 Intern 已下线），但强电高度对口的「Intern（Associate Project Engineer-Solutions）」（JR00057626，12-25 发布）继续 HTTP 200 在招；集中 2027 暑期专项预计 2027 年 3–5 月启动。",
   "trackingLogs": [
+    {
+      "date": "2027-01-02",
+      "status": "open-daily",
+      "summary": "三轮实测 ABB 中国官网厦门搜索页（keywords=Xiamen%20Intern 与 keywords=Xiamen）均 HTTP 200：厦门总在招岗由 12-26 的 38 岗调整为 31 岗（含 12-31 新发 Quality Control Technician），厦门 Intern 由 2 岗收敛为 1 岗（采购 Intern JR00055958 已下线），而 2026-12-25 发布的强电高度对口「Intern（Associate Project Engineer-Solutions）」（JR00057626，ELDS 数字化解决方案，电气/自动化本科、中低压开关柜与继保/AutoCAD/良好英语）继续 HTTP 200 在招。2027 暑期 8 周集中专项尚待 3–5 月开放，建议 1 月中旬复核 JR00057626 动态及新放日常 Intern。"
+    },
     {
       "date": "2026-12-21",
       "status": "open-daily",

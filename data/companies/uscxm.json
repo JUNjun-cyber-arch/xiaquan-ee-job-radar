@@ -14,10 +14,15 @@
     "高压 BCD 电源管理与车规级芯片代工"
   ],
   "researchedAt": "2026-11-24",
-  "lastTrackedAt": "2026-12-28",
+  "lastTrackedAt": "2027-01-01",
   "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-28 二轮巡检：官网 dlyResume.asp/compensations.asp 实测 HTTP 200，仅列直投 Jobs@uscxm.com、无实时岗位表，主通道仍为 2027 届校招直投；面向 2028 届的 4 周暑期项目未启动（2026-05-25 暑期批面向 2027 届、已于 2026-08-21 截止），预计 2027 年 4–5 月开放。",
+  "trackingNote": "2027-01-01 巡检：官网有效路径/Chinese/Careers/*.asp，仅直投Jobs@uscxm.com无在线列表，未见2028届2027暑期启动，维持open-campus，2027-04下旬起盯高校就业网。",
   "trackingLogs": [
+    {
+      "date": "2027-01-01",
+      "status": "open-campus",
+      "summary": "2027-01-01 巡检：官网有效路径/Chinese/Careers/*.asp，仅直投Jobs@uscxm.com无在线列表，未见2028届2027暑期启动，维持open-campus，2027-04下旬起盯高校就业网。"
+    },
     {
       "date": "2026-12-23",
       "status": "open-campus",

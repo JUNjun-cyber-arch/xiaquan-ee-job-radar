@@ -15,10 +15,15 @@
     "金属化薄膜产线自动化装备"
   ],
   "researchedAt": "2026-11-23",
-  "lastTrackedAt": "2026-12-28",
+  "lastTrackedAt": "2027-01-01",
   "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-28 二轮巡检：官网 jobs.html 实测 HTTP 200，岗位同 12-23 无变化（本科设备工程师 20 人、明确 PLC 梯形图/ST 与 C#/LabVIEW 上位机优先，工艺工程师 20 人，大专设备维护 60 人，均无发布日期，邮箱 farahr@faratronic.com.cn）；未见 2028 届 2027 暑期/日常实习专批，2027 年 3–4 月须主动邮件或双选会直联协商，高校顶岗见习线索仍待直链。",
+  "trackingNote": "2027-01-01 巡检：官网jobs.html仍3岗100人（本科设备20/工艺20/大专维护60），详情为旧发布日期，未见2028届暑期/日常实习专批，维持open-campus，2027-03至04直联协商。",
   "trackingLogs": [
+    {
+      "date": "2027-01-01",
+      "status": "open-campus",
+      "summary": "2027-01-01 巡检：官网jobs.html仍3岗100人（本科设备20/工艺20/大专维护60），详情为旧发布日期，未见2028届暑期/日常实习专批，维持open-campus，2027-03至04直联协商。"
+    },
     {
       "date": "2026-12-23",
       "status": "open-campus",

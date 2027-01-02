@@ -1,24 +1,24 @@
 /* 自动生成文件，请勿手动编辑。运行 node scripts/build_and_verify.mjs 更新 */
 window.__RADAR_DATA__ = {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01",
+  "generatedAt": "2027-01-02",
   "overview": {
-    "totalCompanies": 42,
-    "totalQueue": 42,
+    "totalCompanies": 43,
+    "totalQueue": 43,
     "pendingQueue": 0,
     "completionPct": 100,
-    "totalMatchedRoleInstances": 128,
+    "totalMatchedRoleInstances": 131,
     "realInternJdRoles": 19,
-    "campusRefRoles": 109,
+    "campusRefRoles": 112,
     "summerSupportCount": 5,
     "summerFitCounts": {
       "fit-8w": 5,
       "short-4w": 1,
       "need-3m": 4,
-      "negotiable": 22,
+      "negotiable": 23,
       "long-or-senior": 10
     },
-    "trackedCompaniesCount": 42,
+    "trackedCompaniesCount": 43,
     "recruitStatusCounts": {
       "open-summer": 0,
       "open-daily": 1,
@@ -26,16 +26,16 @@ window.__RADAR_DATA__ = {
       "open-campus": 23,
       "not-opened": 0,
       "closed": 0,
-      "watch": 18
+      "watch": 19
     },
     "uniqueSkillCount": 28,
     "cityCounts": {
-      "厦门": 34,
+      "厦门": 35,
       "泉州": 9
     },
     "trackCounts": {
       "电力电子/储能与配电": 22,
-      "高端装备与智能制造": 14,
+      "高端装备与智能制造": 15,
       "半导体/光电与精密制造": 5,
       "流程工业与能源央国企": 1
     }
@@ -115,7 +115,7 @@ window.__RADAR_DATA__ = {
   ],
   "queue": {
     "schemaVersion": 2,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "dailyTargetCount": 2,
     "items": [
       {
@@ -127,7 +127,7 @@ window.__RADAR_DATA__ = {
         "priority": "S",
         "status": "done",
         "researchedAt": "2026-11-22",
-        "lastTrackedAt": "2026-12-26",
+        "lastTrackedAt": "2027-01-02",
         "focusHint": "UPS/储能PCS/光伏逆变器，重点扒硬件测试与技术支持岗"
       },
       {
@@ -139,7 +139,7 @@ window.__RADAR_DATA__ = {
         "priority": "S",
         "status": "done",
         "researchedAt": "2026-11-22",
-        "lastTrackedAt": "2026-12-28",
+        "lastTrackedAt": "2027-01-01",
         "focusHint": "泉州洛江上市装备龙头，重点扒设备电气设计与PLC调试/售后"
       },
       {
@@ -151,7 +151,7 @@ window.__RADAR_DATA__ = {
         "priority": "S",
         "status": "done",
         "researchedAt": "2026-11-22",
-        "lastTrackedAt": "2026-12-26",
+        "lastTrackedAt": "2027-01-02",
         "focusHint": "中低压开关柜与配电外企标杆，扒电气工程/设备维护/技术支持与英语门槛"
       },
       {
@@ -163,7 +163,7 @@ window.__RADAR_DATA__ = {
         "priority": "S",
         "status": "done",
         "researchedAt": "2026-11-22",
-        "lastTrackedAt": "2026-12-26",
+        "lastTrackedAt": "2027-01-02",
         "focusHint": "厦门同安储能独角兽，扒设备工程/电气测试/储能系统技术支持"
       },
       {
@@ -187,7 +187,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-11-22",
-        "lastTrackedAt": "2026-12-28",
+        "lastTrackedAt": "2027-01-01",
         "focusHint": "外企中低压配电与工业自动化，对比ABB看实习门槛与岗位差异"
       },
       {
@@ -199,7 +199,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-11-23",
-        "lastTrackedAt": "2026-12-28",
+        "lastTrackedAt": "2027-01-01",
         "focusHint": "薄膜电容全球龙头，扒设备电气/测试与产线自动化岗"
       },
       {
@@ -211,7 +211,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-11-23",
-        "lastTrackedAt": "2026-12-28",
+        "lastTrackedAt": "2027-01-01",
         "focusHint": "翔安显示面板大厂，扒设备工程师/厂务电气真实倒班与培养情况"
       },
       {
@@ -223,7 +223,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-11-24",
-        "lastTrackedAt": "2026-12-27",
+        "lastTrackedAt": "2027-01-01",
         "focusHint": "跨厦泉双基地，对比光电芯片设备工程与厂务动力电气岗"
       },
       {
@@ -235,7 +235,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-11-24",
-        "lastTrackedAt": "2026-12-28",
+        "lastTrackedAt": "2027-01-01",
         "focusHint": "翔安晶圆厂，扒设备工程师/厂务电力系统要求与暑期项目详情"
       },
       {
@@ -247,7 +247,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-11-25",
-        "lastTrackedAt": "2026-12-28",
+        "lastTrackedAt": "2027-01-01",
         "focusHint": "海沧功率半导体晶圆制造，扒设备工程与测试岗"
       },
       {
@@ -439,7 +439,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-12-21",
-        "lastTrackedAt": "2026-12-27",
+        "lastTrackedAt": "2027-01-01",
         "focusHint": "自主拓展：中国航天科工旗下集美灌口机器人系统集成“小巨人”，重点扒 PLC 调试、电气设计与售后调试实习"
       },
       {
@@ -463,7 +463,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-12-23",
-        "lastTrackedAt": "2026-12-28",
+        "lastTrackedAt": "2027-01-01",
         "focusHint": "候选转正：海沧国家级专精特新重点“小巨人”暨厦理横向合作企业，专注 UPS/储能 PCS/逆变器，重点扒电源硬件应力测试、功率硬件与技术支持"
       },
       {
@@ -559,7 +559,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-12-27",
-        "lastTrackedAt": "2026-12-27",
+        "lastTrackedAt": "2027-01-01",
         "focusHint": "候选转正：翔安民安大道 6666 号港股上市大型动力及储能电池基地（HK 03931），补齐海辰/新能安/中创新航厦门储能电池三强对照，官网在招 27 届厦门设备/质量（电气优先）/工艺工程师"
       },
       {
@@ -571,7 +571,7 @@ window.__RADAR_DATA__ = {
         "priority": "A",
         "status": "done",
         "researchedAt": "2026-12-28",
-        "lastTrackedAt": "2026-12-28",
+        "lastTrackedAt": "2027-01-01",
         "focusHint": "候选转正：泉州鲤城江南高新区国家级专精特新“小巨人”暨省级环网柜单项冠军，官网在招泉州本科电气工程师（2人）与质检员（7人），补齐泉州中压配电开关柜对比样本"
       },
       {
@@ -621,6 +621,18 @@ window.__RADAR_DATA__ = {
         "researchedAt": "2027-01-01",
         "lastTrackedAt": "2027-01-01",
         "focusHint": "候选转正：翔安区 A 股上市好利科技（002729）全资子公司暨国家级专精特新“小巨人”，2026-12 刚获 CNAS L26976 检测中心认可，官网在招产品开发/售前技术支持/工艺开发专员（电气/自动化本科），与赛尔特/大恒组成翔安电路保护三强对照"
+      },
+      {
+        "order": 43,
+        "id": "leelen-xm",
+        "name": "厦门立林科技（立林智能）",
+        "city": "厦门",
+        "track": "高端装备与智能制造",
+        "priority": "A",
+        "status": "done",
+        "researchedAt": "2027-01-02",
+        "lastTrackedAt": "2027-01-02",
+        "focusHint": "候选转正：紧邻厦门理工的集美区铁山路智造龙头（员工 2000+/研发 500+，福建省制造业单项冠军），官网明文提供免费自助餐/酒店公寓/三高人才房/班车，集团下设“智能电气”板块（同城立林电气控制专注断路器控制器/ATSC），重点扒总部硬件测试、电源电控与系统技术支持"
       }
     ],
     "phase2Candidates": [
@@ -753,19 +765,6 @@ window.__RADAR_DATA__ = {
         "clueUrl": "https://www.iotcomm.com.cn/outlets"
       },
       {
-        "id": "leelen-xm",
-        "name": "厦门立林科技有限公司（立林智能）",
-        "city": "厦门",
-        "track": "高端装备与智能制造",
-        "roles": [
-          "ee-test",
-          "equip-elec",
-          "tech-support"
-        ],
-        "reason": "【2026-12-31 联网发掘+实测】位于厦门市集美区铁山路立林大厦（紧邻厦门理工学院），员工约 2000 人/研发超 500 人，主营楼寓对讲、智慧家庭与智能电控面板/智能配电控制；实测官网 join、join/talents 与 join/welfare 均 HTTP 200（明文提供免费自助工作餐、酒店式员工公寓、三高企业人才住房、自有班车及年底双薪），且设面向应届本科的“星计划”研究院招聘通道。",
-        "clueUrl": "https://www.leelen.com/join"
-      },
-      {
         "id": "qlled-xm",
         "name": "厦门强力巨彩光电科技有限公司",
         "city": "厦门",
@@ -829,6 +828,45 @@ window.__RADAR_DATA__ = {
         ],
         "reason": "【2027-01-01 联网发掘+实测】总部位于厦门翔安火炬园，A 股创业板上市企业（300102），主营 LED 外延片、芯片与砷化镓光伏芯片制造；实测官网 changelight.com.cn（HTTP 200），其厦门基地常年通过校企双选招募设备工程师、电气/机电维护与动力技术本科人才（注：官网挂接的 Moka 历史站点 68134 当前显示已关停，待春季核实新批次入口）。",
         "clueUrl": "https://www.changelight.com.cn/"
+      },
+      {
+        "id": "lealyn-xm",
+        "name": "厦门立林电气控制技术有限公司",
+        "city": "厦门",
+        "track": "电力电子/储能与配电",
+        "roles": [
+          "ee-test",
+          "equip-elec",
+          "tech-support"
+        ],
+        "reason": "【2027-01-02 联网发掘+实测】位于厦门市集美区灌口镇松林路 6 号（立林集团旗下智能电气骨干企业，自建 33,000㎡ 电子厂房），专注中低压断路器智能控制器/脱扣器、ATSC/BTSC 双电源自动转换控制器与马达保护器，服务 ABB、施耐德、海格、罗格朗、德力西等全球头部客户；实测官网招聘页 lealyn.com/job.aspx（HTTP 200）实时在招电子工程师（含测试设备开发）、质量主管（8D/老化/型式试验）与工艺工程师，明文 5 天 8 小时双休、免费午餐、单身公寓及途经诚毅学院/华大/集美软件园班车，强电/电气本科对口度极高。",
+        "clueUrl": "https://www.lealyn.com/job.aspx?FId=t11:1:6&TypeId=1"
+      },
+      {
+        "id": "milesight-xm",
+        "name": "厦门星纵物联科技有限公司（Milesight）",
+        "city": "厦门",
+        "track": "高端装备与智能制造",
+        "roles": [
+          "ee-test",
+          "equip-elec",
+          "tech-support"
+        ],
+        "reason": "【2027-01-02 联网发掘+实测】总部位于厦门集美软件园三期，国家级专精特新“小巨人”AIoT 智能感知与工业边缘网关企业；实测北森校招门户 milesight.zhiye.com/campus（HTTP 200）在招 16 个 2027 届校招岗（研发序列 7 岗含 2026-12-14 新发「初级硬件开发工程师(J12365)」「初级硬件测试工程师(J12364)」及单片机/应用/软件测试岗），且校招 FAQ 明文设有提前实习与转正通道，社招另有 8 岗在招。",
+        "clueUrl": "https://milesight.zhiye.com/campus"
+      },
+      {
+        "id": "savch-qz",
+        "name": "泉州市桑川电气设备有限公司（三碁电气 SAVCH）",
+        "city": "泉州",
+        "track": "电力电子/储能与配电",
+        "roles": [
+          "ee-test",
+          "equip-elec",
+          "tech-support"
+        ],
+        "reason": "【2027-01-02 联网发掘+实测】位于泉州市鲤城区江南高新园区紫新路 3 号（2001 年落地泉州，国际品牌电机驱动器代工厂背景），专注工业变频器、交流伺服驱动器、光伏水泵变频及新型储能工控设备研发制造；实测官网 savch.net/about.html 与 contact.html（HTTP 200）在线，适合作为泉州“电机驱动与电力电子变频”赛道关键补充样本。",
+        "clueUrl": "https://www.savch.net/about.html"
       }
     ]
   },
@@ -1227,6 +1265,34 @@ window.__RADAR_DATA__ = {
       ],
       "headline": "2027 元旦首战：转正「好利来电路保护（#42 · 新获 CNAS L26976 翔安小巨人）」× 清零 12-25 遗留（群峰官网新版 16 岗 / 唯恩 / 德基申）兼收口 12-31 四企",
       "keyTakeaway": "2027 年首日全库推进至 42 企并补充 3 家实测 https:// 厦门候选（亿联网络 / 雅迅智联 / 乾照光电，候选池达 16 家）：① 候选转正 #42 好利来（厦门）电路保护（A 股好利科技 002729 全资子公司暨国家级小巨人，2026-12 刚获 CNAS L26976 实验室认可，官网在招产品开发3人/售前技术支持1人/工艺开发1人均含电气自动化本科，与赛尔特/大恒组成翔安电路保护三强对照，标 negotiable + spring-main + watch）；② 清零 12-25 仅余三企——捕获福建群峰机械官网重大改版（原校社招旧链均重定向至新版 qunfeng.com/zh/talent-recruitment 并新上线 16 个实时岗位与华大/泉信校企合作详情，暂缺独立电气/PLC 与暑期岗），复查唯恩电气维持 2026-09 批次 12 岗、德基申 HTTPS 仍报 TLS 内部错误（维持 unverified-lead）；③ 同步校验收口 12-31 晚 Muse 互补巡检四企（宏发 / 华联电子 / 中化泉州石化 / 厦钨新能），全库 42 企最新巡检已全部推进至最近一周内（12-26 至 01-01）。"
+    },
+    {
+      "day": 27,
+      "date": "2027-01-02",
+      "batchId": "day-27",
+      "taskType": "mixed",
+      "reportFile": "daily-2027-01-02-day-27.md",
+      "addedCompanies": [
+        "leelen-xm"
+      ],
+      "updatedCompanies": [
+        "kehua-data",
+        "abb-xiamen",
+        "hithium",
+        "sanan-opto",
+        "calb-xiamen",
+        "siert-xm",
+        "schneider-xiamen",
+        "fara-electronics",
+        "tianma-xiamen",
+        "uscxm",
+        "silan-xiamen",
+        "evada-xm",
+        "qixing-electric-qz",
+        "nflg"
+      ],
+      "headline": "转正「厦门立林科技（#43 · 集美毗邻厦理智造龙头）」× 三轮复查 S 级三巨头（科华研后补录 / ABB 强电 Intern 延续 / 海辰）兼收口 01-01 十一企",
+      "keyTakeaway": "全库推进至 43 企并扩充候选池至 18 家（新入立林电气控制 / 星纵物联 / 泉州三碁电气）：① 候选转正 #43 厦门立林科技（立林智能，集美铁山路紧邻厦理，福建省制造业单项冠军，官网明文免费自助工作餐/酒店公寓/三高人才房/班车，且旗下立林电气控制同城灌口专攻断路器智能控制器，标 negotiable + spring-main + watch）；② Playwright 绕过 WAF 实测 S 级三强：ABB 厦门总在招由 38 岗收敛至 31 岗（采购 Intern 下线），但强电高度对口「Intern（Associate Project Engineer-Solutions）」（JR00057626）继续 HTTP 200 在招；科华数据 Moka 校招 66 岗/厦门 45 岗（12-21 已启研后补录）搜“实习”0 结果；海辰储能 Moka 校招 238 岗搜“实习”0 结果、社招仅存 2026-01 历史占位；三强 2028 届 8 周暑期专项均待 2027 年 3–5 月开启；③ 同步校验收口 2027-01-01 Muse 互补巡检 11 企，全库 43 企最新巡检全面刷新至最近 5 天内（12-29 至 01-02）。"
     }
   ],
   "companies": [
@@ -1249,10 +1315,15 @@ window.__RADAR_DATA__ = {
         "充电桩"
       ],
       "researchedAt": "2026-11-22",
-      "lastTrackedAt": "2026-12-26",
+      "lastTrackedAt": "2027-01-02",
       "recruitStatus2027": "open-campus",
-      "trackingNote": "2026-12-26 巡检：官网 join 与 Moka 校招（92510）/社招（116137）门户实测均 HTTP 200，2027 届校招（含研后补录、硬件测试/电气/技术支持）持续在线；面向 2028 届的 2027 暑期专项尚未启动（预计 2027 年 3–5 月开放）。",
+      "trackingNote": "2027-01-02 三轮巡检：官网 join 与 Moka 校招（92510，在招 66 岗/厦门 45 岗）/社招（116137，在招 246 岗）门户实测均 HTTP 200；2026-12-21 已启动「2027 届校招研后补录专场（招满即止）」，校招“实习”筛选实测仍为 0 岗、社招 246 岗主招 3 年+经验，面向 2028 届的 2027 暑期专项尚未启动（预计 2027 年 3–5 月开放）。",
       "trackingLogs": [
+        {
+          "date": "2027-01-02",
+          "status": "open-campus",
+          "summary": "三轮复查官网 kehua.com.cn/join、Moka 校招（92510）与社招（116137）均 HTTP 200 正常；Playwright 实测 Moka 校招共 66 岗在招（其中厦门市 45 岗，搜“实习”为 0 结果，2026-12-21 起开启 2027 届研后补录、招满即止），社招 246 岗在招；面向 2028 届的 2027 暑期技术实习专项尚未启动，预计 2027 年 3–5 月开放，下次重点复查 2027 年 3 月初春招与暑期开招窗口。"
+        },
         {
           "date": "2026-12-21",
           "status": "open-campus",
@@ -1566,10 +1637,15 @@ window.__RADAR_DATA__ = {
         "装备智控自动化系统"
       ],
       "researchedAt": "2026-11-22",
-      "lastTrackedAt": "2026-12-28",
+      "lastTrackedAt": "2027-01-01",
       "recruitStatus2027": "open-campus",
-      "trackingNote": "2026-12-28 二轮巡检：官网 2027 校招专题页（xiaoyuanzhaopin2027.htm）持续 HTTP 200 在线（研发 40 人 5-15K/月、售后 25 人 4-6K/月含电气自动化、销售 20 人），七险一金+免费宿舍+双休口径不变；官网 /hr/ 下未单设独立实习专页，暂未开 2028 届暑期批次，2027 年 3–4 月直联 hr@nflg.com 或春季双选会协商。",
+      "trackingNote": "2027-01-01巡检：官网2027校招专题页HTTP 200（仅面向2026.9-2027.8毕业的2027届，3类85人：技术研发40/售后25含电气自动化/销售20，无发布/截止日），无实习/暑期/2028届/春招字样；2028专题页与/hr/均404，官网新闻更新至2026-12-23无新招聘公告，第三方平台及公众号未核验，维持open-campus，未见2028届暑期专批。",
       "trackingLogs": [
+        {
+          "date": "2027-01-01",
+          "status": "open-campus",
+          "summary": "2027-01-01巡检：官网2027校招专题页HTTP 200（仅面向2026.9-2027.8毕业的2027届，3类85人：技术研发40/售后25含电气自动化/销售20，无发布/截止日），无实习/暑期/2028届/春招字样；2028专题页与/hr/均404，官网新闻更新至2026-12-23无新招聘公告，第三方平台及公众号未核验，维持open-campus，未见2028届暑期专批。"
+        },
         {
           "date": "2026-12-22",
           "status": "open-campus",
@@ -1852,10 +1928,15 @@ window.__RADAR_DATA__ = {
         "数字化智慧配电解决方案"
       ],
       "researchedAt": "2026-11-22",
-      "lastTrackedAt": "2026-12-26",
+      "lastTrackedAt": "2027-01-02",
       "recruitStatus2027": "open-daily",
-      "trackingNote": "2026-12-26 巡检【重要新岗】：实测 ABB 官网厦门共 38 岗在招，含 2026-12-25 新发布的强电对口日常实习「Intern（Associate Project Engineer-Solutions）」（JR00057626，ELDS 解决方案，要求电气/自动化本科、中低压开关柜与继保基础、AutoCAD 与良好英语）；2027 暑期专项预计明年 3–5 月启动。",
+      "trackingNote": "2027-01-02 三轮巡检：ABB 官网厦门在招总数由 38 岗收敛至 31 岗（新增 12-31 Quality Control Technician；原 12-09 采购 Intern 已下线），但强电高度对口的「Intern（Associate Project Engineer-Solutions）」（JR00057626，12-25 发布）继续 HTTP 200 在招；集中 2027 暑期专项预计 2027 年 3–5 月启动。",
       "trackingLogs": [
+        {
+          "date": "2027-01-02",
+          "status": "open-daily",
+          "summary": "三轮实测 ABB 中国官网厦门搜索页（keywords=Xiamen%20Intern 与 keywords=Xiamen）均 HTTP 200：厦门总在招岗由 12-26 的 38 岗调整为 31 岗（含 12-31 新发 Quality Control Technician），厦门 Intern 由 2 岗收敛为 1 岗（采购 Intern JR00055958 已下线），而 2026-12-25 发布的强电高度对口「Intern（Associate Project Engineer-Solutions）」（JR00057626，ELDS 数字化解决方案，电气/自动化本科、中低压开关柜与继保/AutoCAD/良好英语）继续 HTTP 200 在招。2027 暑期 8 周集中专项尚待 3–5 月开放，建议 1 月中旬复核 JR00057626 动态及新放日常 Intern。"
+        },
         {
           "date": "2026-12-21",
           "status": "open-daily",
@@ -2208,10 +2289,15 @@ window.__RADAR_DATA__ = {
         "液冷储能集装箱系统（BMS/PCS/EMS）"
       ],
       "researchedAt": "2026-11-22",
-      "lastTrackedAt": "2026-12-26",
+      "lastTrackedAt": "2027-01-02",
       "recruitStatus2027": "open-campus",
-      "trackingNote": "2026-12-26 巡检：官网 careers.html 与 Moka 校招（70080）/社招（142605）门户均 HTTP 200，2027 届“未来星”校招（含同安电气工程师/电气设计/智能设备开发）持续在招；面向 2028 届的 2027 暑期实习专项尚未启动（预计 2027 年 3–5 月开放）。",
+      "trackingNote": "2027-01-02 三轮巡检：官网 careers.html 与 Moka 校招（70080，在招 238 岗/搜“实习”0 结果）/社招（142605，在招 518 岗/仅存 2026-01 历史实习占位）及民大简章均 HTTP 200；2027 届“未来星”校招继续在招（含系统测试/中压及 PCS 调试/电气），面向 2028 届的 2027 暑期专项尚未启动（预计 2027 年 3–5 月开放）。",
       "trackingLogs": [
+        {
+          "date": "2027-01-02",
+          "status": "open-campus",
+          "summary": "三轮复查官网 cn.hithium.com/about/careers.html、Moka 校招（70080）、Moka 社招（142605）及民大校招简章（career.muc.edu.cn，800 人未来星计划）均 HTTP 200。Playwright 实测 Moka 校招共 238 岗在线（含系统测试工程师、储能中压调试、PCS 调试与电气工程本科岗，搜“实习”为 0 结果）；社招 518 岗中搜“实习”仅余 2026-01-24 历史无描述占位条目，未见 2028 届 2027 暑期专项释放，下次于 2027 年 3 月初复查春招与暑期窗口。"
+        },
         {
           "date": "2026-12-21",
           "status": "open-campus",
@@ -2835,10 +2921,15 @@ window.__RADAR_DATA__ = {
         "UPS 及配电自动化成套产品"
       ],
       "researchedAt": "2026-11-22",
-      "lastTrackedAt": "2026-12-28",
+      "lastTrackedAt": "2027-01-01",
       "recruitStatus2027": "open-campus",
-      "trackingNote": "2026-12-28 二轮巡检：2027 施耐德秋招专题页（zhipin.com/zt/schneider/index.html 与 xingyipeixunsheng.html）持续 HTTP 200 在线，而暑期实习专页（shixisheng.html）仍停留“2026暑期实习生计划”历史版本；careers.se.com 跨境访问仍存在超时限制，2027 暑期（6–9 月 3 个月）预计 2027 年 3–5 月集中放岗。",
+      "trackingNote": "2027-01-01 巡检：智聘2027秋招专题在线，实测组织树合计254岗（四大新星+AI星火11岗）；AI星火面向2027-2028届但仅北上广无厦门；暑期专页仍2026版，careers.se.com仍超时，厦门具体岗未核验，维持open-campus。",
       "trackingLogs": [
+        {
+          "date": "2027-01-01",
+          "status": "open-campus",
+          "summary": "2027-01-01 巡检：智聘2027秋招专题在线，实测组织树合计254岗（四大新星+AI星火11岗）；AI星火面向2027-2028届但仅北上广无厦门；暑期专页仍2026版，careers.se.com仍超时，厦门具体岗未核验，维持open-campus。"
+        },
         {
           "date": "2026-12-22",
           "status": "open-campus",
@@ -3068,10 +3159,15 @@ window.__RADAR_DATA__ = {
         "金属化薄膜产线自动化装备"
       ],
       "researchedAt": "2026-11-23",
-      "lastTrackedAt": "2026-12-28",
+      "lastTrackedAt": "2027-01-01",
       "recruitStatus2027": "open-campus",
-      "trackingNote": "2026-12-28 二轮巡检：官网 jobs.html 实测 HTTP 200，岗位同 12-23 无变化（本科设备工程师 20 人、明确 PLC 梯形图/ST 与 C#/LabVIEW 上位机优先，工艺工程师 20 人，大专设备维护 60 人，均无发布日期，邮箱 farahr@faratronic.com.cn）；未见 2028 届 2027 暑期/日常实习专批，2027 年 3–4 月须主动邮件或双选会直联协商，高校顶岗见习线索仍待直链。",
+      "trackingNote": "2027-01-01 巡检：官网jobs.html仍3岗100人（本科设备20/工艺20/大专维护60），详情为旧发布日期，未见2028届暑期/日常实习专批，维持open-campus，2027-03至04直联协商。",
       "trackingLogs": [
+        {
+          "date": "2027-01-01",
+          "status": "open-campus",
+          "summary": "2027-01-01 巡检：官网jobs.html仍3岗100人（本科设备20/工艺20/大专维护60），详情为旧发布日期，未见2028届暑期/日常实习专批，维持open-campus，2027-03至04直联协商。"
+        },
         {
           "date": "2026-12-23",
           "status": "open-campus",
@@ -3352,10 +3448,15 @@ window.__RADAR_DATA__ = {
         "Micro-LED 新型显示产线"
       ],
       "researchedAt": "2026-11-23",
-      "lastTrackedAt": "2026-12-28",
+      "lastTrackedAt": "2027-01-01",
       "recruitStatus2027": "open-campus",
-      "trackingNote": "2026-12-28 二轮巡检：Moka 2027 校招门户 170490 无 Cookie 返回 302 自跳、带 Cookie 实测 HTTP 200，仍在招 134 岗（研发 64/智能制造 48/职能 22）含厦门 MES 运营/电路设计/自动化岗（2026-12-08 更新，人数隐藏）；无实习/暑期专项入口，未见 2028 届 2027 T-MAN 暑期专项，预计 2027 年 3–5 月开放。",
+      "trackingNote": "2027-01-01 巡检：Moka校招仍134岗（研发64/智造48/职能22），厦门自动化/MES/电路岗更新日2026-12-08无变化，无实习入口，未见2028届暑期专项，维持open-campus。",
       "trackingLogs": [
+        {
+          "date": "2027-01-01",
+          "status": "open-campus",
+          "summary": "2027-01-01 巡检：Moka校招仍134岗（研发64/智造48/职能22），厦门自动化/MES/电路岗更新日2026-12-08无变化，无实习入口，未见2028届暑期专项，维持open-campus。"
+        },
         {
           "date": "2026-12-23",
           "status": "open-campus",
@@ -3646,10 +3747,15 @@ window.__RADAR_DATA__ = {
         "车规级 Mini/Micro LED 芯片"
       ],
       "researchedAt": "2026-11-24",
-      "lastTrackedAt": "2026-12-27",
+      "lastTrackedAt": "2027-01-01",
       "recruitStatus2027": "open-campus",
-      "trackingNote": "2026-12-27 巡检（成功消除官网未核验线索）：实测三安光电官网、三安集成人才页及官方北森门户 sanan-e.zhiye.com（HTTP 200，全集团 159 岗在线），含 14 个 2026-09-08 批次 2027 届校招岗（设备工程师 310939710、制造工程师、测试工程师 311182939 均本科电气/自动化对口）；“实习”关键词返回 0 岗，暂未开 2028 届暑期专批，维持 long-or-senior / autumn-watch。",
+      "trackingNote": "2027-01-01 巡检：官方北森 sanan-e.zhiye.com/campus/jobs HTTP 200，导航仍无实习生入口，未见2028届2027暑期专批；北森POST接口今日超时，全集团在招数未能复核（上次159岗/14校招岗不冒充今日数据），维持open-campus，浏览器补核。",
       "trackingLogs": [
+        {
+          "date": "2027-01-01",
+          "status": "open-campus",
+          "summary": "2027-01-01 巡检：官方北森 sanan-e.zhiye.com/campus/jobs HTTP 200，导航仍无实习生入口，未见2028届2027暑期专批；北森POST接口今日超时，全集团在招数未能复核（上次159岗/14校招岗不冒充今日数据），维持open-campus，浏览器补核。"
+        },
         {
           "date": "2026-12-27",
           "status": "open-campus",
@@ -3937,10 +4043,15 @@ window.__RADAR_DATA__ = {
         "高压 BCD 电源管理与车规级芯片代工"
       ],
       "researchedAt": "2026-11-24",
-      "lastTrackedAt": "2026-12-28",
+      "lastTrackedAt": "2027-01-01",
       "recruitStatus2027": "open-campus",
-      "trackingNote": "2026-12-28 二轮巡检：官网 dlyResume.asp/compensations.asp 实测 HTTP 200，仅列直投 Jobs@uscxm.com、无实时岗位表，主通道仍为 2027 届校招直投；面向 2028 届的 4 周暑期项目未启动（2026-05-25 暑期批面向 2027 届、已于 2026-08-21 截止），预计 2027 年 4–5 月开放。",
+      "trackingNote": "2027-01-01 巡检：官网有效路径/Chinese/Careers/*.asp，仅直投Jobs@uscxm.com无在线列表，未见2028届2027暑期启动，维持open-campus，2027-04下旬起盯高校就业网。",
       "trackingLogs": [
+        {
+          "date": "2027-01-01",
+          "status": "open-campus",
+          "summary": "2027-01-01 巡检：官网有效路径/Chinese/Careers/*.asp，仅直投Jobs@uscxm.com无在线列表，未见2028届2027暑期启动，维持open-campus，2027-04下旬起盯高校就业网。"
+        },
         {
           "date": "2026-12-23",
           "status": "open-campus",
@@ -4188,10 +4299,15 @@ window.__RADAR_DATA__ = {
         "8 英寸 SiC 功率器件芯片生产线（士兰集宏）"
       ],
       "researchedAt": "2026-11-25",
-      "lastTrackedAt": "2026-12-28",
+      "lastTrackedAt": "2027-01-01",
       "recruitStatus2027": "open-campus",
-      "trackingNote": "2026-12-28 二轮巡检：官方北森门户（silanslw.zhiye.com）接口实测全集团 62 岗在招（60 校招+2 社招，实习 0 岗），厦门区 2027 届 SiC/LED/12吋设备工程师（本科电气/自动化+四级）及 11-25 刷新的应用开发工程师仍在招；同时核实嘉庚学院生产实习生页（mee.xujc.com）GET HTTP 200 正常，暂未见 2028 届 8 周暑期研发批。",
+      "trackingNote": "2027-01-01 巡检：北森silanslw.zhiye.com与集团官网join/campus页200，导航无实习入口且官网实习生招聘被注释隐藏，未见2028届暑期专批；北森POST超时，上次62岗未能今日复核，维持open-campus待浏览器复核。",
       "trackingLogs": [
+        {
+          "date": "2027-01-01",
+          "status": "open-campus",
+          "summary": "2027-01-01 巡检：北森silanslw.zhiye.com与集团官网join/campus页200，导航无实习入口且官网实习生招聘被注释隐藏，未见2028届暑期专批；北森POST超时，上次62岗未能今日复核，维持open-campus待浏览器复核。"
+        },
         {
           "date": "2026-12-22",
           "status": "open-campus",
@@ -9570,10 +9686,15 @@ window.__RADAR_DATA__ = {
         "数字化工厂整体自动化解决方案"
       ],
       "researchedAt": "2026-12-21",
-      "lastTrackedAt": "2026-12-27",
+      "lastTrackedAt": "2027-01-01",
       "recruitStatus2027": "watch",
-      "trackingNote": "2026-12-27 巡检（官网 HTTPS 恢复并升级直链）：实测官网 www.siert.net、gong-si-jie-shao 与 lian-xi-wo-men 已恢复正常 HTTPS（HTTP 200），公开邮箱 wangtianchao@siert.net；官网仍为产品展示站未单设 2027 暑期专页，暂未见 2028 届暑期公告，维持 negotiable / rolling，2027 年 3–5 月结合厦理/集大双选会及 51job/智联直联。",
+      "trackingNote": "2027-01-01 巡检：官网siert.net HTTPS正常，全站sitemap与8个招聘路径探测确认无招聘板块（搜索旧摘要为缓存），未见2028届暑期公告，维持watch，后续改盯BOSS/51job/本地高校就业网。",
       "trackingLogs": [
+        {
+          "date": "2027-01-01",
+          "status": "watch",
+          "summary": "2027-01-01 巡检：官网siert.net HTTPS正常，全站sitemap与8个招聘路径探测确认无招聘板块（搜索旧摘要为缓存），未见2028届暑期公告，维持watch，后续改盯BOSS/51job/本地高校就业网。"
+        },
         {
           "date": "2026-12-27",
           "status": "watch",
@@ -10171,10 +10292,15 @@ window.__RADAR_DATA__ = {
         "微模块数据中心（MDC）基础设施及电力模组解决方案"
       ],
       "researchedAt": "2026-12-23",
-      "lastTrackedAt": "2026-12-28",
+      "lastTrackedAt": "2027-01-01",
       "recruitStatus2027": "watch",
-      "trackingNote": "2026-12-28 二轮巡检：官网 joinus/38.html 维持 2026-09-20 批次（售前 2 人/项目支持 2 人/营销 10 人及软硬件工程师，hr@evadaups.com），joinus/37.html 校招页仍停 2025 批次，故由 open-campus 调为 watch；已补齐厦理电气学院 2024-09 横向合作政务/央媒直链（非招聘通知），未见 2028 届暑期专批，2027 春季可依托横向项目或直投协商。",
+      "trackingNote": "2027-01-01巡检：官网社招 joinus/38.html（9岗，最新2026/09/20，含软硬件/售前/项目支持）与校招 joinus/37.html（5岗，停2025/09/10及2025/05/25批次）均HTTP 200且无实习/暑期/2028届字样；joinus/39.html为空模板，官网新闻更新至2026-12-30无新招聘公告，第三方平台及公众号未核验，维持watch，未见2028届暑期专批。",
       "trackingLogs": [
+        {
+          "date": "2027-01-01",
+          "status": "watch",
+          "summary": "2027-01-01巡检：官网社招 joinus/38.html（9岗，最新2026/09/20，含软硬件/售前/项目支持）与校招 joinus/37.html（5岗，停2025/09/10及2025/05/25批次）均HTTP 200且无实习/暑期/2028届字样；joinus/39.html为空模板，官网新闻更新至2026-12-30无新招聘公告，第三方平台及公众号未核验，维持watch，未见2028届暑期专批。"
+        },
         {
           "date": "2026-12-23",
           "status": "open-campus",
@@ -12662,10 +12788,15 @@ window.__RADAR_DATA__ = {
         "高安全平台化电池及电源管理系统配套方案"
       ],
       "researchedAt": "2026-12-27",
-      "lastTrackedAt": "2026-12-27",
+      "lastTrackedAt": "2027-01-01",
       "recruitStatus2027": "open-campus",
-      "trackingNote": "2026-12-27 转正入库实测：官网校招门户（calbjs.zhiye.com/campus/jobs）HTTP 200 且 API 实时在招 241 岗（含 2027 届校招 67 岗），厦门基地在线 5 岗中 3 岗为 2026-11-12 发布的 2027 届校招全职岗（设备工程师 J14780 / 质量工程师 J14782 / 工艺工程师 J14781）；当前未见面向 2028 届的独立 8 周暑期或日常实习岗（关键词“实习”返回 0 岗），2027 年 3–5 月盯紧官方校招号与厦门春季引才。",
+      "trackingNote": "2027-01-01 巡检：calbjs.zhiye.com/campus/jobs HTTP 200，导航无实习入口，未见2028届暑期专批；厦门2027届设备J14780/工艺J14781/质量J14782仍在公开索引；北森POST超时，实时总数未核验，维持open-campus。",
       "trackingLogs": [
+        {
+          "date": "2027-01-01",
+          "status": "open-campus",
+          "summary": "2027-01-01 巡检：calbjs.zhiye.com/campus/jobs HTTP 200，导航无实习入口，未见2028届暑期专批；厦门2027届设备J14780/工艺J14781/质量J14782仍在公开索引；北森POST超时，实时总数未核验，维持open-campus。"
+        },
         {
           "date": "2026-12-27",
           "status": "open-campus",
@@ -12957,10 +13088,15 @@ window.__RADAR_DATA__ = {
         "硅橡胶冷缩电缆附件、电缆接插件及电缆分支箱"
       ],
       "researchedAt": "2026-12-28",
-      "lastTrackedAt": "2026-12-28",
+      "lastTrackedAt": "2027-01-01",
       "recruitStatus2027": "watch",
-      "trackingNote": "2026-12-28 转正入库实测：官网招聘栏（JobPosting_list.html 及详情页）HTTP 200 在招泉州鲤城本科「电气工程师（2人）」「结构工程师（2人）」与大专「质检员（7人）」，暂未单设面向 2028 届的 8 周暑期夏令营；2027 年 3–5 月需带中低压开关柜原理图作品直联技术/人力通道协商。",
+      "trackingNote": "2027-01-01巡检：官网招聘列表及3个详情页均HTTP 200（质检员7人/1年以内、结构工程师2人/1-3年、电气工程师2人/1-3年，均泉州鲤城），无页面发布日期且无实习/暑期/校招/2028届字样；未检索到2026-12至2027-01新校招或实习公告（第三方平台及公众号未核验），维持watch，未见2028届暑期专批。",
       "trackingLogs": [
+        {
+          "date": "2027-01-01",
+          "status": "watch",
+          "summary": "2027-01-01巡检：官网招聘列表及3个详情页均HTTP 200（质检员7人/1年以内、结构工程师2人/1-3年、电气工程师2人/1-3年，均泉州鲤城），无页面发布日期且无实习/暑期/校招/2028届字样；未检索到2026-12至2027-01新校招或实习公告（第三方平台及公众号未核验），维持watch，未见2028届暑期专批。"
+        },
         {
           "date": "2026-12-28",
           "status": "watch",
@@ -14524,6 +14660,294 @@ window.__RADAR_DATA__ = {
       "cities": [
         "厦门"
       ]
+    },
+    {
+      "id": "leelen-xm",
+      "name": "厦门立林科技（立林智能）",
+      "fullName": "厦门立林科技有限公司（立林集团总部，关联智能电气板块：厦门立林电气控制技术有限公司 / 立林高压电气）",
+      "city": "厦门",
+      "districts": [
+        "厦门市集美区铁山路 151 号（立林集团总部暨智慧物联科技园，紧邻厦门理工学院）",
+        "厦门市集美区灌口镇松林路 6 号（同城关联电气板块：厦门立林电气控制技术有限公司）"
+      ],
+      "track": "高端装备与智能制造",
+      "companyType": "国家级专精特新关联/制造业单项冠军高新技术龙头（民企 · 1992 年创立 · 集团员工 2000+ / 研发 500+）",
+      "coreProducts": [
+        "智慧家庭智能电控面板、智能照明控制器与全屋智能主机",
+        "楼寓可视对讲系统、智慧社区与智慧康养终端硬件",
+        "同城集团智能电气板块（立林电气控制）：中低压断路器智能控制器/脱扣器、ATSC/BTSC 双电源自动转换控制器与马达保护器"
+      ],
+      "researchedAt": "2027-01-02",
+      "lastTrackedAt": "2027-01-02",
+      "recruitStatus2027": "watch",
+      "trackingNote": "2027-01-02 从候选池转正入库 #43：实测官网 join、join/talents、join/welfare、about/industry 均 HTTP 200，福利明文包含免费自助工作餐、酒店式员工公寓、三高企业人才住房与班车；集团站外链厦门人才网（xmrc.com.cn 需登录）且同城立林电气控制官网（lealyn.com）实时在招电子/质量/工艺 4 岗并明文 5 天 8 小时双休，暂未见 2028 届独立暑期专批，春季可依托集美毗邻优势直联探测。",
+      "trackingLogs": [
+        {
+          "date": "2027-01-02",
+          "status": "watch",
+          "summary": "从 phase2Candidates 转正入库 #43。实测 leelen.com/join、/join/talents、/join/welfare、/about、/about/industry、/about/honor 与 /about/technology 均 HTTP 200；核实其集团下辖物联网与智能电气两大主轴（同城灌口立林电气控制 lealyn.com/job.aspx HTTP 200 实时挂牌 2026-06-01 批次 4 岗且明文 5 天 8 小时双休、诚毅学院/华大/集美软件园通勤班车），leelen.com 本站外链 xmrc.com.cn 需登录且未单设 2028 届暑期夏令营，状态标 watch。"
+        }
+      ],
+      "internshipProfile": {
+        "internType": "集团研发/制造分院应届储备梯队（立林人才发展中心）+ 同城智能电气/硬件测试直联通道（暂未单设面向 2028 届大三的统一 8 周暑期夏令营）",
+        "summer2MonthOk": "官网暂未挂出面向 2028 届大三的 8 周暑期专项；但总部位于集美区铁山路（紧邻厦门理工学院集美校区），2027 年 3–5 月可在本地双选会或通过招聘邮箱（zhaopin@leelen.com）及集团电话（0592-9528255）同步试探总部智能面板硬件测试与灌口立林电气控制 8 周暑期跟岗",
+        "durationReq": "未见官网硬性暑期周数限制；因距离厦门理工集美校区极近，无论暑期 8 周全职还是大三下课余日常跟岗均无跨城住宿成本，协商灵活度高",
+        "weeklyDays": "立林科技官网未单独标注单双休（需面试确认具体部门）；同城立林电气控制官方招聘明文实行 5 天 8 小时工作制",
+        "openWindowRef": "参考往年校招与春招节奏：通常于秋招（9–11 月）及春季（3–5 月）赴福建本地高校开展宣讲与双选会，建议 2027 年 3 月紧盯厦理春季双选会与人才网刷新",
+        "conversionPolicy": "设有“立林人才发展中心”（下设研发分院、制造分院、营销分院与管理分院），应届生配有导师带教、专业/管理双通道晋升与厦门落户接收资格（具体实习转正率未公开）",
+        "stipendNote": "未查到官网公开的统一实习日薪数额（待 2027 春季面试核实）；但官网 /join/welfare 明文列出总部提供免费自助式工作餐、自有酒店式员工公寓、三高企业人才住房与通勤班车，同城通勤/住宿综合成本极低",
+        "summerFit": "negotiable",
+        "windowGroup": "spring-main",
+        "evidenceStatus": "campus-inferred"
+      },
+      "fitForXmut": {
+        "level": "高匹配（厦门理工“家门口”集美智造龙头 + 免费食宿班车 + 集团兼具物联网硬件与ABB/施耐德供应链电气控制）",
+        "reason": "厦门立林科技有限公司总部就在集美区铁山路（距厦门理工学院集美校区仅数公里），自有产业基地 46 万㎡、研发超 500 人，入选福建省第三批制造业单项冠军与厦门市龙头骨干民营企业；更关键的是，其官网 /about/industry 明确披露集团同时布局物联网（智能电控面板/照明控制）与智能电气（同城灌口立林电气控制技术有限公司，专做中低压断路器智能控制器与双电源控制器，主力客户为 ABB、施耐德、罗格朗等）。对电气工程及其自动化本科生而言，既可切入总部硬件测试、电源/强弱电控制面板研发助理，也可就近联动集团电气控制板块，地理通勤与福利配套优势在集美区名列前茅。"
+      },
+      "internshipAndRecruit": {
+        "channels": [
+          "立林智能官方加入我们页面（https://www.leelen.com/join 及 /join/welfare，外链厦门人才网 xmrc.com.cn 检索“立林科技”）",
+          "“立林集团招聘”微信公众号 / 校招直投邮箱（zhaopin@leelen.com）与总机咨询（0592-9528255）",
+          "立林集团智能电气板块（立林电气控制）官方职位页（https://www.lealyn.com/job.aspx?FId=t11:1:6&TypeId=1）",
+          "厦门理工学院等福建高校春季校园双选会 / 51job / BOSS 直聘"
+        ],
+        "program": "立林人才发展中心（研发分院/制造分院）+ 校企联合培养与“星锐/研发管培”储备梯队",
+        "timelineNote": "建议 2027 年 3–4 月优先关注厦门理工学院春季双选会立林展位，明确区分投递「集美铁山路总部·硬件/测试/技术支持」与「灌口·立林电气控制（中低压电器/电子测试）」，避免被误分流至纯驻外营销岗。",
+        "benefits": [
+          "官网明文福利：五险一金、免费自助式工作餐、自有酒店式员工公寓、三高企业人才住房与购房资格",
+          "自有通勤班车、年度免费体检、年底双薪及应届毕业生档案接收与落户厦门支持",
+          "福建省制造业单项冠军与厦门市质量奖企业背书，集团自建研发分院与制造分院体系（具体实习日薪待核实）"
+        ]
+      },
+      "workConditionSummary": {
+        "shiftWork": "总部研发、硬件测试与技术支持岗位常规以常白班为主（同城立林电气控制明文 5 天 8 小时双休；总部部分部门作息需面试确认）",
+        "travelLevel": "研发与测试岗常驻集美基地基本不出差；技术支持/营销岗涉及全国 37 家分公司及办事处联动，出差频率较高（大三投递须提前锁定总部技术岗）",
+        "certNote": "不强制要求持证；但智能电控面板（220V 强电继电器/调光供电）及断路器控制器测试高度重视强弱电隔离、安规爬电距离与 EMC 抗扰度规范。"
+      },
+      "matchedRoles": [
+        {
+          "roleId": "ee-test",
+          "jdSourceType": "campus-ref",
+          "jdSourceLabel": "未见 2028 届独立暑期 JD · 参照立林官网硬件/质量测试体系及同城立林电气控制「质量/电子测试」职责折算",
+          "officialTitles": [
+            "硬件测试助理 / 可靠性试验实习生（智能面板与电控硬件方向）",
+            "产品测试与质量验证实习生"
+          ],
+          "internTasks": "协助硬件与测试团队对智能开关面板、智能照明控制器、电源模块及电控主机开展功能验证、老化试验、型式试验与安规/EMC 摸底测试，操作示波器与万用表记录供电纹波、继电器通断温升数据，协助编写测试报告与 8D 不良闭环记录。",
+          "responsibilities": [
+            "协助执行智能电控面板、电源供电模块及通讯主机的功能测试、高低温/老化与型式试验",
+            "配合使用示波器、万用表及自动化测试工装采集电性能波形数据并归档规范测试报告",
+            "协助排查试产与客退硬件不良原因，跟进测试异常复现与质量改善验证"
+          ],
+          "skills": [
+            {
+              "name": "电路与模数电基础",
+              "category": "基础理论",
+              "level": "must",
+              "detail": "【测试核心底线】理解 AC-DC/DC-DC 辅助电源、继电器驱动电路及传感器信号调理原理"
+            },
+            {
+              "name": "示波器与万用表实操",
+              "category": "仪器测试",
+              "level": "must",
+              "detail": "【实操底线】熟练抓测电源上电时序、开关纹波、过零检测及通讯总线波形"
+            },
+            {
+              "name": "技术文档与测试报告编写",
+              "category": "工程与软实力",
+              "level": "must",
+              "detail": "【规范底线】严谨记录型式试验/老化试验数据并输出可读性强的测试报告"
+            },
+            {
+              "name": "安规与 EMC 测试基础",
+              "category": "仪器测试",
+              "level": "plus",
+              "detail": "【220V 面板/电控加分】了解强弱电爬电距离、耐压测试、浪涌与静电 ESD 抗扰度标准"
+            },
+            {
+              "name": "质量工具与 8D/RCA 分析",
+              "category": "工程与软实力",
+              "level": "plus",
+              "detail": "【品控加分】熟悉 8D、PFMEA 与产线不良品根因分析闭环流程"
+            },
+            {
+              "name": "测试上位机基础（LabVIEW / C#）",
+              "category": "软件与脚本",
+              "level": "plus",
+              "detail": "【自动化测试加分】了解自动化测试台架/工装脚本与串口通信调试更易切入量产测试部门"
+            }
+          ],
+          "interviewFocus": [
+            "实操排查：220V 交流供电的智能开关面板在上电瞬间或带感性负载通断时容易出现误复位，可能是什么原因？（供电浪涌/继电器触点拉弧干扰/EMC 滤波）",
+            "岗位偏好核实：能否适应集美基地实验室与产线试产协同的节奏？"
+          ],
+          "shiftWork": "实验室与研发测试常白班为主（具体单双休面试确认）",
+          "travelLevel": "极少出差（常驻厦门集美区研发/测试中心）"
+        },
+        {
+          "roleId": "equip-elec",
+          "jdSourceType": "campus-ref",
+          "jdSourceLabel": "未见 2028 届独立暑期 JD · 参照立林官网硬件研发岗与同城立林电气控制「电子工程师（AD/电源/中低压控制）」折算",
+          "officialTitles": [
+            "硬件研发助理 / 电气控制设计实习生",
+            "电子与测试设备研发助理"
+          ],
+          "internTasks": "协助硬件工程师进行智能电控面板、智能照明/配电控制模块或产线测试工装的原理图识读与局部绘制、器件选型核对、BOM 与贴片资料整理，并在指导下参与实验室样机焊接调试与试产跟进。",
+          "responsibilities": [
+            "协助开展智能电控产品及配套自动化测试设备的局部原理图设计、BOM 清单核对与文档归档",
+            "配合研发工程师完成硬件样机焊接、基础电气性能调试与小批量试产导入异常排查",
+            "学习强弱电控制板电源方案、磁性元器件及嵌入式外围接口设计规范"
+          ],
+          "skills": [
+            {
+              "name": "电路与模数电基础",
+              "category": "基础理论",
+              "level": "must",
+              "detail": "【硬件设计底线】扎实掌握模拟/数字电路、电源滤波、MOS/继电器驱动与保护回路"
+            },
+            {
+              "name": "电气原理图识读",
+              "category": "电气制图与选型",
+              "level": "must",
+              "detail": "【看图底线】快速读懂单板原理图、强电控制接线图与 BOM 对应关系"
+            },
+            {
+              "name": "Altium Designer 硬件/PCB 基础",
+              "category": "电气制图与选型",
+              "level": "plus",
+              "detail": "【明确偏好】集团研发与电气控制板块均明确使用 AD/Cadence/Pads 进行原理图与 PCB 设计"
+            },
+            {
+              "name": "现场故障诊断与排故思维",
+              "category": "工程与软实力",
+              "level": "must",
+              "detail": "【调试底线】面对样机不上电、烧器件或通信丢包能按电源→时钟→接口逐级排查"
+            },
+            {
+              "name": "电力电子拓扑（整流/斩波/逆变）",
+              "category": "基础理论",
+              "level": "plus",
+              "detail": "【加分项】懂隔离/非隔离开关电源与继电器/可控硅控制原理更受青睐"
+            },
+            {
+              "name": "Modbus / CAN / RS485 通信",
+              "category": "通信协议",
+              "level": "plus",
+              "detail": "【智能楼宇/电气核心】楼宇智控与配电控制器高频使用 RS485/Modbus/PLC 电力载波通信"
+            }
+          ],
+          "interviewFocus": [
+            "技术基础：讲清楚继电器控制 220V 照明/电机负载时，线圈侧续流二极管和触点侧 RC 吸收回路分别起什么作用？",
+            "工具与实践：在校是否用过 Altium Designer 或 Multisim 画板/仿真？做过什么硬件小制作？"
+          ],
+          "shiftWork": "常规白班研发坐班",
+          "travelLevel": "极少出差"
+        },
+        {
+          "roleId": "tech-support",
+          "jdSourceType": "campus-ref",
+          "jdSourceLabel": "未见 2028 届独立暑期 JD · 参照立林智能系统方案/售后服务及工程技术支持职责折算",
+          "officialTitles": [
+            "系统解决方案 / 技术支持助理实习生",
+            "工程技术支持实习生（智慧社区/智能照明配电方向）"
+          ],
+          "internTasks": "协助方案与技术支持团队整理智慧社区/酒店/照明电控系统配电拓扑图、点位配置清单与工程施工接线指导文件，协助记录一线工程安装调试过程中的电气接线与总线通信问题。",
+          "responsibilities": [
+            "协助整理智能照明、智能电控与楼宇弱电系统的配电/组网方案图纸与产品选型表",
+            "协助解答一线工程调试人员关于设备接线、RS485/网络通信配置的常规技术咨询",
+            "配合梳理典型现场故障排查手册（FAQ）与客户培训演示材料"
+          ],
+          "skills": [
+            {
+              "name": "电气原理图识读",
+              "category": "电气制图与选型",
+              "level": "must",
+              "detail": "【方案底线】能看懂强电配电箱出线回路与智能面板/模块控制端子接线图"
+            },
+            {
+              "name": "Modbus / CAN / RS485 通信",
+              "category": "通信协议",
+              "level": "must",
+              "detail": "【工程现场高频】楼宇集控与智能照明现场调试大量涉及 RS485 总线接线、终端电阻与地址冲突排查"
+            },
+            {
+              "name": "客户沟通与现场抗压",
+              "category": "工程与软实力",
+              "level": "must",
+              "detail": "【支持底线】能清晰对接施工方/项目经理，高效定位接线错误或配置问题"
+            },
+            {
+              "name": "现场故障诊断与排故思维",
+              "category": "工程与软实力",
+              "level": "must",
+              "detail": "【排故底线】区分电源供电异常、现场接线反接与软件配置问题"
+            },
+            {
+              "name": "AutoCAD / EPLAN 电气制图",
+              "category": "电气制图与选型",
+              "level": "plus",
+              "detail": "【方案加分】会用 AutoCAD 辅助修改楼宇/强电系统点位图与配电系统图"
+            }
+          ],
+          "interviewFocus": [
+            "现场排故情景：多台智能照明面板通过 RS485 挂在同一总线时通信时断时续，你会从哪几步查？（手拉手拓扑、A/B 极性、终端电阻与波特率）",
+            "岗位辨析：是否清楚研发技术支持与驻外营销管培的差异？（务必明确表达倾向总部研发/技术支持）"
+          ],
+          "shiftWork": "常规白班（项目交付集中期偶有现场配合）",
+          "travelLevel": "总部方案支持为主；若转入驻外工程/营销方向则出差频繁"
+        }
+      ],
+      "prosAndCons": {
+        "pros": [
+          "地理位置“零门槛”：总部位于集美区铁山路，紧邻厦门理工学院，且官网明文提供免费自助工作餐、酒店式员工公寓及通勤班车，暑期/日常实习几乎无生活与通勤负担",
+          "集团具备“物联网智能面板 + 同城智能电气控制（立林电气控制，客户为 ABB/施耐德等）”双轮驱动，电气工程本科生既有弱电单板测试入口，也能就近串联强电控制器供应链",
+          "福建省制造业单项冠军、厦门市质量奖企业且研发超 500 人，内部设“立林人才发展中心”分院培养体系，适合作为大三本土稳健备选"
+        ],
+        "watchouts": [
+          "集团官网（leelen.com/join）岗位直接外链至厦门人才网（xmrc.com.cn 需登录查看）且暂未单列 2028 届暑期 8 周夏令营，需春季双选会或邮件直联争取",
+          "立林校招中存在较多驻外营销管培类需求，电气本科生投递时务必明确锁定「集美总部硬件/测试/技术支持」或同城灌口「立林电气控制」，避免错配至纯销售岗"
+        ]
+      },
+      "sources": [
+        {
+          "label": "立林智能官网加入我们与人才培养页（leelen.com/join 与 /join/talents，2027-01-02 实测 HTTP 200）",
+          "date": "2027-01-02",
+          "sourceKind": "official-portal",
+          "url": "https://www.leelen.com/join",
+          "lead": null
+        },
+        {
+          "label": "立林智能官网薪酬福利明细页（leelen.com/join/welfare，2027-01-02 实测 HTTP 200，含免费自助餐/酒店公寓/三高住房/班车/落户）",
+          "date": "2027-01-02",
+          "sourceKind": "official-portal",
+          "url": "https://www.leelen.com/join/welfare",
+          "lead": null
+        },
+        {
+          "label": "立林智能集团产业板块与荣誉页（leelen.com/about/industry 与 /about/honor，2027-01-02 实测 HTTP 200，披露 2000+ 员工及智能电气板块）",
+          "date": "2027-01-02",
+          "sourceKind": "official-portal",
+          "url": "https://www.leelen.com/about/industry",
+          "lead": null
+        },
+        {
+          "label": "同城关联电气板块——厦门立林电气控制技术有限公司官网招聘页（lealyn.com/job.aspx，2027-01-02 实测 HTTP 200，含 5 天 8 小时与 4 岗详情）",
+          "date": "2027-01-02",
+          "sourceKind": "official-portal",
+          "url": "https://www.lealyn.com/job.aspx?FId=t11:1:6&TypeId=1",
+          "lead": null
+        },
+        {
+          "label": "厦门理工学院等高校双选会及厦门人才网（xmrc.com.cn）立林科技 2027 届研发/测试校招与暑期接收细节线索",
+          "date": "2027-01-02",
+          "sourceKind": "unverified-lead",
+          "url": null,
+          "lead": "leelen.com/join 外链 xmrc.com.cn（需登录）及福建理工大学/中国石油大学等历年校招简章线索（待 2027 春季核实总部 8 周暑期测试助理岗直联名额与日薪）"
+        }
+      ],
+      "cities": [
+        "厦门"
+      ]
     }
   ],
   "skillsCatalog": {
@@ -14900,6 +15324,35 @@ window.__RADAR_DATA__ = {
     ]
   },
   "dailyReports": [
+    {
+      "batchId": "day-27",
+      "day": 27,
+      "date": "2027-01-02",
+      "taskType": "mixed",
+      "file": "daily-2027-01-02-day-27.md",
+      "title": "Day 27 拓展与存量巡检战报：转正「厦门立林科技（#43 · 集美毗邻厦理智造龙头）」× 三轮复查 S 级三巨头（科华研后补录 / ABB 强电 Intern 延续 / 海辰）兼收口 01-01 十一企（2027-01-02）",
+      "headline": "转正「厦门立林科技（#43 · 集美毗邻厦理智造龙头）」× 三轮复查 S 级三巨头（科华研后补录 / ABB 强电 Intern 延续 / 海辰）兼收口 01-01 十一企",
+      "addedCompanies": [
+        "leelen-xm"
+      ],
+      "updatedCompanies": [
+        "kehua-data",
+        "abb-xiamen",
+        "hithium",
+        "sanan-opto",
+        "calb-xiamen",
+        "siert-xm",
+        "schneider-xiamen",
+        "fara-electronics",
+        "tianma-xiamen",
+        "uscxm",
+        "silan-xiamen",
+        "evada-xm",
+        "qixing-electric-qz",
+        "nflg"
+      ],
+      "content": "# Day 27 拓展与存量巡检战报：转正「厦门立林科技（#43 · 集美毗邻厦理智造龙头）」× 三轮复查 S 级三巨头（科华研后补录 / ABB 强电 Intern 延续 / 海辰）兼收口 01-01 十一企（2027-01-02）\n\n> **今日执行模式**：`mixed`（1 家候选企业深挖转正 + 3 家 `12-26` S 级 `fit-8w` 核心旗舰三轮招聘动态追踪 + 收口 `01-01` 十一企互补巡检 + 3 家厦泉新候选补库）｜ 当前处于 1 月冬季常态调权期，本轮从 `phase2Candidates` 转正并落盘 **#43 厦门立林科技有限公司（立林智能，`leelen-xm`）**；同步对全库最久未巡检的 `2026-12-26` 三家 S 级暑期核心旗舰——**科华数据（`kehua-data`）**、**ABB 厦门工业中心（`abb-xiamen`）** 与 **海辰储能（`hithium`）** 进行 Playwright 实测复查；校验并收口 `2027-01-01` 互补巡检 11 企（三安/中创新航/思尔特/施耐德/法拉/天马/联芯/士兰/爱维达/七星/南方路机），并向候选池补充 **立林电气控制**、**星纵物联** 与 **三碁电气（泉州）** 3 家实测 `https://` 直链企业。\n\n---\n\n## 一、今日存量重点企业三轮招聘动态追踪（S 级 `fit-8w` 核心三强 + 收口 `01-01` 十一企）\n\n| 企业（城市 · 优先级） | 8 周适配 | 本轮状态 | 2027-01-02 实测联网核查结论 | 2027 暑期 / 日常实习动作建议 |\n| :--- | :---: | :---: | :--- | :--- |\n| **科华数据**（厦门湖里/翔安 · S） | `fit-8w` | `open-campus` | 实测 `kehua.com.cn/join`、Moka 校招（`92510`）与社招（`116137`）均 **HTTP 200**。Playwright 实测 Moka 校招共 **66 岗**在招（其中 **厦门市 45 岗**，搜索「实习」为 **0 结果**，另核实 `2026-12-21` 已启动 **2027 届校招研后补录专场，招满即止**）；社招 **246 岗**主招 3 年+经验硬件/测试/线束。面向 2028 届的 2027 暑期技术实习专批尚未开启。 | `fit-8w / spring-main` 维持；**2027-03 初** 每周刷一次 Moka 校招与“科华招聘”公众号，紧盯「硬件测试实习生 / 技术支持实习生」放岗。 |\n| **ABB（厦门工业中心）**（厦门翔安 · S） | `fit-8w` | `open-daily` | 实测 ABB 中国官网厦门搜索页均 **HTTP 200**：厦门总在招岗由 `12-26` 的 38 岗收敛至 **31 岗**（新增 `12-31` Quality Control Technician），厦门 Intern 由 2 岗收敛为 **1 岗**（原 `12-09` 采购 Intern `JR00055958` 已下线），而 **强电高度对口的「Intern（Associate Project Engineer-Solutions）」（`JR00057626`，`2026-12-25` 发布，ELDS 数字化解决方案/电气与自动化本科/中低压开关柜与继保/AutoCAD/英语）继续 HTTP 200 在招**。 | `fit-8w / spring-main` 维持；日常高频滚动、`JR00057626` 目前仍可投递；纯暑期 8 周名额预计 **2027-03–05** 集中放岗，务必提前打磨英文自我介绍与 AutoCAD/EPLAN 作品。 |\n| **海辰储能**（厦门同安 · S） | `fit-8w` | `open-campus` | 实测 `cn.hithium.com/about/careers.html`、Moka 校招（`70080`）、社招（`142605`）与民大简章（800 人未来星计划）均 **HTTP 200**。Playwright 实测 Moka 校招共 **238 岗**在招（含系统测试、储能中压调试、PCS 调试与电气工程本科岗），搜索「实习」为 **0 结果**；社招 **518 岗**中搜「实习」仅存 `2026-01-24` 历史无描述占位条目，未见 2028 届 2027 暑期专项启动。 | `fit-8w / spring-main` 维持；**2027-03 初** 复查春季“未来星”暑期批放岗，本科优先冲「电气件测试」「制造设备/自动化」「电气工程辅助」。 |\n\n> **同步校验并收口 `2027-01-01` 十一企互补巡检结果（已通过今日全量契约校验）**：\n> - **厦门 8 企**：**三安光电**（`open-campus`，北森 159 岗/校招 14 岗无变化）、**中创新航（厦门）**（`open-campus`，厦门 3 岗 27 届无变化）、**航天思尔特**（`watch`，官网 `siert.net` HTTP 200 仍 6 岗）、**施耐德电气（厦门）**（`open-campus`，智聘 254 岗含 AI 星火 11 岗仅北上广，暑期专页仍 2026 版）、**法拉电子**（`open-campus`，海沧 27 届设备/自动化/产品工程无变化）、**天马微电子**（`open-campus`，Moka 134 岗无变化）、**联芯集成电路**（`open-campus`，`Jobs@uscxm.com` 常年直投维持）、**士兰集科/明镓**（`open-campus`，北森 62 岗/0 实习无变化）、**爱维达电子**（`watch`，官网 6 岗无变化）。\n> - **泉州 2 企**：**七星电气**（`watch`，官网电气工程师 2 人/质检 7 人无变化）、**南方路机**（`open-campus`，研发 40/售后 25/销售 20 无独立实习页）。\n\n---\n\n## 二、候选转正新企档案（#43）：厦门立林科技有限公司（立林智能）\n\n| 维度 | 核心画像与实测核验结论 |\n| :--- | :--- |\n| **企业定位与坐标** | **#43 `leelen-xm`**｜优先级 **A**｜**福建省制造业单项冠军 / 厦门市龙头骨干民营企业（1992 年创立，集团 2000+ 员工 / 研发 500+）**｜总部位于 **厦门市集美区铁山路 151 号（紧邻厦门理工学院）**，同城关联智能电气基地位于 **集美区灌口镇松林路 6 号** |\n| **8 周适配与窗口** | `summerFit: negotiable` ｜ `windowGroup: spring-main` ｜ `evidenceStatus: campus-inferred` ｜ `recruitStatus2027: watch`（全库 `matchedRoles` 严格标注 `campus-ref`） |\n| **实测官网与集团双轴亮点** | 实测 `leelen.com/join`、`/join/talents`、`/join/welfare`、`/about`、`/about/industry`、`/about/honor` 与 `/about/technology` 均 **HTTP 200**。官网 `/join/welfare` 明文公布 **五险一金、免费自助式工作餐、自有酒店式员工公寓、三高企业人才住房与购房资格、自有通勤班车、年底双薪、免费体检与应届生落户厦门**，并建有“立林人才发展中心”（研发/制造/营销/管理四分院）。同时 `/about/industry` 披露集团下辖 **智能电气板块**（同城 **厦门立林电气控制技术有限公司** `lealyn.com/job.aspx` 实测 HTTP 200 在招电子/质量/工艺 4 岗，专做中低压断路器智能控制器与双电源控制器，客户含 ABB、施耐德、罗格朗等且明文 5 天 8 小时双休与诚毅学院/华大/集美软件园通勤班车）。 |\n| **匹配岗位（3 类）** | ① **电气 / 硬件产品测试实习生**（智能电控面板/电源供电/对讲终端老化与型式试验、示波器抓波及 8D 问题闭环）；② **设备电气 / 电气设计实习生**（强弱电控制板原理图与 AD/PCB 辅助、BOM 核对及测试工装开发跟岗）；③ **电气技术支持 / FAE 实习生**（智慧照明/社区强弱电系统拓扑与 RS485 总线调试支持）。 |\n| **风险提示与投递提醒** | `leelen.com/join` 外链 `xmrc.com.cn`（需登录查看）且官网暂未单列 2028 届 8 周暑期专批；另外立林校招含较多驻外营销管培岗位，电气本科生 **2027-03–05** 务必通过厦理双选会及 `zhaopin@leelen.com` 明确锁定 **「集美总部硬件/测试/技术支持」** 或同城 **「立林电气控制」**，避免被分流至驻外销售岗。 |\n\n---\n\n## 三、候选池 `phase2Candidates` 增补与技能变化\n\n移除转正的 `leelen-xm` 后，顺手补充 **3 家实测 `https://` HTTP 200 的厦泉高对口标的**，候选池扩展至 **18 家**：\n\n1. **厦门立林电气控制技术有限公司（`lealyn-xm` · 集美灌口松林路 6 号）**：立林集团智能电气骨干企业（33,000㎡ 自建厂房），专注中低压断路器智能控制器/脱扣器、ATSC/BTSC 双电源控制器与马达保护器，服务 ABB、施耐德、海格等世界 500 强客户；实测 `https://www.lealyn.com/job.aspx?FId=t11:1:6&TypeId=1`（HTTP 200）实时在招电子工程师（含测试设备开发）、质量主管（8D/老化/型式试验）与工艺工程师，明文 **5 天 8 小时双休、免费午餐、单身公寓与诚毅学院/华大/集美软件园通勤班车**，强电本科对口度极高。\n2. **厦门星纵物联科技有限公司（`milesight-xm` · 集美软件园三期）**：国家级专精特新“小巨人”AIoT 与工业网关企业；实测北森校招门户 `https://milesight.zhiye.com/campus`（HTTP 200）在招 **16 个 2027 届校招岗**（研发序列 7 岗含 `2026-12-14` 新发 **「初级硬件开发工程师(J12365)」「初级硬件测试工程师(J12364)」** 及单片机/应用/软件测试岗，校招 FAQ 明文设有提前实习与转正通道），社招另有 8 岗在线。\n3. **泉州市桑川电气设备有限公司 / 三碁电气 SAVCH（`savch-qz` · 泉州鲤城江南高新园区）**：2001 年落地泉州（国际品牌电机驱动器代工厂背景），专注工业变频器、交流伺服驱动器、光伏水泵变频及新型储能工控产品；实测官网 `https://www.savch.net/about.html` 与 `contact.html`（HTTP 200）在线，有效填补泉州“电机驱动与电力电子变频”赛道样本空白。\n\n**技能与 8 周适配变化**：今日转正 `leelen-xm` 后，全库推进至 **43 家企业**（其中 `fit-8w` 5 家、`short-4w` 1 家、`need-3m` 4 家、`negotiable` 增至 23 家、`long-or-senior` 10 家；累计覆盖 **131 条岗位条目**，其中真实实习 JD 19 条、校招折算 112 条）。技能热力方面，**`电气原理图识读`** 与 **`技术文档与测试报告编写`** 双双保持 **43/43（100%）** 满覆盖，**`现场故障诊断与排故思维`** **42/43（98%）**，**`电路与模数电基础`** 升至 **38/43（88%）**，**`低压配电与元器件选型`** **37/43（86%）**，**`AutoCAD / EPLAN 电气制图`** 升至 **36/43（84%）**，**`示波器与万用表实操`** 升至 **34/43（79%）**，**`Modbus / CAN / RS485 通信`** 与 **`客户沟通与现场抗压`** 同达 **27/43（63%）**，**`安规与 EMC 测试基础`** 升至 **26/43（60%）**，**`质量工具与 8D/RCA 分析`** 升至 **22/43（51%）**；全库 43 家企业最新巡检现已全部刷新至 `2026-12-29` 至 `2027-01-02` 最近 5 天内。\n\n---\n\n## 四、明日自主安排计划\n\n1. **执行模式建议（`mixed` · `2027-01-03`）**：\n   - **存量巡检**：重点复查 `2026-12-29` 批次尚未进入元旦更新的 8 家企业中优先级最高的 3 家——**盈趣科技（`intretech` · 厦门海沧 `need-3m`）**、**厦门明翰电气（`minghan-xm` · 厦门翔安 `negotiable`）** 与 **立达信物联（`leedarson-xm` · 厦门湖里 `negotiable`，复查北森 78 岗与 27 届助理电子/QPL/测试治具刷新情况）**（或顺带核验 **海为科技 / 华电开关 / 许继厦门 / 四信** 元旦后门户动向）。\n   - **新企转正**：从 `phase2Candidates` 优先转正今日新入且强电对口度极高的 **「厦门立林电气控制技术有限公司（`lealyn-xm` · 集美灌口 · ABB/施耐德断路器控制器供应链 + 5 天 8 小时 + 班车公寓）」**，或火炬高新区国家级“小巨人” **「厦门宇电自动化（`yudian-xm` · 校招页明确欢迎应届生）」**。\n2. **数据维护重点**：保持 S/A 级高配标的 7 天内巡检节奏，并继续补充泉州洛江/晋江/南安电力电子及电机驱动类实测 `https://` 候选企业。"
+    },
     {
       "batchId": "day-26",
       "day": 26,
@@ -15362,9 +15815,9 @@ window.__RADAR_DATA__ = {
     {
       "name": "电气原理图识读",
       "category": "电气制图与选型",
-      "companyCount": 42,
+      "companyCount": 43,
       "companyPct": 100,
-      "mustCompanyCount": 39,
+      "mustCompanyCount": 40,
       "plusCompanyCount": 3,
       "roleCount": 5,
       "roleIds": [
@@ -15374,9 +15827,9 @@ window.__RADAR_DATA__ = {
         "plc-debug",
         "fab-equip"
       ],
-      "mustRoleCount": 94,
+      "mustRoleCount": 96,
       "plusRoleCount": 7,
-      "totalRoleMentions": 101,
+      "totalRoleMentions": 103,
       "evidences": [
         {
           "companyId": "kehua-data",
@@ -16185,15 +16638,31 @@ window.__RADAR_DATA__ = {
           "level": "plus",
           "jdSourceType": "campus-ref",
           "detail": "【客户对接加分】快速看懂客户电池包或配电柜一次/二次保护原理图，准确识别保护点位"
+        },
+        {
+          "companyId": "leelen-xm",
+          "companyName": "厦门立林科技（立林智能）",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【看图底线】快速读懂单板原理图、强电控制接线图与 BOM 对应关系"
+        },
+        {
+          "companyId": "leelen-xm",
+          "companyName": "厦门立林科技（立林智能）",
+          "roleId": "tech-support",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【方案底线】能看懂强电配电箱出线回路与智能面板/模块控制端子接线图"
         }
       ]
     },
     {
       "name": "技术文档与测试报告编写",
       "category": "工程与软实力",
-      "companyCount": 42,
+      "companyCount": 43,
       "companyPct": 100,
-      "mustCompanyCount": 36,
+      "mustCompanyCount": 37,
       "plusCompanyCount": 6,
       "roleCount": 5,
       "roleIds": [
@@ -16203,9 +16672,9 @@ window.__RADAR_DATA__ = {
         "plc-debug",
         "tech-support"
       ],
-      "mustRoleCount": 57,
+      "mustRoleCount": 58,
       "plusRoleCount": 35,
-      "totalRoleMentions": 92,
+      "totalRoleMentions": 93,
       "evidences": [
         {
           "companyId": "kehua-data",
@@ -16942,15 +17411,23 @@ window.__RADAR_DATA__ = {
           "level": "must",
           "jdSourceType": "campus-ref",
           "detail": "【官网工艺岗明确职责】参与或主持技术规范、工艺标准文件编写与试产异常分析报告"
+        },
+        {
+          "companyId": "leelen-xm",
+          "companyName": "厦门立林科技（立林智能）",
+          "roleId": "ee-test",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【规范底线】严谨记录型式试验/老化试验数据并输出可读性强的测试报告"
         }
       ]
     },
     {
       "name": "现场故障诊断与排故思维",
       "category": "工程与软实力",
-      "companyCount": 41,
+      "companyCount": 42,
       "companyPct": 98,
-      "mustCompanyCount": 38,
+      "mustCompanyCount": 39,
       "plusCompanyCount": 3,
       "roleCount": 5,
       "roleIds": [
@@ -16960,9 +17437,9 @@ window.__RADAR_DATA__ = {
         "equip-elec",
         "ee-test"
       ],
-      "mustRoleCount": 58,
+      "mustRoleCount": 60,
       "plusRoleCount": 16,
-      "totalRoleMentions": 74,
+      "totalRoleMentions": 76,
       "evidences": [
         {
           "companyId": "kehua-data",
@@ -17555,419 +18032,31 @@ window.__RADAR_DATA__ = {
           "level": "plus",
           "jdSourceType": "campus-ref",
           "detail": "【工艺异常处理加分】定位量产导入过程中的焊接、灌封、电阻超差或设备工装卡顿原因"
-        }
-      ]
-    },
-    {
-      "name": "低压配电与元器件选型",
-      "category": "电气制图与选型",
-      "companyCount": 37,
-      "companyPct": 88,
-      "mustCompanyCount": 34,
-      "plusCompanyCount": 3,
-      "roleCount": 4,
-      "roleIds": [
-        "equip-elec",
-        "plc-debug",
-        "tech-support",
-        "fab-equip"
-      ],
-      "mustRoleCount": 35,
-      "plusRoleCount": 13,
-      "totalRoleMentions": 48,
-      "evidences": [
-        {
-          "companyId": "kehua-data",
-          "companyName": "科华数据",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习底线】了解常见开关、电容、电感、接触器基本参数含义"
         },
         {
-          "companyId": "nflg",
-          "companyName": "南方路机",
+          "companyId": "leelen-xm",
+          "companyName": "厦门立林科技（立林智能）",
           "roleId": "equip-elec",
           "level": "must",
           "jdSourceType": "campus-ref",
-          "detail": "【实习底线】认识断路器、接触器、热继电器、中间继电器、开关电源等基础件"
+          "detail": "【调试底线】面对样机不上电、烧器件或通信丢包能按电源→时钟→接口逐级排查"
         },
         {
-          "companyId": "nflg",
-          "companyName": "南方路机",
-          "roleId": "plc-debug",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【实习加分】认识现场常见光电开关、接近开关与电磁阀接线"
-        },
-        {
-          "companyId": "abb-xiamen",
-          "companyName": "ABB（厦门工业中心）",
-          "roleId": "equip-elec",
-          "level": "plus",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习加分】了解常见低压断路器/继电器选型规范"
-        },
-        {
-          "companyId": "abb-xiamen",
-          "companyName": "ABB（厦门工业中心）",
-          "roleId": "tech-support",
-          "level": "must",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习底线】具备基础电气配电与开关元件认知"
-        },
-        {
-          "companyId": "hithium",
-          "companyName": "海辰储能",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习底线】了解高低压配电基础及常见开关、继电器、线缆概念"
-        },
-        {
-          "companyId": "hongfa",
-          "companyName": "宏发股份",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习底线】认识继电器、接触器、开关电源与常见工业传感器"
-        },
-        {
-          "companyId": "schneider-xiamen",
-          "companyName": "施耐德电气（厦门）",
-          "roleId": "tech-support",
-          "level": "must",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习底线】具备扎实低/中压配电与电气设备基础概念"
-        },
-        {
-          "companyId": "fara-electronics",
-          "companyName": "法拉电子",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【校招折算底线】熟悉接触器、断路器、继电器与常见工业传感元件"
-        },
-        {
-          "companyId": "tianma-xiamen",
-          "companyName": "天马微电子（厦门）",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习底线】熟悉断路器、变压器、继电保护及配电安全常识"
-        },
-        {
-          "companyId": "sanan-opto",
-          "companyName": "三安光电（厦门/泉州）",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【校招折算底线】熟悉断路器、变压器、开关柜及强电安全操作规范"
-        },
-        {
-          "companyId": "uscxm",
-          "companyName": "联芯集成电路",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【校招折算底线】熟悉高低压开关柜、断路器、UPS 与基础继保常识"
-        },
-        {
-          "companyId": "silan-xiamen",
-          "companyName": "士兰集科 / 士兰明镓",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【校招折算底线】掌握断路器、接触器、配电柜器件常识与强电安全规程"
-        },
-        {
-          "companyId": "jomoo",
-          "companyName": "九牧集团（智能工厂）",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【校招 JD 底线】熟悉传感器、变频器、断路器、接触器等常见低压电器规格"
-        },
-        {
-          "companyId": "jomoo",
-          "companyName": "九牧集团（智能工厂）",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【实习加分】熟悉厂区车间配电箱开关、保护器与安全接地规范"
-        },
-        {
-          "companyId": "ttm-quanzhou",
-          "companyName": "铁拓机械",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【官网 JD 折算底线】熟悉搅拌站控制柜常见断路器、接触器、热继电器及保护器件"
-        },
-        {
-          "companyId": "ttm-quanzhou",
-          "companyName": "铁拓机械",
-          "roleId": "plc-debug",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【实习加分】熟悉控制柜继电器、传感器与电源模块接线规格"
-        },
-        {
-          "companyId": "intretech",
-          "companyName": "盈趣科技",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【校招折算底线】熟悉工业继电器、开关电源、接插件及常见阻容感功率器件参数"
-        },
-        {
-          "companyId": "xiamen-ampace",
-          "companyName": "厦门新能安（Ampace）",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【厂房/设备加分】熟悉车间常用断路器、继电器、开关电源与伺服/变频外围器件"
-        },
-        {
-          "companyId": "xiamen-ampace",
-          "companyName": "厦门新能安（Ampace）",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【公开 JD 要求】掌握低压配电元件选型、控制柜布线与电气安全设计规范"
-        },
-        {
-          "companyId": "kinglong",
-          "companyName": "金龙客车",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【校招折算底线】熟悉车载继电器、熔断器、接触器与导线线径选型逻辑"
-        },
-        {
-          "companyId": "runner-xiamen",
-          "companyName": "建霖家居（智能制造）",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【电控设计底线】熟悉控制柜断路器、中间继电器、接触器、开关电源及安全光栅选型"
-        },
-        {
-          "companyId": "sinochem-quanzhou",
-          "companyName": "中化泉州石化",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【车间运维加分】熟悉塑壳断路器、接触器、热继电器及防爆电气器件参数与替换规格"
-        },
-        {
-          "companyId": "sinochem-quanzhou",
-          "companyName": "中化泉州石化",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【技改选型底线】能按电机功率、防爆等级与短路容量核算开关与电缆选型"
-        },
-        {
-          "companyId": "xiamen-tungsten",
-          "companyName": "厦门钨业 / 厦钨新能",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【公开 JD 要求】熟悉断路器、接触器、热继电器、安全继电器及大功率加热调功器选型"
-        },
-        {
-          "companyId": "quangong-qz",
-          "companyName": "福建泉工股份",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【官网 JD 折算底线】熟悉成型机控制柜常用断路器、接触器、热继电器、安全继电器及开关电源选型"
-        },
-        {
-          "companyId": "haiwell-xm",
-          "companyName": "厦门海为科技（Haiwell）",
-          "roleId": "plc-debug",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【官网 JD 明确要求】熟悉低压配电常识与常见继电器、开关电源、接触器选型应用"
-        },
-        {
-          "companyId": "hengan-qz",
-          "companyName": "恒安集团（晋江/泉州基地）",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【设备维护底线】熟悉接触器、继电器、开关电源、急停安全模块与传感器等常损备件规格替换"
-        },
-        {
-          "companyId": "huadian-xm",
-          "companyName": "厦门华电开关",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【官网 JD 明确要求】研发及设计岗均强调结合中低压开关与二次元器件开展配柜选型与标准化降本"
-        },
-        {
-          "companyId": "huadian-xm",
-          "companyName": "厦门华电开关",
-          "roleId": "tech-support",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【售前支持加分】协助投标与报价阶段核对断路器额定参数、开断容量与配柜附件"
-        },
-        {
-          "companyId": "hprt-xm",
-          "companyName": "厦门汉印实业",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【工装搭建底线】熟悉开关电源、继电器、光电开关、电磁阀及安全光栅等常用工装器件"
-        },
-        {
-          "companyId": "dejishen-xm",
-          "companyName": "德基申（厦门）电气",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【方案配置底线】协助核对控制电源、航插端子、后备蓄电池、微型断路器与采样互感器选型"
-        },
-        {
-          "companyId": "dejishen-xm",
-          "companyName": "德基申（厦门）电气",
-          "roleId": "tech-support",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【备件与方案加分】协助客户配置备品备件包与退市替代升级方案"
-        },
-        {
-          "companyId": "siert-xm",
-          "companyName": "厦门航天思尔特",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【校招折算底线】了解断路器、接触器、中间继电器与开关电源基础选型"
-        },
-        {
-          "companyId": "minghan-xm",
-          "companyName": "厦门明翰电气",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【成套设计底线】了解断路器、接触器、微机综保及互感器基础选型规则"
-        },
-        {
-          "companyId": "evada-xm",
-          "companyName": "厦门爱维达电子",
-          "roleId": "equip-elec",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【整机集成加分】了解工频/模块化 UPS 输入输出断路器、继电器与浪涌器件选型"
-        },
-        {
-          "companyId": "motic-electric-xm",
-          "companyName": "麦克奥迪（厦门）电气",
-          "roleId": "tech-support",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【配网方案加分】了解固体绝缘配网设备与常见开关元件参数匹配规律"
-        },
-        {
-          "companyId": "eastasia-mach-xm",
-          "companyName": "鼎熔岩科技（原东亚机械 / 捷豹空压机）",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【电控柜底线】掌握断路器、接触器、热继电器、开关电源、温度/压力传感器选型核算"
-        },
-        {
-          "companyId": "wain-xm",
-          "companyName": "厦门唯恩电气（WAIN）",
-          "roleId": "equip-elec",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【线束/连接选型加分】理解额定电流、载流量线径匹配、爬电距离与防护等级选型逻辑"
-        },
-        {
-          "companyId": "wain-xm",
-          "companyName": "厦门唯恩电气（WAIN）",
+          "companyId": "leelen-xm",
+          "companyName": "厦门立林科技（立林智能）",
           "roleId": "tech-support",
           "level": "must",
           "jdSourceType": "campus-ref",
-          "detail": "【选型支持核心】能按电压电流、线径、IP 防护与电磁屏蔽工况准确推荐连接器型号"
-        },
-        {
-          "companyId": "qunfeng-qz",
-          "companyName": "福建群峰机械",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【成套控制柜底线】根据大功率振动/搅拌电机负荷核算断路器、接触器与热保护选型"
-        },
-        {
-          "companyId": "xuji-xiamen",
-          "companyName": "许继（厦门）智能电力设备",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【配柜设计底线】熟悉二次空开、继电器、转换开关、端子排及辅助触点等常用器件规格"
-        },
-        {
-          "companyId": "xuji-xiamen",
-          "companyName": "许继（厦门）智能电力设备",
-          "roleId": "tech-support",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【报价选型加分】熟悉开关柜及配套综保、互感器、避雷器等选型配套逻辑"
-        },
-        {
-          "companyId": "qixing-electric-qz",
-          "companyName": "七星电气",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【成套选型底线】了解断路器、负荷开关、避雷器、互感器及二次微机保护装置选型依据"
-        },
-        {
-          "companyId": "setfuse-xm",
-          "companyName": "厦门赛尔特电子",
-          "roleId": "tech-support",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【核心业务能力】熟悉直流/交流熔断器、SPD、TVS/MOV 等保护元器件额定电压、分断能力与选型匹配"
-        },
-        {
-          "companyId": "taihang-xm",
-          "companyName": "厦门大恒科技",
-          "roleId": "equip-elec",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【核心产品能力】熟悉微型断路器 MCB、漏保 RCD、浪涌保护器 SPD、压敏/TVS 等选型配合"
-        },
-        {
-          "companyId": "taihang-xm",
-          "companyName": "厦门大恒科技",
-          "roleId": "tech-support",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【方案设计核心】按客户配电系统制式（TN-S/TT/IT）与防雷分区 LPZ 选配对应级别 SPD/SSD 与重合器"
-        },
-        {
-          "companyId": "hollyfuse-xm",
-          "companyName": "好利来（厦门）电路保护",
-          "roleId": "tech-support",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【官网岗核心能力】能依据客户系统额定电压/电流、短路电流与环境降额曲线匹配熔断器型号"
+          "detail": "【排故底线】区分电源供电异常、现场接线反接与软件配置问题"
         }
       ]
     },
     {
       "name": "电路与模数电基础",
       "category": "基础理论",
-      "companyCount": 37,
+      "companyCount": 38,
       "companyPct": 88,
-      "mustCompanyCount": 33,
+      "mustCompanyCount": 34,
       "plusCompanyCount": 4,
       "roleCount": 5,
       "roleIds": [
@@ -17977,9 +18066,9 @@ window.__RADAR_DATA__ = {
         "plc-debug",
         "tech-support"
       ],
-      "mustRoleCount": 59,
+      "mustRoleCount": 61,
       "plusRoleCount": 7,
-      "totalRoleMentions": 66,
+      "totalRoleMentions": 68,
       "evidences": [
         {
           "companyId": "kehua-data",
@@ -18508,16 +18597,436 @@ window.__RADAR_DATA__ = {
           "level": "must",
           "jdSourceType": "campus-ref",
           "detail": "【产品开发底线】理解熔体材料电阻发热、接触压降与保护动作特性"
+        },
+        {
+          "companyId": "leelen-xm",
+          "companyName": "厦门立林科技（立林智能）",
+          "roleId": "ee-test",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【测试核心底线】理解 AC-DC/DC-DC 辅助电源、继电器驱动电路及传感器信号调理原理"
+        },
+        {
+          "companyId": "leelen-xm",
+          "companyName": "厦门立林科技（立林智能）",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【硬件设计底线】扎实掌握模拟/数字电路、电源滤波、MOS/继电器驱动与保护回路"
+        }
+      ]
+    },
+    {
+      "name": "低压配电与元器件选型",
+      "category": "电气制图与选型",
+      "companyCount": 37,
+      "companyPct": 86,
+      "mustCompanyCount": 34,
+      "plusCompanyCount": 3,
+      "roleCount": 4,
+      "roleIds": [
+        "equip-elec",
+        "plc-debug",
+        "tech-support",
+        "fab-equip"
+      ],
+      "mustRoleCount": 35,
+      "plusRoleCount": 13,
+      "totalRoleMentions": 48,
+      "evidences": [
+        {
+          "companyId": "kehua-data",
+          "companyName": "科华数据",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习底线】了解常见开关、电容、电感、接触器基本参数含义"
+        },
+        {
+          "companyId": "nflg",
+          "companyName": "南方路机",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【实习底线】认识断路器、接触器、热继电器、中间继电器、开关电源等基础件"
+        },
+        {
+          "companyId": "nflg",
+          "companyName": "南方路机",
+          "roleId": "plc-debug",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【实习加分】认识现场常见光电开关、接近开关与电磁阀接线"
+        },
+        {
+          "companyId": "abb-xiamen",
+          "companyName": "ABB（厦门工业中心）",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习加分】了解常见低压断路器/继电器选型规范"
+        },
+        {
+          "companyId": "abb-xiamen",
+          "companyName": "ABB（厦门工业中心）",
+          "roleId": "tech-support",
+          "level": "must",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习底线】具备基础电气配电与开关元件认知"
+        },
+        {
+          "companyId": "hithium",
+          "companyName": "海辰储能",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习底线】了解高低压配电基础及常见开关、继电器、线缆概念"
+        },
+        {
+          "companyId": "hongfa",
+          "companyName": "宏发股份",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习底线】认识继电器、接触器、开关电源与常见工业传感器"
+        },
+        {
+          "companyId": "schneider-xiamen",
+          "companyName": "施耐德电气（厦门）",
+          "roleId": "tech-support",
+          "level": "must",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习底线】具备扎实低/中压配电与电气设备基础概念"
+        },
+        {
+          "companyId": "fara-electronics",
+          "companyName": "法拉电子",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【校招折算底线】熟悉接触器、断路器、继电器与常见工业传感元件"
+        },
+        {
+          "companyId": "tianma-xiamen",
+          "companyName": "天马微电子（厦门）",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习底线】熟悉断路器、变压器、继电保护及配电安全常识"
+        },
+        {
+          "companyId": "sanan-opto",
+          "companyName": "三安光电（厦门/泉州）",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【校招折算底线】熟悉断路器、变压器、开关柜及强电安全操作规范"
+        },
+        {
+          "companyId": "uscxm",
+          "companyName": "联芯集成电路",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【校招折算底线】熟悉高低压开关柜、断路器、UPS 与基础继保常识"
+        },
+        {
+          "companyId": "silan-xiamen",
+          "companyName": "士兰集科 / 士兰明镓",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【校招折算底线】掌握断路器、接触器、配电柜器件常识与强电安全规程"
+        },
+        {
+          "companyId": "jomoo",
+          "companyName": "九牧集团（智能工厂）",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【校招 JD 底线】熟悉传感器、变频器、断路器、接触器等常见低压电器规格"
+        },
+        {
+          "companyId": "jomoo",
+          "companyName": "九牧集团（智能工厂）",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【实习加分】熟悉厂区车间配电箱开关、保护器与安全接地规范"
+        },
+        {
+          "companyId": "ttm-quanzhou",
+          "companyName": "铁拓机械",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网 JD 折算底线】熟悉搅拌站控制柜常见断路器、接触器、热继电器及保护器件"
+        },
+        {
+          "companyId": "ttm-quanzhou",
+          "companyName": "铁拓机械",
+          "roleId": "plc-debug",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【实习加分】熟悉控制柜继电器、传感器与电源模块接线规格"
+        },
+        {
+          "companyId": "intretech",
+          "companyName": "盈趣科技",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【校招折算底线】熟悉工业继电器、开关电源、接插件及常见阻容感功率器件参数"
+        },
+        {
+          "companyId": "xiamen-ampace",
+          "companyName": "厦门新能安（Ampace）",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【厂房/设备加分】熟悉车间常用断路器、继电器、开关电源与伺服/变频外围器件"
+        },
+        {
+          "companyId": "xiamen-ampace",
+          "companyName": "厦门新能安（Ampace）",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【公开 JD 要求】掌握低压配电元件选型、控制柜布线与电气安全设计规范"
+        },
+        {
+          "companyId": "kinglong",
+          "companyName": "金龙客车",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【校招折算底线】熟悉车载继电器、熔断器、接触器与导线线径选型逻辑"
+        },
+        {
+          "companyId": "runner-xiamen",
+          "companyName": "建霖家居（智能制造）",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【电控设计底线】熟悉控制柜断路器、中间继电器、接触器、开关电源及安全光栅选型"
+        },
+        {
+          "companyId": "sinochem-quanzhou",
+          "companyName": "中化泉州石化",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【车间运维加分】熟悉塑壳断路器、接触器、热继电器及防爆电气器件参数与替换规格"
+        },
+        {
+          "companyId": "sinochem-quanzhou",
+          "companyName": "中化泉州石化",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【技改选型底线】能按电机功率、防爆等级与短路容量核算开关与电缆选型"
+        },
+        {
+          "companyId": "xiamen-tungsten",
+          "companyName": "厦门钨业 / 厦钨新能",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【公开 JD 要求】熟悉断路器、接触器、热继电器、安全继电器及大功率加热调功器选型"
+        },
+        {
+          "companyId": "quangong-qz",
+          "companyName": "福建泉工股份",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网 JD 折算底线】熟悉成型机控制柜常用断路器、接触器、热继电器、安全继电器及开关电源选型"
+        },
+        {
+          "companyId": "haiwell-xm",
+          "companyName": "厦门海为科技（Haiwell）",
+          "roleId": "plc-debug",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网 JD 明确要求】熟悉低压配电常识与常见继电器、开关电源、接触器选型应用"
+        },
+        {
+          "companyId": "hengan-qz",
+          "companyName": "恒安集团（晋江/泉州基地）",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【设备维护底线】熟悉接触器、继电器、开关电源、急停安全模块与传感器等常损备件规格替换"
+        },
+        {
+          "companyId": "huadian-xm",
+          "companyName": "厦门华电开关",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网 JD 明确要求】研发及设计岗均强调结合中低压开关与二次元器件开展配柜选型与标准化降本"
+        },
+        {
+          "companyId": "huadian-xm",
+          "companyName": "厦门华电开关",
+          "roleId": "tech-support",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【售前支持加分】协助投标与报价阶段核对断路器额定参数、开断容量与配柜附件"
+        },
+        {
+          "companyId": "hprt-xm",
+          "companyName": "厦门汉印实业",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【工装搭建底线】熟悉开关电源、继电器、光电开关、电磁阀及安全光栅等常用工装器件"
+        },
+        {
+          "companyId": "dejishen-xm",
+          "companyName": "德基申（厦门）电气",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【方案配置底线】协助核对控制电源、航插端子、后备蓄电池、微型断路器与采样互感器选型"
+        },
+        {
+          "companyId": "dejishen-xm",
+          "companyName": "德基申（厦门）电气",
+          "roleId": "tech-support",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【备件与方案加分】协助客户配置备品备件包与退市替代升级方案"
+        },
+        {
+          "companyId": "siert-xm",
+          "companyName": "厦门航天思尔特",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【校招折算底线】了解断路器、接触器、中间继电器与开关电源基础选型"
+        },
+        {
+          "companyId": "minghan-xm",
+          "companyName": "厦门明翰电气",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【成套设计底线】了解断路器、接触器、微机综保及互感器基础选型规则"
+        },
+        {
+          "companyId": "evada-xm",
+          "companyName": "厦门爱维达电子",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【整机集成加分】了解工频/模块化 UPS 输入输出断路器、继电器与浪涌器件选型"
+        },
+        {
+          "companyId": "motic-electric-xm",
+          "companyName": "麦克奥迪（厦门）电气",
+          "roleId": "tech-support",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【配网方案加分】了解固体绝缘配网设备与常见开关元件参数匹配规律"
+        },
+        {
+          "companyId": "eastasia-mach-xm",
+          "companyName": "鼎熔岩科技（原东亚机械 / 捷豹空压机）",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【电控柜底线】掌握断路器、接触器、热继电器、开关电源、温度/压力传感器选型核算"
+        },
+        {
+          "companyId": "wain-xm",
+          "companyName": "厦门唯恩电气（WAIN）",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【线束/连接选型加分】理解额定电流、载流量线径匹配、爬电距离与防护等级选型逻辑"
+        },
+        {
+          "companyId": "wain-xm",
+          "companyName": "厦门唯恩电气（WAIN）",
+          "roleId": "tech-support",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【选型支持核心】能按电压电流、线径、IP 防护与电磁屏蔽工况准确推荐连接器型号"
+        },
+        {
+          "companyId": "qunfeng-qz",
+          "companyName": "福建群峰机械",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【成套控制柜底线】根据大功率振动/搅拌电机负荷核算断路器、接触器与热保护选型"
+        },
+        {
+          "companyId": "xuji-xiamen",
+          "companyName": "许继（厦门）智能电力设备",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【配柜设计底线】熟悉二次空开、继电器、转换开关、端子排及辅助触点等常用器件规格"
+        },
+        {
+          "companyId": "xuji-xiamen",
+          "companyName": "许继（厦门）智能电力设备",
+          "roleId": "tech-support",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【报价选型加分】熟悉开关柜及配套综保、互感器、避雷器等选型配套逻辑"
+        },
+        {
+          "companyId": "qixing-electric-qz",
+          "companyName": "七星电气",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【成套选型底线】了解断路器、负荷开关、避雷器、互感器及二次微机保护装置选型依据"
+        },
+        {
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "tech-support",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【核心业务能力】熟悉直流/交流熔断器、SPD、TVS/MOV 等保护元器件额定电压、分断能力与选型匹配"
+        },
+        {
+          "companyId": "taihang-xm",
+          "companyName": "厦门大恒科技",
+          "roleId": "equip-elec",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【核心产品能力】熟悉微型断路器 MCB、漏保 RCD、浪涌保护器 SPD、压敏/TVS 等选型配合"
+        },
+        {
+          "companyId": "taihang-xm",
+          "companyName": "厦门大恒科技",
+          "roleId": "tech-support",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【方案设计核心】按客户配电系统制式（TN-S/TT/IT）与防雷分区 LPZ 选配对应级别 SPD/SSD 与重合器"
+        },
+        {
+          "companyId": "hollyfuse-xm",
+          "companyName": "好利来（厦门）电路保护",
+          "roleId": "tech-support",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网岗核心能力】能依据客户系统额定电压/电流、短路电流与环境降额曲线匹配熔断器型号"
         }
       ]
     },
     {
       "name": "AutoCAD / EPLAN 电气制图",
       "category": "电气制图与选型",
-      "companyCount": 35,
-      "companyPct": 83,
+      "companyCount": 36,
+      "companyPct": 84,
       "mustCompanyCount": 24,
-      "plusCompanyCount": 11,
+      "plusCompanyCount": 12,
       "roleCount": 4,
       "roleIds": [
         "equip-elec",
@@ -18526,8 +19035,8 @@ window.__RADAR_DATA__ = {
         "tech-support"
       ],
       "mustRoleCount": 27,
-      "plusRoleCount": 14,
-      "totalRoleMentions": 41,
+      "plusRoleCount": 15,
+      "totalRoleMentions": 42,
       "evidences": [
         {
           "companyId": "kehua-data",
@@ -18856,15 +19365,23 @@ window.__RADAR_DATA__ = {
           "level": "must",
           "jdSourceType": "campus-ref",
           "detail": "【器件及测试工装绘图】识读与维护器件装配工程图、产线测试工装电路接线图"
+        },
+        {
+          "companyId": "leelen-xm",
+          "companyName": "厦门立林科技（立林智能）",
+          "roleId": "tech-support",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【方案加分】会用 AutoCAD 辅助修改楼宇/强电系统点位图与配电系统图"
         }
       ]
     },
     {
       "name": "示波器与万用表实操",
       "category": "仪器测试",
-      "companyCount": 33,
+      "companyCount": 34,
       "companyPct": 79,
-      "mustCompanyCount": 26,
+      "mustCompanyCount": 27,
       "plusCompanyCount": 7,
       "roleCount": 4,
       "roleIds": [
@@ -18873,9 +19390,9 @@ window.__RADAR_DATA__ = {
         "tech-support",
         "plc-debug"
       ],
-      "mustRoleCount": 27,
+      "mustRoleCount": 28,
       "plusRoleCount": 13,
-      "totalRoleMentions": 40,
+      "totalRoleMentions": 41,
       "evidences": [
         {
           "companyId": "kehua-data",
@@ -19196,6 +19713,14 @@ window.__RADAR_DATA__ = {
           "level": "must",
           "jdSourceType": "campus-ref",
           "detail": "【实测底线】能配合采集毫伏级压降、瞬态故障电流波形并精准判读熔断时间"
+        },
+        {
+          "companyId": "leelen-xm",
+          "companyName": "厦门立林科技（立林智能）",
+          "roleId": "ee-test",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【实操底线】熟练抓测电源上电时序、开关纹波、过零检测及通讯总线波形"
         }
       ]
     },
@@ -19203,7 +19728,7 @@ window.__RADAR_DATA__ = {
       "name": "主流 PLC 编程（西门子/三菱等）",
       "category": "PLC与自动化",
       "companyCount": 28,
-      "companyPct": 67,
+      "companyPct": 65,
       "mustCompanyCount": 17,
       "plusCompanyCount": 11,
       "roleCount": 4,
@@ -19598,17 +20123,17 @@ window.__RADAR_DATA__ = {
     {
       "name": "客户沟通与现场抗压",
       "category": "工程与软实力",
-      "companyCount": 26,
-      "companyPct": 62,
-      "mustCompanyCount": 26,
+      "companyCount": 27,
+      "companyPct": 63,
+      "mustCompanyCount": 27,
       "plusCompanyCount": 0,
       "roleCount": 1,
       "roleIds": [
         "tech-support"
       ],
-      "mustRoleCount": 26,
+      "mustRoleCount": 27,
       "plusRoleCount": 0,
-      "totalRoleMentions": 26,
+      "totalRoleMentions": 27,
       "evidences": [
         {
           "companyId": "kehua-data",
@@ -19817,15 +20342,23 @@ window.__RADAR_DATA__ = {
           "level": "must",
           "jdSourceType": "campus-ref",
           "detail": "【官网 JD 明确要求】“有专业技术服务意识与较强责任心，善于积极沟通回馈、观察和应变能力强”"
+        },
+        {
+          "companyId": "leelen-xm",
+          "companyName": "厦门立林科技（立林智能）",
+          "roleId": "tech-support",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【支持底线】能清晰对接施工方/项目经理，高效定位接线错误或配置问题"
         }
       ]
     },
     {
       "name": "Modbus / CAN / RS485 通信",
       "category": "通信协议",
-      "companyCount": 26,
-      "companyPct": 62,
-      "mustCompanyCount": 3,
+      "companyCount": 27,
+      "companyPct": 63,
+      "mustCompanyCount": 4,
       "plusCompanyCount": 23,
       "roleCount": 4,
       "roleIds": [
@@ -19834,9 +20367,9 @@ window.__RADAR_DATA__ = {
         "ee-test",
         "equip-elec"
       ],
-      "mustRoleCount": 5,
-      "plusRoleCount": 29,
-      "totalRoleMentions": 34,
+      "mustRoleCount": 6,
+      "plusRoleCount": 30,
+      "totalRoleMentions": 36,
       "evidences": [
         {
           "companyId": "kehua-data",
@@ -20109,24 +20642,40 @@ window.__RADAR_DATA__ = {
           "level": "plus",
           "jdSourceType": "campus-ref",
           "detail": "【智能产品加分】公司雷电在线监控系统、预警系统与智能重合器涉及远程联网监测与串口调试"
+        },
+        {
+          "companyId": "leelen-xm",
+          "companyName": "厦门立林科技（立林智能）",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【智能楼宇/电气核心】楼宇智控与配电控制器高频使用 RS485/Modbus/PLC 电力载波通信"
+        },
+        {
+          "companyId": "leelen-xm",
+          "companyName": "厦门立林科技（立林智能）",
+          "roleId": "tech-support",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【工程现场高频】楼宇集控与智能照明现场调试大量涉及 RS485 总线接线、终端电阻与地址冲突排查"
         }
       ]
     },
     {
       "name": "安规与 EMC 测试基础",
       "category": "仪器测试",
-      "companyCount": 25,
+      "companyCount": 26,
       "companyPct": 60,
       "mustCompanyCount": 8,
-      "plusCompanyCount": 17,
+      "plusCompanyCount": 18,
       "roleCount": 2,
       "roleIds": [
         "ee-test",
         "equip-elec"
       ],
       "mustRoleCount": 8,
-      "plusRoleCount": 19,
-      "totalRoleMentions": 27,
+      "plusRoleCount": 20,
+      "totalRoleMentions": 28,
       "evidences": [
         {
           "companyId": "kehua-data",
@@ -20343,6 +20892,14 @@ window.__RADAR_DATA__ = {
           "level": "must",
           "jdSourceType": "campus-ref",
           "detail": "【CNAS 检测中心底线】熟悉 UL/TUV/CCC/CE 安规认证、绝缘耐压、爬电距离与温升测试基本规范"
+        },
+        {
+          "companyId": "leelen-xm",
+          "companyName": "厦门立林科技（立林智能）",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【220V 面板/电控加分】了解强弱电爬电距离、耐压测试、浪涌与静电 ESD 抗扰度标准"
         }
       ]
     },
@@ -20350,7 +20907,7 @@ window.__RADAR_DATA__ = {
       "name": "英语读写与技术交流",
       "category": "工程与软实力",
       "companyCount": 25,
-      "companyPct": 60,
+      "companyPct": 58,
       "mustCompanyCount": 6,
       "plusCompanyCount": 19,
       "roleCount": 5,
@@ -20696,408 +21253,12 @@ window.__RADAR_DATA__ = {
       ]
     },
     {
-      "name": "机械识图与气动液压基础",
-      "category": "产线设备运维",
-      "companyCount": 22,
-      "companyPct": 52,
-      "mustCompanyCount": 2,
-      "plusCompanyCount": 20,
-      "roleCount": 3,
-      "roleIds": [
-        "fab-equip",
-        "tech-support",
-        "plc-debug"
-      ],
-      "mustRoleCount": 2,
-      "plusRoleCount": 22,
-      "totalRoleMentions": 24,
-      "evidences": [
-        {
-          "companyId": "abb-xiamen",
-          "companyName": "ABB（厦门工业中心）",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习加分】能看懂基础机械图或了解气动元件更优"
-        },
-        {
-          "companyId": "hithium",
-          "companyName": "海辰储能",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习加分】能看懂简单机械装配图与气动回路"
-        },
-        {
-          "companyId": "hongfa",
-          "companyName": "宏发股份",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习加分】熟悉气缸、电磁阀等自动化装配常用气动元件"
-        },
-        {
-          "companyId": "fara-electronics",
-          "companyName": "法拉电子",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【实习加分】能看懂基本工装机械图、了解气缸与张力控制基础更优"
-        },
-        {
-          "companyId": "tianma-xiamen",
-          "companyName": "天马微电子（厦门）",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习加分】懂基础机械传动、气动/真空阀门元件更易上手"
-        },
-        {
-          "companyId": "sanan-opto",
-          "companyName": "三安光电（厦门/泉州）",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【实习加分】懂基础机械传动、真空与气动阀门元件更易上手机台维护"
-        },
-        {
-          "companyId": "uscxm",
-          "companyName": "联芯集成电路",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【实习加分】懂机械拆装、真空泵或气动控制原理上手更快"
-        },
-        {
-          "companyId": "silan-xiamen",
-          "companyName": "士兰集科 / 士兰明镓",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习加分】了解机械传动、真空系统与气动阀门控制上手更快"
-        },
-        {
-          "companyId": "jomoo",
-          "companyName": "九牧集团（智能工厂）",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【实习加分】熟悉气动电磁阀、气缸及机械传动结构维护更易上手黑灯工厂机台"
-        },
-        {
-          "companyId": "ttm-quanzhou",
-          "companyName": "铁拓机械",
-          "roleId": "tech-support",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【实习加分】售后岗位属机电综合服务，懂气路阀件与机械传动更易上手"
-        },
-        {
-          "companyId": "xiamen-ampace",
-          "companyName": "厦门新能安（Ampace）",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【智能制造加分】锂电产线大量使用气动夹具与机械手，懂气路与机械配合很实用"
-        },
-        {
-          "companyId": "runner-xiamen",
-          "companyName": "建霖家居（智能制造）",
-          "roleId": "plc-debug",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【智能装配加分】厨卫/净水装配专机大量采用气缸夹具，懂电磁阀与气路调试极实用"
-        },
-        {
-          "companyId": "runner-xiamen",
-          "companyName": "建霖家居（智能制造）",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【制造车间加分】懂气缸、电磁阀、真空吸盘及机械传动结构能解决大半产线小故障"
-        },
-        {
-          "companyId": "tpv-xiamen",
-          "companyName": "冠捷显示科技（厦门）",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【公开 JD 要求】懂气动、液压原理与机械识图，应对产线自动锁附与上下料机构"
-        },
-        {
-          "companyId": "xiamen-tungsten",
-          "companyName": "厦门钨业 / 厦钨新能",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【机电协同底线】粉体输送、自动压制与包装线大量涉及气动阀、机械传动与三维装配识图"
-        },
-        {
-          "companyId": "quangong-qz",
-          "companyName": "福建泉工股份",
-          "roleId": "plc-debug",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【装备特性加分】制砖成型机大量依赖液压站与比例阀控制，懂液压电磁阀换向原理更易上手调试"
-        },
-        {
-          "companyId": "quangong-qz",
-          "companyName": "福建泉工股份",
-          "roleId": "tech-support",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【官网管培要求】官网明确培训内容兼顾机械安装、液压执行与电气调试"
-        },
-        {
-          "companyId": "hengan-qz",
-          "companyName": "恒安集团（晋江/泉州基地）",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【机电结合加分】卫生用品与高速分切产线大量使用气动电磁阀、真空吸附与伺服传动机构"
-        },
-        {
-          "companyId": "hprt-xm",
-          "companyName": "厦门汉印实业",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【工装治具加分】自动测试治具大量结合气缸夹紧、导轨定位与微动开关反馈"
-        },
-        {
-          "companyId": "siert-xm",
-          "companyName": "厦门航天思尔特",
-          "roleId": "plc-debug",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【校招折算加分】了解气动执行元件与工装夹具联动反馈更易上手"
-        },
-        {
-          "companyId": "eastasia-mach-xm",
-          "companyName": "鼎熔岩科技（原东亚机械 / 捷豹空压机）",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【旋转机械装备加分】压缩机/真空泵厂区大量涉及气动阀、液压夹具与机械装配结构"
-        },
-        {
-          "companyId": "qunfeng-qz",
-          "companyName": "福建群峰机械",
-          "roleId": "plc-debug",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【机电液装备核心】砖机与压机采用大量液压比例阀、电磁换向阀与气缸执行机构，懂机电液联动极关键"
-        },
-        {
-          "companyId": "hualian-xm",
-          "companyName": "厦门华联电子",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【校招原文明确】熟悉注塑封装、油压机、气缸等气液传动部件及工装夹具结构者优先"
-        },
-        {
-          "companyId": "calb-xiamen",
-          "companyName": "中创新航（厦门）",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "campus-ref",
-          "detail": "【校招原文对照】涉及工装夹具现场使用改进及精密装配执行机构维护"
-        }
-      ]
-    },
-    {
-      "name": "设备点检保养（PM）与 OEE 改善",
-      "category": "产线设备运维",
-      "companyCount": 21,
-      "companyPct": 50,
-      "mustCompanyCount": 20,
-      "plusCompanyCount": 1,
-      "roleCount": 1,
-      "roleIds": [
-        "fab-equip"
-      ],
-      "mustRoleCount": 20,
-      "plusRoleCount": 1,
-      "totalRoleMentions": 21,
-      "evidences": [
-        {
-          "companyId": "abb-xiamen",
-          "companyName": "ABB（厦门工业中心）",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习底线】理解设备点检、预防性保养与精益效率改善基本概念"
-        },
-        {
-          "companyId": "hithium",
-          "companyName": "海辰储能",
-          "roleId": "fab-equip",
-          "level": "plus",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习加分】了解工厂 PM 保养、FAT/SAT 验收与 OEE 概念"
-        },
-        {
-          "companyId": "hongfa",
-          "companyName": "宏发股份",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习底线】理解 TPM 全员生产维护、预防性保养与提效思路"
-        },
-        {
-          "companyId": "fara-electronics",
-          "companyName": "法拉电子",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【校招折算底线】具备设备点检、预防性保养与规程记录意识"
-        },
-        {
-          "companyId": "tianma-xiamen",
-          "companyName": "天马微电子（厦门）",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习底线】理解设备点检、PM 保养、Uptime/OEE 与安全生产（LOTO）意识"
-        },
-        {
-          "companyId": "sanan-opto",
-          "companyName": "三安光电（厦门/泉州）",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【校招折算底线】理解设备点检保养（TPM/PM）、SOP 与安全锁止意识"
-        },
-        {
-          "companyId": "uscxm",
-          "companyName": "联芯集成电路",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【实习底线】理解设备点检 PM、标准作业程序（SOP）及晶圆厂安全红线"
-        },
-        {
-          "companyId": "silan-xiamen",
-          "companyName": "士兰集科 / 士兰明镓",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "real-intern-jd",
-          "detail": "【实习底线】理解设备点检保养（PM）、异常处理流程与洁净室 SOP 红线"
-        },
-        {
-          "companyId": "jomoo",
-          "companyName": "九牧集团（智能工厂）",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【校招折算底线】理解设备点检保养制度、设备台账及故障停机数据分析"
-        },
-        {
-          "companyId": "xiamen-ampace",
-          "companyName": "厦门新能安（Ampace）",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【“芯”跃计划/设备岗底线】理解设备点检维护流程、预防性保养与 OEE 效率改进概念"
-        },
-        {
-          "companyId": "runner-xiamen",
-          "companyName": "建霖家居（智能制造）",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【智造营运核心】理解设备预防性保养（PM）体系、备件台账与产线 OEE 改善方法"
-        },
-        {
-          "companyId": "tpv-xiamen",
-          "companyName": "冠捷显示科技（厦门）",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【公开 JD 明确要求】执行 TPM 设备保养计划，统计分析故障率与提升 OEE"
-        },
-        {
-          "companyId": "sinochem-quanzhou",
-          "companyName": "中化泉州石化",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【流程工业底线】规范执行变电所与旋转电机定时巡检、红外测温及预防性维护计划"
-        },
-        {
-          "companyId": "xiamen-tungsten",
-          "companyName": "厦门钨业 / 厦钨新能",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【公开 JD 明确要求】负责 TPM 设备点检维护、降低设备故障率并提升产线 OEE"
-        },
-        {
-          "companyId": "hengan-qz",
-          "companyName": "恒安集团（晋江/泉州基地）",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【校招简章核心】简章明确要求学习设备点检保养、精益管理（TPM）及提升设备综合效率 OEE"
-        },
-        {
-          "companyId": "hprt-xm",
-          "companyName": "厦门汉印实业",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【产线工程底线】围绕 40+ 条机芯与整机产线开展设备日常点检、治具保养与停机改善"
-        },
-        {
-          "companyId": "eastasia-mach-xm",
-          "companyName": "鼎熔岩科技（原东亚机械 / 捷豹空压机）",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【官网 JD 明确要求】设备主管职责首条即负责设备巡检维保、备件管控与设备利用率提升"
-        },
-        {
-          "companyId": "hualian-xm",
-          "companyName": "厦门华联电子",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【校招原文对照】对应岗位职责「维护设备妥善率、执行日常保修、提升每日稼动率指标」"
-        },
-        {
-          "companyId": "calb-xiamen",
-          "companyName": "中创新航（厦门）",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【校招原文核心】对应 J14780 职责「提升设备 OEE、大中修和二保计划实施、维修技术标准优化」"
-        },
-        {
-          "companyId": "leedarson-xm",
-          "companyName": "立达信物联",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【官网 JD 折算底线】跟踪材料/设备/人力状况保障产线运行，参与线平衡与车间效率管理"
-        },
-        {
-          "companyId": "setfuse-xm",
-          "companyName": "厦门赛尔特电子",
-          "roleId": "fab-equip",
-          "level": "must",
-          "jdSourceType": "campus-ref",
-          "detail": "【官网工艺/品质岗折算】协助稳定成品率、跟进产线设备工装状态与标准工时/效率改善"
-        }
-      ]
-    },
-    {
       "name": "质量工具与 8D/RCA 分析",
       "category": "工程与软实力",
-      "companyCount": 21,
-      "companyPct": 50,
+      "companyCount": 22,
+      "companyPct": 51,
       "mustCompanyCount": 7,
-      "plusCompanyCount": 14,
+      "plusCompanyCount": 15,
       "roleCount": 4,
       "roleIds": [
         "ee-test",
@@ -21106,8 +21267,8 @@ window.__RADAR_DATA__ = {
         "equip-elec"
       ],
       "mustRoleCount": 7,
-      "plusRoleCount": 20,
-      "totalRoleMentions": 27,
+      "plusRoleCount": 21,
+      "totalRoleMentions": 28,
       "evidences": [
         {
           "companyId": "schneider-xiamen",
@@ -21324,6 +21485,410 @@ window.__RADAR_DATA__ = {
           "level": "plus",
           "jdSourceType": "campus-ref",
           "detail": "【量产工艺加分】配合开展先期工艺策划与产线异常闭环"
+        },
+        {
+          "companyId": "leelen-xm",
+          "companyName": "厦门立林科技（立林智能）",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【品控加分】熟悉 8D、PFMEA 与产线不良品根因分析闭环流程"
+        }
+      ]
+    },
+    {
+      "name": "机械识图与气动液压基础",
+      "category": "产线设备运维",
+      "companyCount": 22,
+      "companyPct": 51,
+      "mustCompanyCount": 2,
+      "plusCompanyCount": 20,
+      "roleCount": 3,
+      "roleIds": [
+        "fab-equip",
+        "tech-support",
+        "plc-debug"
+      ],
+      "mustRoleCount": 2,
+      "plusRoleCount": 22,
+      "totalRoleMentions": 24,
+      "evidences": [
+        {
+          "companyId": "abb-xiamen",
+          "companyName": "ABB（厦门工业中心）",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习加分】能看懂基础机械图或了解气动元件更优"
+        },
+        {
+          "companyId": "hithium",
+          "companyName": "海辰储能",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习加分】能看懂简单机械装配图与气动回路"
+        },
+        {
+          "companyId": "hongfa",
+          "companyName": "宏发股份",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习加分】熟悉气缸、电磁阀等自动化装配常用气动元件"
+        },
+        {
+          "companyId": "fara-electronics",
+          "companyName": "法拉电子",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【实习加分】能看懂基本工装机械图、了解气缸与张力控制基础更优"
+        },
+        {
+          "companyId": "tianma-xiamen",
+          "companyName": "天马微电子（厦门）",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习加分】懂基础机械传动、气动/真空阀门元件更易上手"
+        },
+        {
+          "companyId": "sanan-opto",
+          "companyName": "三安光电（厦门/泉州）",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【实习加分】懂基础机械传动、真空与气动阀门元件更易上手机台维护"
+        },
+        {
+          "companyId": "uscxm",
+          "companyName": "联芯集成电路",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【实习加分】懂机械拆装、真空泵或气动控制原理上手更快"
+        },
+        {
+          "companyId": "silan-xiamen",
+          "companyName": "士兰集科 / 士兰明镓",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习加分】了解机械传动、真空系统与气动阀门控制上手更快"
+        },
+        {
+          "companyId": "jomoo",
+          "companyName": "九牧集团（智能工厂）",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【实习加分】熟悉气动电磁阀、气缸及机械传动结构维护更易上手黑灯工厂机台"
+        },
+        {
+          "companyId": "ttm-quanzhou",
+          "companyName": "铁拓机械",
+          "roleId": "tech-support",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【实习加分】售后岗位属机电综合服务，懂气路阀件与机械传动更易上手"
+        },
+        {
+          "companyId": "xiamen-ampace",
+          "companyName": "厦门新能安（Ampace）",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【智能制造加分】锂电产线大量使用气动夹具与机械手，懂气路与机械配合很实用"
+        },
+        {
+          "companyId": "runner-xiamen",
+          "companyName": "建霖家居（智能制造）",
+          "roleId": "plc-debug",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【智能装配加分】厨卫/净水装配专机大量采用气缸夹具，懂电磁阀与气路调试极实用"
+        },
+        {
+          "companyId": "runner-xiamen",
+          "companyName": "建霖家居（智能制造）",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【制造车间加分】懂气缸、电磁阀、真空吸盘及机械传动结构能解决大半产线小故障"
+        },
+        {
+          "companyId": "tpv-xiamen",
+          "companyName": "冠捷显示科技（厦门）",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【公开 JD 要求】懂气动、液压原理与机械识图，应对产线自动锁附与上下料机构"
+        },
+        {
+          "companyId": "xiamen-tungsten",
+          "companyName": "厦门钨业 / 厦钨新能",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【机电协同底线】粉体输送、自动压制与包装线大量涉及气动阀、机械传动与三维装配识图"
+        },
+        {
+          "companyId": "quangong-qz",
+          "companyName": "福建泉工股份",
+          "roleId": "plc-debug",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【装备特性加分】制砖成型机大量依赖液压站与比例阀控制，懂液压电磁阀换向原理更易上手调试"
+        },
+        {
+          "companyId": "quangong-qz",
+          "companyName": "福建泉工股份",
+          "roleId": "tech-support",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网管培要求】官网明确培训内容兼顾机械安装、液压执行与电气调试"
+        },
+        {
+          "companyId": "hengan-qz",
+          "companyName": "恒安集团（晋江/泉州基地）",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【机电结合加分】卫生用品与高速分切产线大量使用气动电磁阀、真空吸附与伺服传动机构"
+        },
+        {
+          "companyId": "hprt-xm",
+          "companyName": "厦门汉印实业",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【工装治具加分】自动测试治具大量结合气缸夹紧、导轨定位与微动开关反馈"
+        },
+        {
+          "companyId": "siert-xm",
+          "companyName": "厦门航天思尔特",
+          "roleId": "plc-debug",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【校招折算加分】了解气动执行元件与工装夹具联动反馈更易上手"
+        },
+        {
+          "companyId": "eastasia-mach-xm",
+          "companyName": "鼎熔岩科技（原东亚机械 / 捷豹空压机）",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【旋转机械装备加分】压缩机/真空泵厂区大量涉及气动阀、液压夹具与机械装配结构"
+        },
+        {
+          "companyId": "qunfeng-qz",
+          "companyName": "福建群峰机械",
+          "roleId": "plc-debug",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【机电液装备核心】砖机与压机采用大量液压比例阀、电磁换向阀与气缸执行机构，懂机电液联动极关键"
+        },
+        {
+          "companyId": "hualian-xm",
+          "companyName": "厦门华联电子",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【校招原文明确】熟悉注塑封装、油压机、气缸等气液传动部件及工装夹具结构者优先"
+        },
+        {
+          "companyId": "calb-xiamen",
+          "companyName": "中创新航（厦门）",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【校招原文对照】涉及工装夹具现场使用改进及精密装配执行机构维护"
+        }
+      ]
+    },
+    {
+      "name": "设备点检保养（PM）与 OEE 改善",
+      "category": "产线设备运维",
+      "companyCount": 21,
+      "companyPct": 49,
+      "mustCompanyCount": 20,
+      "plusCompanyCount": 1,
+      "roleCount": 1,
+      "roleIds": [
+        "fab-equip"
+      ],
+      "mustRoleCount": 20,
+      "plusRoleCount": 1,
+      "totalRoleMentions": 21,
+      "evidences": [
+        {
+          "companyId": "abb-xiamen",
+          "companyName": "ABB（厦门工业中心）",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习底线】理解设备点检、预防性保养与精益效率改善基本概念"
+        },
+        {
+          "companyId": "hithium",
+          "companyName": "海辰储能",
+          "roleId": "fab-equip",
+          "level": "plus",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习加分】了解工厂 PM 保养、FAT/SAT 验收与 OEE 概念"
+        },
+        {
+          "companyId": "hongfa",
+          "companyName": "宏发股份",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习底线】理解 TPM 全员生产维护、预防性保养与提效思路"
+        },
+        {
+          "companyId": "fara-electronics",
+          "companyName": "法拉电子",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【校招折算底线】具备设备点检、预防性保养与规程记录意识"
+        },
+        {
+          "companyId": "tianma-xiamen",
+          "companyName": "天马微电子（厦门）",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习底线】理解设备点检、PM 保养、Uptime/OEE 与安全生产（LOTO）意识"
+        },
+        {
+          "companyId": "sanan-opto",
+          "companyName": "三安光电（厦门/泉州）",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【校招折算底线】理解设备点检保养（TPM/PM）、SOP 与安全锁止意识"
+        },
+        {
+          "companyId": "uscxm",
+          "companyName": "联芯集成电路",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【实习底线】理解设备点检 PM、标准作业程序（SOP）及晶圆厂安全红线"
+        },
+        {
+          "companyId": "silan-xiamen",
+          "companyName": "士兰集科 / 士兰明镓",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "real-intern-jd",
+          "detail": "【实习底线】理解设备点检保养（PM）、异常处理流程与洁净室 SOP 红线"
+        },
+        {
+          "companyId": "jomoo",
+          "companyName": "九牧集团（智能工厂）",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【校招折算底线】理解设备点检保养制度、设备台账及故障停机数据分析"
+        },
+        {
+          "companyId": "xiamen-ampace",
+          "companyName": "厦门新能安（Ampace）",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【“芯”跃计划/设备岗底线】理解设备点检维护流程、预防性保养与 OEE 效率改进概念"
+        },
+        {
+          "companyId": "runner-xiamen",
+          "companyName": "建霖家居（智能制造）",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【智造营运核心】理解设备预防性保养（PM）体系、备件台账与产线 OEE 改善方法"
+        },
+        {
+          "companyId": "tpv-xiamen",
+          "companyName": "冠捷显示科技（厦门）",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【公开 JD 明确要求】执行 TPM 设备保养计划，统计分析故障率与提升 OEE"
+        },
+        {
+          "companyId": "sinochem-quanzhou",
+          "companyName": "中化泉州石化",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【流程工业底线】规范执行变电所与旋转电机定时巡检、红外测温及预防性维护计划"
+        },
+        {
+          "companyId": "xiamen-tungsten",
+          "companyName": "厦门钨业 / 厦钨新能",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【公开 JD 明确要求】负责 TPM 设备点检维护、降低设备故障率并提升产线 OEE"
+        },
+        {
+          "companyId": "hengan-qz",
+          "companyName": "恒安集团（晋江/泉州基地）",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【校招简章核心】简章明确要求学习设备点检保养、精益管理（TPM）及提升设备综合效率 OEE"
+        },
+        {
+          "companyId": "hprt-xm",
+          "companyName": "厦门汉印实业",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【产线工程底线】围绕 40+ 条机芯与整机产线开展设备日常点检、治具保养与停机改善"
+        },
+        {
+          "companyId": "eastasia-mach-xm",
+          "companyName": "鼎熔岩科技（原东亚机械 / 捷豹空压机）",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网 JD 明确要求】设备主管职责首条即负责设备巡检维保、备件管控与设备利用率提升"
+        },
+        {
+          "companyId": "hualian-xm",
+          "companyName": "厦门华联电子",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【校招原文对照】对应岗位职责「维护设备妥善率、执行日常保修、提升每日稼动率指标」"
+        },
+        {
+          "companyId": "calb-xiamen",
+          "companyName": "中创新航（厦门）",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【校招原文核心】对应 J14780 职责「提升设备 OEE、大中修和二保计划实施、维修技术标准优化」"
+        },
+        {
+          "companyId": "leedarson-xm",
+          "companyName": "立达信物联",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网 JD 折算底线】跟踪材料/设备/人力状况保障产线运行，参与线平衡与车间效率管理"
+        },
+        {
+          "companyId": "setfuse-xm",
+          "companyName": "厦门赛尔特电子",
+          "roleId": "fab-equip",
+          "level": "must",
+          "jdSourceType": "campus-ref",
+          "detail": "【官网工艺/品质岗折算】协助稳定成品率、跟进产线设备工装状态与标准工时/效率改善"
         }
       ]
     },
@@ -21331,7 +21896,7 @@ window.__RADAR_DATA__ = {
       "name": "SolidWorks 机械识图基础",
       "category": "电气制图与选型",
       "companyCount": 19,
-      "companyPct": 45,
+      "companyPct": 44,
       "mustCompanyCount": 2,
       "plusCompanyCount": 17,
       "roleCount": 3,
@@ -21664,7 +22229,7 @@ window.__RADAR_DATA__ = {
       "name": "C 语言与自动化脚本基础",
       "category": "软件与脚本",
       "companyCount": 16,
-      "companyPct": 38,
+      "companyPct": 37,
       "mustCompanyCount": 0,
       "plusCompanyCount": 16,
       "roleCount": 3,
@@ -21827,7 +22392,7 @@ window.__RADAR_DATA__ = {
       "name": "中低压开关柜一次/二次回路与继保",
       "category": "基础理论",
       "companyCount": 15,
-      "companyPct": 36,
+      "companyPct": 35,
       "mustCompanyCount": 7,
       "plusCompanyCount": 8,
       "roleCount": 4,
@@ -22275,7 +22840,7 @@ window.__RADAR_DATA__ = {
       "name": "EPLAN 电气设计软件",
       "category": "电气制图与选型",
       "companyCount": 12,
-      "companyPct": 29,
+      "companyPct": 28,
       "mustCompanyCount": 1,
       "plusCompanyCount": 11,
       "roleCount": 1,
@@ -22387,10 +22952,10 @@ window.__RADAR_DATA__ = {
     {
       "name": "电力电子拓扑（整流/斩波/逆变）",
       "category": "基础理论",
-      "companyCount": 9,
-      "companyPct": 21,
+      "companyCount": 10,
+      "companyPct": 23,
       "mustCompanyCount": 4,
-      "plusCompanyCount": 5,
+      "plusCompanyCount": 6,
       "roleCount": 3,
       "roleIds": [
         "ee-test",
@@ -22398,8 +22963,8 @@ window.__RADAR_DATA__ = {
         "tech-support"
       ],
       "mustRoleCount": 8,
-      "plusRoleCount": 6,
-      "totalRoleMentions": 14,
+      "plusRoleCount": 7,
+      "totalRoleMentions": 15,
       "evidences": [
         {
           "companyId": "kehua-data",
@@ -22512,24 +23077,32 @@ window.__RADAR_DATA__ = {
           "level": "must",
           "jdSourceType": "campus-ref",
           "detail": "【新能源应用前提】理解光伏逆变器、储能 PCS、车载 OBC 与充电桩功率级电路保护节点"
+        },
+        {
+          "companyId": "leelen-xm",
+          "companyName": "厦门立林科技（立林智能）",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【加分项】懂隔离/非隔离开关电源与继电器/可控硅控制原理更受青睐"
         }
       ]
     },
     {
       "name": "Altium Designer 硬件/PCB 基础",
       "category": "电气制图与选型",
-      "companyCount": 8,
-      "companyPct": 19,
+      "companyCount": 9,
+      "companyPct": 21,
       "mustCompanyCount": 3,
-      "plusCompanyCount": 5,
+      "plusCompanyCount": 6,
       "roleCount": 2,
       "roleIds": [
         "equip-elec",
         "ee-test"
       ],
       "mustRoleCount": 4,
-      "plusRoleCount": 5,
-      "totalRoleMentions": 9,
+      "plusRoleCount": 6,
+      "totalRoleMentions": 10,
       "evidences": [
         {
           "companyId": "kehua-data",
@@ -22602,6 +23175,14 @@ window.__RADAR_DATA__ = {
           "level": "must",
           "jdSourceType": "campus-ref",
           "detail": "【官网硬件岗明确要求】负责 PCB 板设计与调试，懂单板电源/采集走线与电气间隙规范"
+        },
+        {
+          "companyId": "leelen-xm",
+          "companyName": "厦门立林科技（立林智能）",
+          "roleId": "equip-elec",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【明确偏好】集团研发与电气控制板块均明确使用 AD/Cadence/Pads 进行原理图与 PCB 设计"
         }
       ]
     },
@@ -22609,7 +23190,7 @@ window.__RADAR_DATA__ = {
       "name": "储能系统架构（BMS / PCS / EMS）",
       "category": "基础理论",
       "companyCount": 7,
-      "companyPct": 17,
+      "companyPct": 16,
       "mustCompanyCount": 2,
       "plusCompanyCount": 5,
       "roleCount": 4,
@@ -22700,10 +23281,10 @@ window.__RADAR_DATA__ = {
     {
       "name": "测试上位机基础（LabVIEW / C#）",
       "category": "软件与脚本",
-      "companyCount": 6,
-      "companyPct": 14,
+      "companyCount": 7,
+      "companyPct": 16,
       "mustCompanyCount": 1,
-      "plusCompanyCount": 5,
+      "plusCompanyCount": 6,
       "roleCount": 3,
       "roleIds": [
         "fab-equip",
@@ -22711,8 +23292,8 @@ window.__RADAR_DATA__ = {
         "plc-debug"
       ],
       "mustRoleCount": 1,
-      "plusRoleCount": 7,
-      "totalRoleMentions": 8,
+      "plusRoleCount": 8,
+      "totalRoleMentions": 9,
       "evidences": [
         {
           "companyId": "fara-electronics",
@@ -22777,6 +23358,14 @@ window.__RADAR_DATA__ = {
           "level": "plus",
           "jdSourceType": "campus-ref",
           "detail": "【官网下位机 JD 明确加分】会用 C# 编写测试控制程序与测试数据自动化采集处理"
+        },
+        {
+          "companyId": "leelen-xm",
+          "companyName": "厦门立林科技（立林智能）",
+          "roleId": "ee-test",
+          "level": "plus",
+          "jdSourceType": "campus-ref",
+          "detail": "【自动化测试加分】了解自动化测试台架/工装脚本与串口通信调试更易切入量产测试部门"
         }
       ]
     },
@@ -22849,7 +23438,7 @@ window.__RADAR_DATA__ = {
       "name": "电池充放电与环境可靠性测试设备",
       "category": "仪器测试",
       "companyCount": 4,
-      "companyPct": 10,
+      "companyPct": 9,
       "mustCompanyCount": 0,
       "plusCompanyCount": 4,
       "roleCount": 1,
@@ -22898,7 +23487,7 @@ window.__RADAR_DATA__ = {
       "name": "竞赛或电源实测项目经历",
       "category": "工程与软实力",
       "companyCount": 4,
-      "companyPct": 10,
+      "companyPct": 9,
       "mustCompanyCount": 0,
       "plusCompanyCount": 4,
       "roleCount": 2,
@@ -22951,7 +23540,7 @@ window.__RADAR_DATA__ = {
       "roleName": "设备电气 / 电气设计实习生",
       "shortName": "电气设计实习",
       "category": "设计与集成",
-      "companyCount": 34,
+      "companyCount": 35,
       "companies": [
         {
           "id": "kehua-data",
@@ -23322,15 +23911,26 @@ window.__RADAR_DATA__ = {
           ],
           "shiftWork": "研发与工艺工程师以白班为主（产线试产或扩产导入期偶有车间跟线协调）",
           "travelLevel": "极少出差（常驻翔安舫山东二路基地）"
+        },
+        {
+          "id": "leelen-xm",
+          "name": "厦门立林科技（立林智能）",
+          "city": "厦门",
+          "officialTitles": [
+            "硬件研发助理 / 电气控制设计实习生",
+            "电子与测试设备研发助理"
+          ],
+          "shiftWork": "常规白班研发坐班",
+          "travelLevel": "极少出差"
         }
       ],
       "skills": [
         {
           "name": "电气原理图识读",
           "category": "电气制图与选型",
-          "count": 33,
+          "count": 34,
           "pct": 97,
-          "mustCount": 33,
+          "mustCount": 34,
           "plusCount": 0,
           "companyEntries": [
             {
@@ -23563,6 +24163,13 @@ window.__RADAR_DATA__ = {
               "level": "must",
               "jdSourceType": "campus-ref",
               "detail": "【低压电器底线】能读懂自动重合器、电动机保护器与防雷配电保护回路接线原理图"
+            },
+            {
+              "companyId": "leelen-xm",
+              "companyName": "厦门立林科技（立林智能）",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【看图底线】快速读懂单板原理图、强电控制接线图与 BOM 对应关系"
             }
           ]
         },
@@ -23570,7 +24177,7 @@ window.__RADAR_DATA__ = {
           "name": "低压配电与元器件选型",
           "category": "电气制图与选型",
           "count": 30,
-          "pct": 88,
+          "pct": 86,
           "mustCount": 27,
           "plusCount": 3,
           "companyEntries": [
@@ -23790,7 +24397,7 @@ window.__RADAR_DATA__ = {
           "name": "AutoCAD / EPLAN 电气制图",
           "category": "电气制图与选型",
           "count": 30,
-          "pct": 88,
+          "pct": 86,
           "mustCount": 23,
           "plusCount": 7,
           "companyEntries": [
@@ -24009,9 +24616,9 @@ window.__RADAR_DATA__ = {
         {
           "name": "电路与模数电基础",
           "category": "基础理论",
-          "count": 27,
-          "pct": 79,
-          "mustCount": 24,
+          "count": 28,
+          "pct": 80,
+          "mustCount": 25,
           "plusCount": 3,
           "companyEntries": [
             {
@@ -24202,6 +24809,13 @@ window.__RADAR_DATA__ = {
               "level": "must",
               "jdSourceType": "campus-ref",
               "detail": "【产品开发底线】理解熔体材料电阻发热、接触压降与保护动作特性"
+            },
+            {
+              "companyId": "leelen-xm",
+              "companyName": "厦门立林科技（立林智能）",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【硬件设计底线】扎实掌握模拟/数字电路、电源滤波、MOS/继电器驱动与保护回路"
             }
           ]
         },
@@ -24209,7 +24823,7 @@ window.__RADAR_DATA__ = {
           "name": "技术文档与测试报告编写",
           "category": "工程与软实力",
           "count": 23,
-          "pct": 68,
+          "pct": 66,
           "mustCount": 7,
           "plusCount": 16,
           "companyEntries": [
@@ -24380,7 +24994,7 @@ window.__RADAR_DATA__ = {
           "name": "SolidWorks 机械识图基础",
           "category": "电气制图与选型",
           "count": 16,
-          "pct": 47,
+          "pct": 46,
           "mustCount": 2,
           "plusCount": 14,
           "companyEntries": [
@@ -24502,7 +25116,7 @@ window.__RADAR_DATA__ = {
           "name": "中低压开关柜一次/二次回路与继保",
           "category": "基础理论",
           "count": 13,
-          "pct": 38,
+          "pct": 37,
           "mustCount": 7,
           "plusCount": 6,
           "companyEntries": [
@@ -24603,7 +25217,7 @@ window.__RADAR_DATA__ = {
           "name": "EPLAN 电气设计软件",
           "category": "电气制图与选型",
           "count": 12,
-          "pct": 35,
+          "pct": 34,
           "mustCount": 1,
           "plusCount": 11,
           "companyEntries": [
@@ -24697,7 +25311,7 @@ window.__RADAR_DATA__ = {
           "name": "英语读写与技术交流",
           "category": "工程与软实力",
           "count": 8,
-          "pct": 24,
+          "pct": 23,
           "mustCount": 3,
           "plusCount": 5,
           "companyEntries": [
@@ -24763,7 +25377,7 @@ window.__RADAR_DATA__ = {
           "name": "主流 PLC 编程（西门子/三菱等）",
           "category": "PLC与自动化",
           "count": 8,
-          "pct": 24,
+          "pct": 23,
           "mustCount": 0,
           "plusCount": 8,
           "companyEntries": [
@@ -24828,10 +25442,10 @@ window.__RADAR_DATA__ = {
         {
           "name": "电力电子拓扑（整流/斩波/逆变）",
           "category": "基础理论",
-          "count": 6,
-          "pct": 18,
+          "count": 7,
+          "pct": 20,
           "mustCount": 3,
-          "plusCount": 3,
+          "plusCount": 4,
           "companyEntries": [
             {
               "companyId": "kehua-data",
@@ -24874,16 +25488,23 @@ window.__RADAR_DATA__ = {
               "level": "plus",
               "jdSourceType": "campus-ref",
               "detail": "【电源赛道加分】官网电子/电源岗涉及 LED 驱动电源与开关电源调试，电力电子拓扑很对口"
+            },
+            {
+              "companyId": "leelen-xm",
+              "companyName": "厦门立林科技（立林智能）",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【加分项】懂隔离/非隔离开关电源与继电器/可控硅控制原理更受青睐"
             }
           ]
         },
         {
           "name": "Altium Designer 硬件/PCB 基础",
           "category": "电气制图与选型",
-          "count": 6,
-          "pct": 18,
+          "count": 7,
+          "pct": 20,
           "mustCount": 3,
-          "plusCount": 3,
+          "plusCount": 4,
           "companyEntries": [
             {
               "companyId": "kehua-data",
@@ -24926,6 +25547,51 @@ window.__RADAR_DATA__ = {
               "level": "must",
               "jdSourceType": "campus-ref",
               "detail": "【官网硬件岗明确要求】负责 PCB 板设计与调试，懂单板电源/采集走线与电气间隙规范"
+            },
+            {
+              "companyId": "leelen-xm",
+              "companyName": "厦门立林科技（立林智能）",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【明确偏好】集团研发与电气控制板块均明确使用 AD/Cadence/Pads 进行原理图与 PCB 设计"
+            }
+          ]
+        },
+        {
+          "name": "现场故障诊断与排故思维",
+          "category": "工程与软实力",
+          "count": 4,
+          "pct": 11,
+          "mustCount": 2,
+          "plusCount": 2,
+          "companyEntries": [
+            {
+              "companyId": "uscxm",
+              "companyName": "联芯集成电路",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【校招折算底线】安全红线意识拉满，具备水电气突发异常冷静排查逻辑"
+            },
+            {
+              "companyId": "silan-xiamen",
+              "companyName": "士兰集科 / 士兰明镓",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【实习加分】具备高压安全红线意识与冷静的故障隔离思路"
+            },
+            {
+              "companyId": "hollyfuse-xm",
+              "companyName": "好利来（厦门）电路保护",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【工艺异常处理加分】定位量产导入过程中的焊接、灌封、电阻超差或设备工装卡顿原因"
+            },
+            {
+              "companyId": "leelen-xm",
+              "companyName": "厦门立林科技（立林智能）",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【调试底线】面对样机不上电、烧器件或通信丢包能按电源→时钟→接口逐级排查"
             }
           ]
         },
@@ -24933,7 +25599,7 @@ window.__RADAR_DATA__ = {
           "name": "示波器与万用表实操",
           "category": "仪器测试",
           "count": 4,
-          "pct": 12,
+          "pct": 11,
           "mustCount": 1,
           "plusCount": 3,
           "companyEntries": [
@@ -24968,6 +25634,44 @@ window.__RADAR_DATA__ = {
           ]
         },
         {
+          "name": "Modbus / CAN / RS485 通信",
+          "category": "通信协议",
+          "count": 4,
+          "pct": 11,
+          "mustCount": 0,
+          "plusCount": 4,
+          "companyEntries": [
+            {
+              "companyId": "kinglong",
+              "companyName": "金龙客车",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【整车电控加分】了解车载 CAN 总线物理层终端电阻与网络拓扑"
+            },
+            {
+              "companyId": "dejishen-xm",
+              "companyName": "德基申（厦门）电气",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【配电自动化加分】FTU/DTU 通过现场总线、以太网或 RS485 与后台主站及子单元实现遥信遥测遥控交互"
+            },
+            {
+              "companyId": "eastasia-mach-xm",
+              "companyName": "鼎熔岩科技（原东亚机械 / 捷豹空压机）",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【多机联控加分】空压机控制器与变频器、物联网监控模块之间广泛采用 RS485/Modbus 通讯"
+            },
+            {
+              "companyId": "leelen-xm",
+              "companyName": "厦门立林科技（立林智能）",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【智能楼宇/电气核心】楼宇智控与配电控制器高频使用 RS485/Modbus/PLC 电力载波通信"
+            }
+          ]
+        },
+        {
           "name": "变频器与电机调试",
           "category": "PLC与自动化",
           "count": 3,
@@ -24995,37 +25699,6 @@ window.__RADAR_DATA__ = {
               "level": "must",
               "jdSourceType": "campus-ref",
               "detail": "【产品核心基因】捷豹核心卖点即永磁变频螺杆机，电机拖动与变频调速参数最对口"
-            }
-          ]
-        },
-        {
-          "name": "现场故障诊断与排故思维",
-          "category": "工程与软实力",
-          "count": 3,
-          "pct": 9,
-          "mustCount": 1,
-          "plusCount": 2,
-          "companyEntries": [
-            {
-              "companyId": "uscxm",
-              "companyName": "联芯集成电路",
-              "level": "must",
-              "jdSourceType": "campus-ref",
-              "detail": "【校招折算底线】安全红线意识拉满，具备水电气突发异常冷静排查逻辑"
-            },
-            {
-              "companyId": "silan-xiamen",
-              "companyName": "士兰集科 / 士兰明镓",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【实习加分】具备高压安全红线意识与冷静的故障隔离思路"
-            },
-            {
-              "companyId": "hollyfuse-xm",
-              "companyName": "好利来（厦门）电路保护",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【工艺异常处理加分】定位量产导入过程中的焊接、灌封、电阻超差或设备工装卡顿原因"
             }
           ]
         },
@@ -25088,37 +25761,6 @@ window.__RADAR_DATA__ = {
               "level": "plus",
               "jdSourceType": "campus-ref",
               "detail": "【量产工艺加分】配合开展先期工艺策划与产线异常闭环"
-            }
-          ]
-        },
-        {
-          "name": "Modbus / CAN / RS485 通信",
-          "category": "通信协议",
-          "count": 3,
-          "pct": 9,
-          "mustCount": 0,
-          "plusCount": 3,
-          "companyEntries": [
-            {
-              "companyId": "kinglong",
-              "companyName": "金龙客车",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【整车电控加分】了解车载 CAN 总线物理层终端电阻与网络拓扑"
-            },
-            {
-              "companyId": "dejishen-xm",
-              "companyName": "德基申（厦门）电气",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【配电自动化加分】FTU/DTU 通过现场总线、以太网或 RS485 与后台主站及子单元实现遥信遥测遥控交互"
-            },
-            {
-              "companyId": "eastasia-mach-xm",
-              "companyName": "鼎熔岩科技（原东亚机械 / 捷豹空压机）",
-              "level": "plus",
-              "jdSourceType": "campus-ref",
-              "detail": "【多机联控加分】空压机控制器与变频器、物联网监控模块之间广泛采用 RS485/Modbus 通讯"
             }
           ]
         },
@@ -25189,7 +25831,7 @@ window.__RADAR_DATA__ = {
         }
       ],
       "travelCounts": {
-        "极少出差": 13,
+        "极少出差": 14,
         "实习期厂内为主（转正偶尔出差）": 1,
         "实习期以泉州洛江基地研发与厂内装配为主": 1,
         "极少出差（立足厦门集美基地）": 1,
@@ -25241,7 +25883,8 @@ window.__RADAR_DATA__ = {
         "无倒班（5 天 8 小时双休制）": 1,
         "研发中心常白班为主": 1,
         "官网明文 5 天 8 小时制（中央空调办公/产线学习）": 1,
-        "研发与工艺工程师以白班为主（产线试产或扩产导入期偶有车间跟线协调）": 1
+        "研发与工艺工程师以白班为主（产线试产或扩产导入期偶有车间跟线协调）": 1,
+        "常规白班研发坐班": 1
       }
     },
     {
@@ -27899,7 +28542,7 @@ window.__RADAR_DATA__ = {
       "roleName": "电气 / 硬件产品测试实习生",
       "shortName": "产品测试实习",
       "category": "研发验证与质量",
-      "companyCount": 30,
+      "companyCount": 31,
       "companies": [
         {
           "id": "kehua-data",
@@ -28230,15 +28873,26 @@ window.__RADAR_DATA__ = {
           ],
           "shiftWork": "检测中心常规白班为主（具体周休制度待向 HR 确认）",
           "travelLevel": "极少出差（常驻翔安舫山东二路 829 号检测中心）"
+        },
+        {
+          "id": "leelen-xm",
+          "name": "厦门立林科技（立林智能）",
+          "city": "厦门",
+          "officialTitles": [
+            "硬件测试助理 / 可靠性试验实习生（智能面板与电控硬件方向）",
+            "产品测试与质量验证实习生"
+          ],
+          "shiftWork": "实验室与研发测试常白班为主（具体单双休面试确认）",
+          "travelLevel": "极少出差（常驻厦门集美区研发/测试中心）"
         }
       ],
       "skills": [
         {
           "name": "技术文档与测试报告编写",
           "category": "工程与软实力",
-          "count": 30,
+          "count": 31,
           "pct": 100,
-          "mustCount": 29,
+          "mustCount": 30,
           "plusCount": 1,
           "companyEntries": [
             {
@@ -28450,15 +29104,22 @@ window.__RADAR_DATA__ = {
               "level": "must",
               "jdSourceType": "campus-ref",
               "detail": "【ISO/IEC 17025 要求】严谨填写 CNAS 检测原始记录与型式试验比对报告"
+            },
+            {
+              "companyId": "leelen-xm",
+              "companyName": "厦门立林科技（立林智能）",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【规范底线】严谨记录型式试验/老化试验数据并输出可读性强的测试报告"
             }
           ]
         },
         {
           "name": "示波器与万用表实操",
           "category": "仪器测试",
-          "count": 30,
+          "count": 31,
           "pct": 100,
-          "mustCount": 26,
+          "mustCount": 27,
           "plusCount": 4,
           "companyEntries": [
             {
@@ -28670,15 +29331,22 @@ window.__RADAR_DATA__ = {
               "level": "must",
               "jdSourceType": "campus-ref",
               "detail": "【实测底线】能配合采集毫伏级压降、瞬态故障电流波形并精准判读熔断时间"
+            },
+            {
+              "companyId": "leelen-xm",
+              "companyName": "厦门立林科技（立林智能）",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【实操底线】熟练抓测电源上电时序、开关纹波、过零检测及通讯总线波形"
             }
           ]
         },
         {
           "name": "电路与模数电基础",
           "category": "基础理论",
-          "count": 27,
+          "count": 28,
           "pct": 90,
-          "mustCount": 26,
+          "mustCount": 27,
           "plusCount": 1,
           "companyEntries": [
             {
@@ -28869,16 +29537,23 @@ window.__RADAR_DATA__ = {
               "level": "must",
               "jdSourceType": "campus-ref",
               "detail": "【保护器件测试核心】理解直流/交流电路过流分断、欧姆压降、热耗散（I²t）及电感储能时间常数（L/R）影响"
+            },
+            {
+              "companyId": "leelen-xm",
+              "companyName": "厦门立林科技（立林智能）",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【测试核心底线】理解 AC-DC/DC-DC 辅助电源、继电器驱动电路及传感器信号调理原理"
             }
           ]
         },
         {
           "name": "安规与 EMC 测试基础",
           "category": "仪器测试",
-          "count": 25,
-          "pct": 83,
+          "count": 26,
+          "pct": 84,
           "mustCount": 8,
-          "plusCount": 17,
+          "plusCount": 18,
           "companyEntries": [
             {
               "companyId": "kehua-data",
@@ -29054,16 +29729,23 @@ window.__RADAR_DATA__ = {
               "level": "must",
               "jdSourceType": "campus-ref",
               "detail": "【CNAS 检测中心底线】熟悉 UL/TUV/CCC/CE 安规认证、绝缘耐压、爬电距离与温升测试基本规范"
+            },
+            {
+              "companyId": "leelen-xm",
+              "companyName": "厦门立林科技（立林智能）",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【220V 面板/电控加分】了解强弱电爬电距离、耐压测试、浪涌与静电 ESD 抗扰度标准"
             }
           ]
         },
         {
           "name": "质量工具与 8D/RCA 分析",
           "category": "工程与软实力",
-          "count": 15,
-          "pct": 50,
+          "count": 16,
+          "pct": 52,
           "mustCount": 6,
-          "plusCount": 9,
+          "plusCount": 10,
           "companyEntries": [
             {
               "companyId": "schneider-xiamen",
@@ -29169,6 +29851,13 @@ window.__RADAR_DATA__ = {
               "level": "plus",
               "jdSourceType": "campus-ref",
               "detail": "【IATF 16949 体系加分】车规与新能源客户看重 8D 问题闭环与失效根因分析"
+            },
+            {
+              "companyId": "leelen-xm",
+              "companyName": "厦门立林科技（立林智能）",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【品控加分】熟悉 8D、PFMEA 与产线不良品根因分析闭环流程"
             }
           ]
         },
@@ -29176,7 +29865,7 @@ window.__RADAR_DATA__ = {
           "name": "C 语言与自动化脚本基础",
           "category": "软件与脚本",
           "count": 14,
-          "pct": 47,
+          "pct": 45,
           "mustCount": 0,
           "plusCount": 14,
           "companyEntries": [
@@ -29284,7 +29973,7 @@ window.__RADAR_DATA__ = {
           "name": "现场故障诊断与排故思维",
           "category": "工程与软实力",
           "count": 13,
-          "pct": 43,
+          "pct": 42,
           "mustCount": 6,
           "plusCount": 7,
           "companyEntries": [
@@ -29385,7 +30074,7 @@ window.__RADAR_DATA__ = {
           "name": "电气原理图识读",
           "category": "电气制图与选型",
           "count": 12,
-          "pct": 40,
+          "pct": 39,
           "mustCount": 10,
           "plusCount": 2,
           "companyEntries": [
@@ -29479,7 +30168,7 @@ window.__RADAR_DATA__ = {
           "name": "英语读写与技术交流",
           "category": "工程与软实力",
           "count": 9,
-          "pct": 30,
+          "pct": 29,
           "mustCount": 3,
           "plusCount": 6,
           "companyEntries": [
@@ -29552,7 +30241,7 @@ window.__RADAR_DATA__ = {
           "name": "中低压开关柜一次/二次回路与继保",
           "category": "基础理论",
           "count": 6,
-          "pct": 20,
+          "pct": 19,
           "mustCount": 4,
           "plusCount": 2,
           "companyEntries": [
@@ -29604,7 +30293,7 @@ window.__RADAR_DATA__ = {
           "name": "功率分析仪与电子负载",
           "category": "仪器测试",
           "count": 6,
-          "pct": 20,
+          "pct": 19,
           "mustCount": 1,
           "plusCount": 5,
           "companyEntries": [
@@ -29656,7 +30345,7 @@ window.__RADAR_DATA__ = {
           "name": "电力电子拓扑（整流/斩波/逆变）",
           "category": "基础理论",
           "count": 5,
-          "pct": 17,
+          "pct": 16,
           "mustCount": 3,
           "plusCount": 2,
           "companyEntries": [
@@ -29701,7 +30390,7 @@ window.__RADAR_DATA__ = {
           "name": "Modbus / CAN / RS485 通信",
           "category": "通信协议",
           "count": 5,
-          "pct": 17,
+          "pct": 16,
           "mustCount": 1,
           "plusCount": 4,
           "companyEntries": [
@@ -29745,10 +30434,10 @@ window.__RADAR_DATA__ = {
         {
           "name": "测试上位机基础（LabVIEW / C#）",
           "category": "软件与脚本",
-          "count": 4,
-          "pct": 13,
+          "count": 5,
+          "pct": 16,
           "mustCount": 0,
-          "plusCount": 4,
+          "plusCount": 5,
           "companyEntries": [
             {
               "companyId": "fara-electronics",
@@ -29777,6 +30466,13 @@ window.__RADAR_DATA__ = {
               "level": "plus",
               "jdSourceType": "campus-ref",
               "detail": "【官网下位机 JD 明确加分】会用 C# 编写测试控制程序与测试数据自动化采集处理"
+            },
+            {
+              "companyId": "leelen-xm",
+              "companyName": "厦门立林科技（立林智能）",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【自动化测试加分】了解自动化测试台架/工装脚本与串口通信调试更易切入量产测试部门"
             }
           ]
         },
@@ -29919,7 +30615,8 @@ window.__RADAR_DATA__ = {
         "厦门湖里办公为主，部分品质与量产跟进需赴漳州长泰制造基地": 1,
         "极少出差（立足厦门翔安实验中心与园区）": 1,
         "极少出差（立足翔安同龙二路 CNAS 实验室与厂区）": 1,
-        "极少出差（常驻翔安舫山东二路 829 号检测中心）": 1
+        "极少出差（常驻翔安舫山东二路 829 号检测中心）": 1,
+        "极少出差（常驻厦门集美区研发/测试中心）": 1
       },
       "shiftCounts": {
         "无倒班": 4,
@@ -29948,7 +30645,8 @@ window.__RADAR_DATA__ = {
         "研发 QPL 与测试治具开发常白班为主；PQE 下沉产线试产阶段需配合制造节奏": 1,
         "实验室与品保工程岗执行周一至周五五天常白班（08:00–17:00）": 1,
         "5 天 8 小时常白班（无连续倒班）": 1,
-        "检测中心常规白班为主（具体周休制度待向 HR 确认）": 1
+        "检测中心常规白班为主（具体周休制度待向 HR 确认）": 1,
+        "实验室与研发测试常白班为主（具体单双休面试确认）": 1
       }
     },
     {
@@ -29956,7 +30654,7 @@ window.__RADAR_DATA__ = {
       "roleName": "电气技术支持 / FAE 实习生",
       "shortName": "技术支持实习",
       "category": "客户与现场交付",
-      "companyCount": 26,
+      "companyCount": 27,
       "companies": [
         {
           "id": "kehua-data",
@@ -30240,15 +30938,26 @@ window.__RADAR_DATA__ = {
           ],
           "shiftWork": "常规白班坐班为主",
           "travelLevel": "实习期以翔安总部方案整理为主；正式售前支持岗需配合客户拜访与技术交流出差"
+        },
+        {
+          "id": "leelen-xm",
+          "name": "厦门立林科技（立林智能）",
+          "city": "厦门",
+          "officialTitles": [
+            "系统解决方案 / 技术支持助理实习生",
+            "工程技术支持实习生（智慧社区/智能照明配电方向）"
+          ],
+          "shiftWork": "常规白班（项目交付集中期偶有现场配合）",
+          "travelLevel": "总部方案支持为主；若转入驻外工程/营销方向则出差频繁"
         }
       ],
       "skills": [
         {
           "name": "客户沟通与现场抗压",
           "category": "工程与软实力",
-          "count": 26,
+          "count": 27,
           "pct": 100,
-          "mustCount": 26,
+          "mustCount": 27,
           "plusCount": 0,
           "companyEntries": [
             {
@@ -30432,15 +31141,22 @@ window.__RADAR_DATA__ = {
               "level": "must",
               "jdSourceType": "campus-ref",
               "detail": "【官网 JD 明确要求】“有专业技术服务意识与较强责任心，善于积极沟通回馈、观察和应变能力强”"
+            },
+            {
+              "companyId": "leelen-xm",
+              "companyName": "厦门立林科技（立林智能）",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【支持底线】能清晰对接施工方/项目经理，高效定位接线错误或配置问题"
             }
           ]
         },
         {
           "name": "现场故障诊断与排故思维",
           "category": "工程与软实力",
-          "count": 21,
+          "count": 22,
           "pct": 81,
-          "mustCount": 15,
+          "mustCount": 16,
           "plusCount": 6,
           "companyEntries": [
             {
@@ -30589,15 +31305,22 @@ window.__RADAR_DATA__ = {
               "level": "must",
               "jdSourceType": "campus-ref",
               "detail": "【售后指导底线】指导客户排查现场安装接线、防雷报警或重合器误动作问题"
+            },
+            {
+              "companyId": "leelen-xm",
+              "companyName": "厦门立林科技（立林智能）",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【排故底线】区分电源供电异常、现场接线反接与软件配置问题"
             }
           ]
         },
         {
           "name": "电气原理图识读",
           "category": "电气制图与选型",
-          "count": 20,
-          "pct": 77,
-          "mustCount": 16,
+          "count": 21,
+          "pct": 78,
+          "mustCount": 17,
           "plusCount": 4,
           "companyEntries": [
             {
@@ -30739,6 +31462,13 @@ window.__RADAR_DATA__ = {
               "level": "plus",
               "jdSourceType": "campus-ref",
               "detail": "【客户对接加分】快速看懂客户电池包或配电柜一次/二次保护原理图，准确识别保护点位"
+            },
+            {
+              "companyId": "leelen-xm",
+              "companyName": "厦门立林科技（立林智能）",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【方案底线】能看懂强电配电箱出线回路与智能面板/模块控制端子接线图"
             }
           ]
         },
@@ -30746,7 +31476,7 @@ window.__RADAR_DATA__ = {
           "name": "技术文档与测试报告编写",
           "category": "工程与软实力",
           "count": 20,
-          "pct": 77,
+          "pct": 74,
           "mustCount": 16,
           "plusCount": 4,
           "companyEntries": [
@@ -30896,7 +31626,7 @@ window.__RADAR_DATA__ = {
           "name": "英语读写与技术交流",
           "category": "工程与软实力",
           "count": 18,
-          "pct": 69,
+          "pct": 67,
           "mustCount": 4,
           "plusCount": 14,
           "companyEntries": [
@@ -31031,9 +31761,9 @@ window.__RADAR_DATA__ = {
         {
           "name": "Modbus / CAN / RS485 通信",
           "category": "通信协议",
-          "count": 11,
-          "pct": 42,
-          "mustCount": 1,
+          "count": 12,
+          "pct": 44,
+          "mustCount": 2,
           "plusCount": 10,
           "companyEntries": [
             {
@@ -31112,6 +31842,13 @@ window.__RADAR_DATA__ = {
               "level": "plus",
               "jdSourceType": "campus-ref",
               "detail": "【智能产品加分】公司雷电在线监控系统、预警系统与智能重合器涉及远程联网监测与串口调试"
+            },
+            {
+              "companyId": "leelen-xm",
+              "companyName": "厦门立林科技（立林智能）",
+              "level": "must",
+              "jdSourceType": "campus-ref",
+              "detail": "【工程现场高频】楼宇集控与智能照明现场调试大量涉及 RS485 总线接线、终端电阻与地址冲突排查"
             }
           ]
         },
@@ -31119,7 +31856,7 @@ window.__RADAR_DATA__ = {
           "name": "低压配电与元器件选型",
           "category": "电气制图与选型",
           "count": 10,
-          "pct": 38,
+          "pct": 37,
           "mustCount": 6,
           "plusCount": 4,
           "companyEntries": [
@@ -31199,7 +31936,7 @@ window.__RADAR_DATA__ = {
           "name": "中低压开关柜一次/二次回路与继保",
           "category": "基础理论",
           "count": 9,
-          "pct": 35,
+          "pct": 33,
           "mustCount": 6,
           "plusCount": 3,
           "companyEntries": [
@@ -31528,7 +32265,7 @@ window.__RADAR_DATA__ = {
           "name": "电力电子拓扑（整流/斩波/逆变）",
           "category": "基础理论",
           "count": 3,
-          "pct": 12,
+          "pct": 11,
           "mustCount": 2,
           "plusCount": 1,
           "companyEntries": [
@@ -31558,10 +32295,10 @@ window.__RADAR_DATA__ = {
         {
           "name": "AutoCAD / EPLAN 电气制图",
           "category": "电气制图与选型",
-          "count": 2,
-          "pct": 8,
+          "count": 3,
+          "pct": 11,
           "mustCount": 1,
-          "plusCount": 1,
+          "plusCount": 2,
           "companyEntries": [
             {
               "companyId": "minghan-xm",
@@ -31576,6 +32313,13 @@ window.__RADAR_DATA__ = {
               "level": "plus",
               "jdSourceType": "campus-ref",
               "detail": "【方案出图加分】能协助修改投标一次方案图与箱体尺寸配合图"
+            },
+            {
+              "companyId": "leelen-xm",
+              "companyName": "厦门立林科技（立林智能）",
+              "level": "plus",
+              "jdSourceType": "campus-ref",
+              "detail": "【方案加分】会用 AutoCAD 辅助修改楼宇/强电系统点位图与配电系统图"
             }
           ]
         },
@@ -31583,7 +32327,7 @@ window.__RADAR_DATA__ = {
           "name": "机械识图与气动液压基础",
           "category": "产线设备运维",
           "count": 2,
-          "pct": 8,
+          "pct": 7,
           "mustCount": 0,
           "plusCount": 2,
           "companyEntries": [
@@ -31664,7 +32408,8 @@ window.__RADAR_DATA__ = {
         "厂内技术支持为主，项目交付/售后可能需赴省内外变配电现场": 1,
         "实习期以厦门翔安总部支持为主；正式 FAE 需配合拜访重点客户与参加行业展会": 1,
         "实习期以翔安总部支持为主；正式技术支持涉及项目安装调试指导出差": 1,
-        "实习期以翔安总部方案整理为主；正式售前支持岗需配合客户拜访与技术交流出差": 1
+        "实习期以翔安总部方案整理为主；正式售前支持岗需配合客户拜访与技术交流出差": 1,
+        "总部方案支持为主；若转入驻外工程/营销方向则出差频繁": 1
       },
       "shiftCounts": {
         "无倒班": 5,
@@ -31688,7 +32433,8 @@ window.__RADAR_DATA__ = {
         "常白班为主": 1,
         "周一至周五五天常白班": 1,
         "5 天 8 小时常白班": 1,
-        "常规白班坐班为主": 1
+        "常规白班坐班为主": 1,
+        "常规白班（项目交付集中期偶有现场配合）": 1
       }
     }
   ]

@@ -14,10 +14,15 @@
     "高安全平台化电池及电源管理系统配套方案"
   ],
   "researchedAt": "2026-12-27",
-  "lastTrackedAt": "2026-12-27",
+  "lastTrackedAt": "2027-01-01",
   "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-27 转正入库实测：官网校招门户（calbjs.zhiye.com/campus/jobs）HTTP 200 且 API 实时在招 241 岗（含 2027 届校招 67 岗），厦门基地在线 5 岗中 3 岗为 2026-11-12 发布的 2027 届校招全职岗（设备工程师 J14780 / 质量工程师 J14782 / 工艺工程师 J14781）；当前未见面向 2028 届的独立 8 周暑期或日常实习岗（关键词“实习”返回 0 岗），2027 年 3–5 月盯紧官方校招号与厦门春季引才。",
+  "trackingNote": "2027-01-01 巡检：calbjs.zhiye.com/campus/jobs HTTP 200，导航无实习入口，未见2028届暑期专批；厦门2027届设备J14780/工艺J14781/质量J14782仍在公开索引；北森POST超时，实时总数未核验，维持open-campus。",
   "trackingLogs": [
+    {
+      "date": "2027-01-01",
+      "status": "open-campus",
+      "summary": "2027-01-01 巡检：calbjs.zhiye.com/campus/jobs HTTP 200，导航无实习入口，未见2028届暑期专批；厦门2027届设备J14780/工艺J14781/质量J14782仍在公开索引；北森POST超时，实时总数未核验，维持open-campus。"
+    },
     {
       "date": "2026-12-27",
       "status": "open-campus",

@@ -16,10 +16,15 @@
     "车规级 Mini/Micro LED 芯片"
   ],
   "researchedAt": "2026-11-24",
-  "lastTrackedAt": "2026-12-27",
+  "lastTrackedAt": "2027-01-01",
   "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-27 巡检（成功消除官网未核验线索）：实测三安光电官网、三安集成人才页及官方北森门户 sanan-e.zhiye.com（HTTP 200，全集团 159 岗在线），含 14 个 2026-09-08 批次 2027 届校招岗（设备工程师 310939710、制造工程师、测试工程师 311182939 均本科电气/自动化对口）；“实习”关键词返回 0 岗，暂未开 2028 届暑期专批，维持 long-or-senior / autumn-watch。",
+  "trackingNote": "2027-01-01 巡检：官方北森 sanan-e.zhiye.com/campus/jobs HTTP 200，导航仍无实习生入口，未见2028届2027暑期专批；北森POST接口今日超时，全集团在招数未能复核（上次159岗/14校招岗不冒充今日数据），维持open-campus，浏览器补核。",
   "trackingLogs": [
+    {
+      "date": "2027-01-01",
+      "status": "open-campus",
+      "summary": "2027-01-01 巡检：官方北森 sanan-e.zhiye.com/campus/jobs HTTP 200，导航仍无实习生入口，未见2028届2027暑期专批；北森POST接口今日超时，全集团在招数未能复核（上次159岗/14校招岗不冒充今日数据），维持open-campus，浏览器补核。"
+    },
     {
       "date": "2026-12-27",
       "status": "open-campus",

@@ -14,10 +14,15 @@
     "UPS 及配电自动化成套产品"
   ],
   "researchedAt": "2026-11-22",
-  "lastTrackedAt": "2026-12-28",
+  "lastTrackedAt": "2027-01-01",
   "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-28 二轮巡检：2027 施耐德秋招专题页（zhipin.com/zt/schneider/index.html 与 xingyipeixunsheng.html）持续 HTTP 200 在线，而暑期实习专页（shixisheng.html）仍停留“2026暑期实习生计划”历史版本；careers.se.com 跨境访问仍存在超时限制，2027 暑期（6–9 月 3 个月）预计 2027 年 3–5 月集中放岗。",
+  "trackingNote": "2027-01-01 巡检：智聘2027秋招专题在线，实测组织树合计254岗（四大新星+AI星火11岗）；AI星火面向2027-2028届但仅北上广无厦门；暑期专页仍2026版，careers.se.com仍超时，厦门具体岗未核验，维持open-campus。",
   "trackingLogs": [
+    {
+      "date": "2027-01-01",
+      "status": "open-campus",
+      "summary": "2027-01-01 巡检：智聘2027秋招专题在线，实测组织树合计254岗（四大新星+AI星火11岗）；AI星火面向2027-2028届但仅北上广无厦门；暑期专页仍2026版，careers.se.com仍超时，厦门具体岗未核验，维持open-campus。"
+    },
     {
       "date": "2026-12-22",
       "status": "open-campus",

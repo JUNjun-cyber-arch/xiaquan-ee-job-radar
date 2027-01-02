@@ -14,10 +14,15 @@
     "8 英寸 SiC 功率器件芯片生产线（士兰集宏）"
   ],
   "researchedAt": "2026-11-25",
-  "lastTrackedAt": "2026-12-28",
+  "lastTrackedAt": "2027-01-01",
   "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-28 二轮巡检：官方北森门户（silanslw.zhiye.com）接口实测全集团 62 岗在招（60 校招+2 社招，实习 0 岗），厦门区 2027 届 SiC/LED/12吋设备工程师（本科电气/自动化+四级）及 11-25 刷新的应用开发工程师仍在招；同时核实嘉庚学院生产实习生页（mee.xujc.com）GET HTTP 200 正常，暂未见 2028 届 8 周暑期研发批。",
+  "trackingNote": "2027-01-01 巡检：北森silanslw.zhiye.com与集团官网join/campus页200，导航无实习入口且官网实习生招聘被注释隐藏，未见2028届暑期专批；北森POST超时，上次62岗未能今日复核，维持open-campus待浏览器复核。",
   "trackingLogs": [
+    {
+      "date": "2027-01-01",
+      "status": "open-campus",
+      "summary": "2027-01-01 巡检：北森silanslw.zhiye.com与集团官网join/campus页200，导航无实习入口且官网实习生招聘被注释隐藏，未见2028届暑期专批；北森POST超时，上次62岗未能今日复核，维持open-campus待浏览器复核。"
+    },
     {
       "date": "2026-12-22",
       "status": "open-campus",

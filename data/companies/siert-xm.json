@@ -15,10 +15,15 @@
     "数字化工厂整体自动化解决方案"
   ],
   "researchedAt": "2026-12-21",
-  "lastTrackedAt": "2026-12-27",
+  "lastTrackedAt": "2027-01-01",
   "recruitStatus2027": "watch",
-  "trackingNote": "2026-12-27 巡检（官网 HTTPS 恢复并升级直链）：实测官网 www.siert.net、gong-si-jie-shao 与 lian-xi-wo-men 已恢复正常 HTTPS（HTTP 200），公开邮箱 wangtianchao@siert.net；官网仍为产品展示站未单设 2027 暑期专页，暂未见 2028 届暑期公告，维持 negotiable / rolling，2027 年 3–5 月结合厦理/集大双选会及 51job/智联直联。",
+  "trackingNote": "2027-01-01 巡检：官网siert.net HTTPS正常，全站sitemap与8个招聘路径探测确认无招聘板块（搜索旧摘要为缓存），未见2028届暑期公告，维持watch，后续改盯BOSS/51job/本地高校就业网。",
   "trackingLogs": [
+    {
+      "date": "2027-01-01",
+      "status": "watch",
+      "summary": "2027-01-01 巡检：官网siert.net HTTPS正常，全站sitemap与8个招聘路径探测确认无招聘板块（搜索旧摘要为缓存），未见2028届暑期公告，维持watch，后续改盯BOSS/51job/本地高校就业网。"
+    },
     {
       "date": "2026-12-27",
       "status": "watch",

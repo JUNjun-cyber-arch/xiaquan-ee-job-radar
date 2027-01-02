@@ -15,10 +15,15 @@
     "Micro-LED 新型显示产线"
   ],
   "researchedAt": "2026-11-23",
-  "lastTrackedAt": "2026-12-28",
+  "lastTrackedAt": "2027-01-01",
   "recruitStatus2027": "open-campus",
-  "trackingNote": "2026-12-28 二轮巡检：Moka 2027 校招门户 170490 无 Cookie 返回 302 自跳、带 Cookie 实测 HTTP 200，仍在招 134 岗（研发 64/智能制造 48/职能 22）含厦门 MES 运营/电路设计/自动化岗（2026-12-08 更新，人数隐藏）；无实习/暑期专项入口，未见 2028 届 2027 T-MAN 暑期专项，预计 2027 年 3–5 月开放。",
+  "trackingNote": "2027-01-01 巡检：Moka校招仍134岗（研发64/智造48/职能22），厦门自动化/MES/电路岗更新日2026-12-08无变化，无实习入口，未见2028届暑期专项，维持open-campus。",
   "trackingLogs": [
+    {
+      "date": "2027-01-01",
+      "status": "open-campus",
+      "summary": "2027-01-01 巡检：Moka校招仍134岗（研发64/智造48/职能22），厦门自动化/MES/电路岗更新日2026-12-08无变化，无实习入口，未见2028届暑期专项，维持open-campus。"
+    },
     {
       "date": "2026-12-23",
       "status": "open-campus",
